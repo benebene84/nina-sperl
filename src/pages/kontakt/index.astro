@@ -1,8 +1,15 @@
 ---
 import Layout from '@layouts/Layout.astro';
 import ContactInfo from '@components/sections/ContactInfo.astro';
+import InnerHero from '@components/sections/InnerHero.astro';
 ---
 
 <Layout title="Kontakt" description="Kontaktiere uns für mehr Informationen">
+    <InnerHero
+        content={{
+            title: 'Kontakt',
+            description: 'Kontaktiere uns für mehr Informationen',
+        }}
+    />
     <ContactInfo background="base" padding="base" />
 </Layout>

@@ -37,11 +37,7 @@ const paddingClass = getPaddingClass({
         <div class="flex flex-wrap justify-center gap-16">
             {
                 logos.map((logo, index) => (
-                    <div
-                        class="logo-wrapper flex justify-center items-center w-32 h-20"
-                        data-aos="fade-up"
-                        data-aos-delay={index * 100}
-                    >
+                    <div class="logo-wrapper flex justify-center items-center w-32 h-20">
                         <Image
                             src={logo.src}
                             alt={logo.alt}

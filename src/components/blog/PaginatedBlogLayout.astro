@@ -5,8 +5,6 @@ import InnerHero from '../sections/InnerHero.astro';
 import Button from '../ui/Button.astro';
 import { ChevronLeft, ChevronRight } from 'lucide-astro';
 
-import blogHeroImage from '@assets/images/blog-hero-2.jpg';
-
 const seoTitle = 'Blog';
 const seoDescription =
     'Our blog is where we share our thoughts and ideas about the latest trends in the web development industry.';
@@ -30,8 +28,6 @@ const prevPage = currentPage > 1 ? (currentPage - 1 === 1 ? baseUrl : `${baseUrl
 const heroContent = {
     title: title,
     description: subtitle,
-    backgroundImage: blogHeroImage,
-    overlayOpacity: 0.2,
 };
 ---
 
@@ -42,7 +38,7 @@ const heroContent = {
 
         {
             totalPages > 1 && (
-                <nav class="pagination-nav" aria-label="Blog pagination" data-aos="fade-in">
+                <nav class="pagination-nav" aria-label="Blog pagination">
                     <div class="container mx-auto px-4 py-12">
                         <div class="flex items-center justify-center gap-6">
                             {prevPage && (
@@ -81,4 +77,3 @@ const heroContent = {
         }
     </main>
 </Layout>
-

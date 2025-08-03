@@ -16,6 +16,6 @@ export const headerMenu: MenuItem[] = [
 export const footerMenu = [{ name: 'Style Guide', link: '/style-guide' }];
 
 export const legalMenu = [
-    { name: 'Privacy Policy', link: '/legal/privacy-policy' },
-    { name: 'Terms of Service', link: '/legal/terms-of-service' },
+    { name: 'Datenschutz', link: '/legal/datenschutz' },
+    { name: 'Impressum', link: '/legal/impressum' },
 ];

@@ -1,0 +1,13 @@
+---
+import Layout from '@layouts/Layout.astro';
+import InnerHero from '@components/sections/InnerHero.astro';
+
+const heroContent = {
+    title: 'Über mich',
+    description: 'Über mich',
+};
+---
+
+<Layout title="Über mich" description="Über mich">
+    <InnerHero content={heroContent} />
+</Layout>

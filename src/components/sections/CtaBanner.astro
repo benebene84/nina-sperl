@@ -64,21 +64,15 @@ const containerBgColor = containerBgColors[background as keyof typeof containerB
         >
             {eyebrow && <Eyebrow text={eyebrow} background={background} />}
 
-            <h2 class:list={[headlineColor]} data-aos="fade-up">
+            <h2 class:list={[headlineColor]}>
                 {title}
             </h2>
 
-            {
-                description && (
-                    <p class:list={['mt-4', textColor, 'opacity-90']} data-aos="fade-up" data-aos-delay="100">
-                        {description}
-                    </p>
-                )
-            }
+            {description && <p class:list={['mt-4', textColor, 'opacity-90']}>{description}</p>}
 
             {
                 button && (
-                    <div class="mt-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="mt-8">
                         <Button
                             href={button.link}
                             variant={button.variant || 'primary'}

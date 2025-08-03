@@ -43,18 +43,10 @@ const paddingClass = getPaddingClass({
             (title || description) && (
                 <div class="text-center mb-16 max-w-3xl mx-auto">
                     {eyebrow && <Eyebrow text={eyebrow} background={background} />}
-                    {title && (
-                        <h2 class:list={[textColor]} data-aos="fade-up">
-                            {title}
-                        </h2>
-                    )}
-                    {description && (
-                        <p class:list={['mt-4', textColor, 'opacity-90']} data-aos="fade-up" data-aos-delay="100">
-                            {description}
-                        </p>
-                    )}
+                    {title && <h2 class:list={[textColor]}>{title}</h2>}
+                    {description && <p class:list={['mt-4', textColor, 'opacity-90']}>{description}</p>}
                     {button && (
-                        <div class="mt-8" data-aos="fade-up" data-aos-delay="200">
+                        <div class="mt-8">
                             <Button href={button.link} variant={button.variant || 'primary'}>
                                 {button.text}
                             </Button>
@@ -67,11 +59,7 @@ const paddingClass = getPaddingClass({
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-auto-fit gap-8 auto-rows-fr">
             {
                 features.map((feature, index) => (
-                    <div
-                        class:list={['p-6 rounded-lg bg-white', 'flex flex-col']}
-                        data-aos="fade-up"
-                        data-aos-delay={index * 100}
-                    >
+                    <div class:list={['p-6 rounded-lg bg-white', 'flex flex-col']}>
                         <div class:list={['w-12 h-12 flex items-center justify-center rounded-lg mb-4', 'bg-primary']}>
                             <feature.icon size={24} class="text-white" />
                         </div>

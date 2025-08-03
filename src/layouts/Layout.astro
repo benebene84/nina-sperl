@@ -68,17 +68,11 @@ const fullCanonicalUrl = new URL(canonicalPath, siteConfig.siteUrl).toString();
         <meta property="twitter:description" content={pageDescription} />
         {pageImage && <meta property="twitter:image" content={new URL(pageImage, siteConfig.siteUrl).toString()} />}
     </head>
-    <body>
+    <body class="min-h-screen flex flex-col">
         <Header />
-        <slot />
+        <main class="flex flex-col grow">
+            <slot />
+        </main>
         <Footer {footerCta} />
-
-        <script>
-            import AOS from 'aos';
-            AOS.init({
-                duration: 800,
-                once: true,
-            });
-        </script>
     </body>
 </html>

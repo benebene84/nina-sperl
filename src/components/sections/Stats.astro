@@ -44,16 +44,8 @@ const paddingClass = getPaddingClass({ padding, paddingTop, paddingBottom });
             variant === 'default' && (title || description) && (
                 <div class="text-center mb-16">
                     {eyebrow && <Eyebrow text={eyebrow} background={background} />}
-                    {title && (
-                        <h2 class:list={[textColor]} data-aos="fade-up">
-                            {title}
-                        </h2>
-                    )}
-                    {description && (
-                        <p class:list={['mt-4', textColor, 'opacity-90']} data-aos="fade-up" data-aos-delay="100">
-                            {description}
-                        </p>
-                    )}
+                    {title && <h2 class:list={[textColor]}>{title}</h2>}
+                    {description && <p class:list={['mt-4', textColor, 'opacity-90']}>{description}</p>}
                 </div>
             )
         }
@@ -61,7 +53,7 @@ const paddingClass = getPaddingClass({ padding, paddingTop, paddingBottom });
         <div class:list={[variant === 'side-by-side' ? 'grid md:grid-cols-2 gap-12 items-center' : '']}>
             {
                 variant === 'side-by-side' && contentContent && (
-                    <div class="content-section" data-aos="fade-right">
+                    <div class="content-section">
                         {eyebrow && <Eyebrow text={eyebrow} background={background} />}
                         <h2 class:list={[textColor]}>{contentContent.title}</h2>
                         <p class:list={['mt-4', textColor, 'opacity-90']}>{contentContent.description}</p>
@@ -88,11 +80,7 @@ const paddingClass = getPaddingClass({ padding, paddingTop, paddingBottom });
             >
                 {
                     stats.map((stat, index) => (
-                        <div
-                            class="text-center"
-                            data-aos={variant === 'side-by-side' ? 'fade-left' : 'fade-up'}
-                            data-aos-delay={index * 100}
-                        >
+                        <div class="text-center">
                             <div class:list={['text-4xl font-bold mb-2', textColor]}>
                                 <span class="stat-number" data-target={stat.value}>
                                     {stat.prefix || ''}

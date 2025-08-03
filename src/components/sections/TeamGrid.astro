@@ -26,12 +26,7 @@ const sortedTeamMembers = teamMembers.sort((a, b) => a.data.order - b.data.order
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-8 xl:gap-x-8 xl:gap-y-14">
             {
                 sortedTeamMembers.map((member, index) => (
-                    <div
-                        class="flex flex-col group"
-                        data-aos="fade-up"
-                        data-aos-delay={index * 100}
-                        data-aos-duration="800"
-                    >
+                    <div class="flex flex-col group">
                         <a href={`/team/${member.id}`} class="flex flex-col group rounded-md">
                             <div class="relative mb-4 overflow-hidden rounded-md">
                                 <span class="absolute inset-0 -mt-12 h-400 w-1/2 translate-x-[250%] rotate-12 bg-white opacity-20  group-hover:transition-all  group-hover:duration-300 ease-out group-hover:translate-x-[-250%] z-10" />
