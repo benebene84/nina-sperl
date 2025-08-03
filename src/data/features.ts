@@ -40,7 +40,7 @@ export const featureLists: Record<string, FeatureList> = {
             {
                 icon: Smile,
                 title: 'Meinen Mann lieben',
-                description: 'Und sich für seine Arbeit erkenntlich zeigen.',
+                description: 'Und mich für seine Arbeit erkenntlich zeigen.',
             },
         ],
     },
