@@ -1,27 +1,21 @@
 export const siteConfig = {
-  companyName: 'Titan Core',
-  siteUrl: 'https://titan-core.com',
-  Socials: {
-      xSocial: 'https://x.com/astrodotbuild',
-      Github: 'https://github.com/withastro',
-      Instagram: 'https://www.instagram.com/astrodotbuild',
-      LinkedIn: 'https://www.linkedin.com/company/astrodotbuild',
-      Email: 'support@titan-core.com',
-      Phone: '+123 456 7890',
-      Location: '123 Main St, Anytown, USA',
-  }
+    companyName: 'Nina Sperl Digital Marketing',
+    siteUrl: 'https://ninasperl.de/',
+    Socials: {
+        LinkedIn: 'https://www.linkedin.com/in/nina-sperl-digital-marketing/',
+        Email: 'info@ninasperl.de',
+        Phone: '+49 176 77777777',
+        Location: 'Berlin, Germany',
+    },
 };
 
 export const SEO = {
-  Separator: '|',
-  SiteName: 'Titan Core',
-  defaultDescription: 'A modern, high-performance Astro JS theme',
+    Separator: '|',
+    SiteName: 'Nina Sperl Digital Marketing',
+    defaultDescription:
+        'Pinterest Marketing & Sichtbarkeitsstrategie für Selbstständige: Mit System zur Kundengewinnung – ohne Instagram-Stress. Jetzt mehr erfahren.',
 };
-  
-export const blogSetting = {
-  postsPerPage: 6   
-}
 
-export const themeSetting = {
-  theme: 'zeus'
-}
+export const blogSetting = {
+    postsPerPage: 6,
+};

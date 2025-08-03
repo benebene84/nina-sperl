@@ -21,35 +21,28 @@ export const featureLists: Record<string, FeatureList> = {
         features: [
             {
                 icon: Zap,
-                title: 'Lightning Fast Performance',
-                description: 'Optimized for speed and performance'
+                title: 'Pinterest Marketing',
+                description:
+                    'Durch ansprechende Pins, thematische Pinnwände und gezielte Keywords können Unternehmen ihre Reichweite erhöhen, Traffic auf ihre Website lenken und langfristig Kunden gewinnen. Besonders effektiv ist Pinterest für Lifestyle-, Mode-, Food- und DIY-Themen.',
             },
             {
                 icon: Shield,
-                title: 'SEO Optimized Structure',
-                description: 'Built with SEO best practices in mind'
+                title: 'Email / Funnel Management',
+                description:
+                    'E-Mail- und Funnel-Management umfasst den strategischen Aufbau und die Pflege automatisierter E-Mail-Kampagnen, um Interessenten systematisch zu Kunden zu machen. Dabei werden Kontakte durch einen Sales Funnel geführt – vom ersten Kontakt bis zum Kaufabschluss.',
             },
             {
                 icon: TabletSmartphone,
-                title: 'Responsive by Default',
-                description: 'Mobile-friendly out of the box'
+                title: 'Content Creation',
+                description:
+                    'Ziel ist es, die Zielgruppe zu informieren, zu unterhalten oder zum Handeln zu bewegen – etwa durch Blogartikel, Social-Media-Posts oder Website-Inhalte. Hochwertiger Content stärkt die Markenpräsenz, verbessert die Sichtbarkeit bei Suchmaschinen und fördert die Kundenbindung.',
             },
             {
                 icon: Smile,
-                title: 'Easy Customization',
-                description: 'Customize the theme to your liking'
+                title: 'Meinen Mann lieben',
+                description: 'Und sich für seine Arbeit erkenntlich zeigen.',
             },
-            {
-                icon: Type,
-                title: 'TypeScript Support',
-                description: 'Built with TypeScript in mind'
-            },
-            {
-                icon: CodeXml,
-                title: 'Minimal Dependencies',
-                description: 'Keep your project lightweight'
-            }
-        ]
+        ],
     },
     secondary: {
         id: 'secondary',
@@ -57,18 +50,18 @@ export const featureLists: Record<string, FeatureList> = {
             {
                 icon: Heart,
                 title: 'Made with Love',
-                description: 'Crafted with attention to detail'
+                description: 'Crafted with attention to detail',
             },
             {
                 icon: Coffee,
                 title: 'Always Fresh',
-                description: 'Regular updates and improvements'
+                description: 'Regular updates and improvements',
             },
             {
                 icon: Smile,
                 title: 'User Friendly',
-                description: 'Intuitive and easy to use'
-            }
-        ]
-    }
+                description: 'Intuitive and easy to use',
+            },
+        ],
+    },
 };
