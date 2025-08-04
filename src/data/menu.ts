@@ -10,7 +10,7 @@ type MenuItem = {
 export const headerMenu: MenuItem[] = [
     { name: 'Über mich', link: '/ueber-mich' },
     { name: 'Mein Angebot', link: '/angebot' },
-    { name: 'Meine Blogbeiträge', link: '/blog' },
+    { name: 'Meine Insights', link: '/insights' },
 ];
 
 export const footerMenu = [{ name: 'Style Guide', link: '/style-guide' }];

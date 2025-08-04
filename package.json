@@ -10,9 +10,6 @@
         "preview": "astro preview",
         "astro": "astro"
     },
-    "dependencies": {
-        "aos": "^2.3.4"
-    },
     "devDependencies": {
         "@astrojs/check": "^0.9.4",
         "@astrojs/sitemap": "^3.3.0",

@@ -4,8 +4,8 @@ export const siteConfig = {
     Socials: {
         LinkedIn: 'https://www.linkedin.com/in/nina-sperl-digital-marketing/',
         Email: 'info@ninasperl.de',
-        Phone: '+49 176 77777777',
-        Location: 'Berlin, Germany',
+        Phone: '+49 160 7931457',
+        Location: 'München, Deutschland',
     },
 };
 

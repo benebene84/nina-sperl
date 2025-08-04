@@ -1,13 +1,14 @@
 ---
 import Layout from '@layouts/Layout.astro';
-import InnerHero from '@components/sections/InnerHero.astro';
+import Hero from '@components/sections/Hero.astro';
 
-const heroContent = {
-    title: 'Über mich',
-    description: 'Über mich',
+const aboutMe = {
+    title: 'Ich bin Nina Sperl – Marketing-Managerin auf Zeit.',
+    description:
+        'Ich helfe Unternehmen dabei, ihr Marketing gezielt weiterzuentwickeln – mit einer Website, die überzeugt, Inhalten, die Vertrauen schaffen, und Systemen, die entlasten. Damit aus Sichtbarkeit echte Anfragen werden.',
 };
 ---
 
 <Layout title="Über mich" description="Über mich">
-    <InnerHero content={heroContent} />
+    <Hero content={aboutMe} />
 </Layout>

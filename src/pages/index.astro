@@ -3,15 +3,11 @@ import Layout from '@layouts/Layout.astro';
 import Hero from '@components/sections/Hero.astro';
 import SplitPanel from '@components/sections/SplitPanel.astro';
 import Features from '@components/sections/Features.astro';
-import Stats from '@components/sections/Stats.astro';
 import { featureLists } from '@data/features';
 import { statsLists } from '@data/stats';
-import Logos from '@components/sections/Logos.astro';
 import { logoLists } from '@data/logos';
-import CtaBanner from '@components/sections/CtaBanner.astro';
 import Faqs from '@components/sections/Faqs.astro';
 import { faqLists } from '@data/faqs';
-import RecentPosts from '@components/sections/RecentPosts.astro';
 import aboutMeImage from '../assets/images/home/nina-sperl.jpg';
 
 const seoTitle = 'Nina Sperl - Digital Marketing Strategin';
@@ -21,7 +17,7 @@ const seoDescription =
 const heroContent = {
     title: 'Marketing mit Struktur. Kommunikation mit Wirkung.',
     description:
-        'Ich bin Nina Sperl – Marketing-Managerin auf Zeit. Ich helfe Unternehmen dabei, ihr Marketing gezielt weiterzuentwickeln – mit einer Website, die überzeugt, Inhalten, die Vertrauen schaffen, und Systemen, die entlasten. Damit aus Sichtbarkeit echte Anfragen werden.',
+        'Ich bin Nina Sperl – Marketing-Managerin auf Zeit. Ich helfe Unternehmen dabei, ihr Marketing gezielt weiterzuentwickeln – mit einer Website, die überzeugt, Inhalten, die Vertrauen schaffen, und Systemen, die entlasten. Damit aus Sichtbarkeit echte Anfragen werden. Sie sind ein kleines oder wachsendes Unternehmen? Sie haben (noch) keine eigene Marketingabteilung – oder brauchen externen Fokus? Sie wollen raus aus dem „Wir müssten mal…“ – und rein in ein System, das Ergebnisse bringt? Dann ist das hier genau richtig.',
     buttons: [
         {
             text: 'Kostenloses Erstgespräch vereinbaren',
@@ -39,7 +35,7 @@ const heroContent = {
 };
 
 const featuresSection = {
-    eyebrow: 'Leistungen',
+    eyebrow: 'Mein Angebot an Sie',
     title: 'Leistungen​',
     description:
         'Ich übernehme für Sie genau das, was gerade notwendig ist – und helfe Ihnen, Ihr Marketing gezielt weiterzuentwickeln.',
@@ -113,19 +109,6 @@ const sideBySideStats = {
     },
 };
 
-const forWhomCta = {
-    eyebrow: 'Für wen das sinnvoll ist',
-    title: 'Für wen das sinnvoll ist',
-    description:
-        'Sie sind ein kleines oder wachsendes Unternehmen? Sie haben (noch) keine eigene Marketingabteilung – oder brauchen externen Fokus? Sie wollen raus aus dem „Wir müssten mal…“ – und rein in ein System, das Ergebnisse bringt? Dann ist das hier genau richtig.',
-    button: {
-        text: 'Lassen Sie uns sprechen ',
-        link: '/kontakt',
-        variant: 'primary' as const,
-        target: '_self' as const,
-    },
-};
-
 const logosSection = {
     eyebrow: 'Meine Kunden',
     logos: logoLists.main.logos,
@@ -152,10 +135,10 @@ const recentPostsSection = {
 
 <Layout footerCta={FooterCta} title={seoTitle} description={seoDescription}>
     <Hero content={heroContent} />
-    <SplitPanel content={aboutMe} imagePosition="right" background="light" padding="base" />
-    <SplitPanel content={aboutMe2} imagePosition="left" background="light" padding="base" />
+    <SplitPanel content={aboutMe} imagePosition="left" background="light" padding="base" />
+    <SplitPanel content={aboutMe2} imagePosition="right" background="light" padding="base" />
     <Features content={featuresSection} padding="base" background="base" />
-    <CtaBanner content={forWhomCta} variant="contained" background="light" />
+    <!-- <CtaBanner content={forWhomCta} variant="contained" background="light" /> -->
     <Faqs content={faqsSection} background="base" padding="base" />
     <!-- <RecentPosts
         content={recentPostsSection}
