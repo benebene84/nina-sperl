@@ -19,31 +19,37 @@ const seoDescription =
     'Ich unterstütze Unternehmen dabei, ihre Online-Präsenz gezielt weiterzuentwickeln – damit mehr Menschen verstehen, was Sie tun, warum es relevant ist und wie man Sie erreicht. Dafür kombiniere ich Strategie, Text und Umsetzung zu einem Marketing, das sichtbar macht, Vertrauen schafft und am Ende verkauft. Ohne laute Versprechen – aber mit klarer Wirkung.';
 
 const heroContent = {
-    title: 'Ich bin Nina Sperl – Marketing-Managerin auf Zeit.',
+    title: 'Marketing mit Struktur. Kommunikation mit Wirkung.',
     description:
-        'Ich unterstütze Unternehmen dabei, ihre Online-Präsenz gezielt weiterzuentwickeln – damit mehr Menschen verstehen, was Sie tun, warum es relevant ist und wie man Sie erreicht. Dafür kombiniere ich Strategie, Text und Umsetzung zu einem Marketing, das sichtbar macht, Vertrauen schafft und am Ende verkauft. Ohne laute Versprechen – aber mit klarer Wirkung.',
+        'Ich bin Nina Sperl – Marketing-Managerin auf Zeit. Ich helfe Unternehmen dabei, ihr Marketing gezielt weiterzuentwickeln – mit einer Website, die überzeugt, Inhalten, die Vertrauen schaffen, und Systemen, die entlasten. Damit aus Sichtbarkeit echte Anfragen werden.',
     buttons: [
         {
-            text: 'Jetzt kontaktieren',
+            text: 'Kostenloses Erstgespräch vereinbaren',
             link: '/contact',
             target: '_self',
             variant: 'primary' as const,
         },
         {
-            text: 'Ein secondary CTA',
-            link: 'https://github.com/rspisarski/titan-core',
-            target: '_blank',
+            text: 'Mehr erfahren',
+            link: '/ueber-mich',
+            target: '_self',
             variant: 'secondary' as const,
         },
     ],
 };
 
 const featuresSection = {
-    eyebrow: 'Was ich mache',
-    title: 'Mein Angebot​',
+    eyebrow: 'Leistungen',
+    title: 'Leistungen​',
     description:
-        'Eine durchdachte Strategie für deine Online-Präsenz, die deine Sichtbarkeit steigert und deinen Umsatz erhöht.',
+        'Ich übernehme für Sie genau das, was gerade notwendig ist – und helfe Ihnen, Ihr Marketing gezielt weiterzuentwickeln.',
     features: featureLists.main.features,
+    button: {
+        text: 'Jetzt Leistungen im Detail ansehen',
+        link: '/ueber-mich',
+        target: '_self',
+        variant: 'secondary' as const,
+    },
 };
 
 const FooterCta = {
@@ -60,17 +66,28 @@ const FooterCta = {
 };
 
 const aboutMe = {
-    eyebrow: 'Über mich',
-    headline: 'Sichtbarkeitsstrategin',
+    eyebrow: 'Über mich – und warum das wichtig ist',
+    headline: 'Ich denke nicht nur mit – ich bringe auf den Punkt, was wirklich zählt.',
     description:
-        'Ich entwickle durchdachte Marketing-Ökosysteme, die deine Online-Präsenz gezielt in einen profitablen Kundenmagneten verwandeln – effizient, strukturiert und mit Fokus auf Wirkung statt Aktionismus. Als strategische Sparringspartnerin an deiner Seite machen wir deine Expertise sichtbar, positionieren deine Marke klar und schaffen die Grundlage für planbaren Umsatz.',
+        'Ich bin Strategin, Texterin und Projektpartnerin mit 12 Jahren Erfahrung in Marketing und Kommunikation – unter anderem bei Bosch Hausgeräte. Heute begleite ich Unternehmen, die mehr wollen als schöne Folien: mehr Klarheit, mehr Struktur, mehr Wirkung. Was mich auszeichnet: Ich kombiniere Strategie mit Umsetzung. Was wir gemeinsam entwickeln, landet nicht in Präsentationen – sondern online. Als Website, Funnel, Content oder System, das dauerhaft trägt.',
+    image: {
+        src: aboutMeImage,
+        alt: 'Nina Sperl',
+    },
+};
+
+const aboutMe2 = {
+    eyebrow: 'Was wir gemeinsam erreichen',
+    headline: 'Marketing, das klar macht, was Sie tun – und warum man bei Ihnen richtig ist.',
+    description:
+        'Ich entwickle mit Ihnen eine digitale Präsenz, die nicht nur professionell aussieht, sondern verständlich macht, was Sie anbieten – und gezielt die richtigen Kund:innen anzieht. Ob Website, Content, E-Mail oder Struktur im Hintergrund: Wir arbeiten ergebnisorientiert, in Etappen, ohne Marketingshow – aber mit messbarem Effekt.',
     image: {
         src: aboutMeImage,
         alt: 'Nina Sperl',
     },
     buttons: [
         {
-            text: 'Mehr über mich erfahren',
+            text: 'So sieht das in der Praxis aus',
             link: '/about',
             variant: 'secondary' as const,
         },
@@ -96,14 +113,14 @@ const sideBySideStats = {
     },
 };
 
-const mainCta = {
+const forWhomCta = {
     eyebrow: 'Build Blocks',
-    title: 'Ready-to-Use Components',
+    title: 'Für wen das sinnvoll ist',
     description:
-        'Save development time with our pre-built, accessible components. Each one is designed to integrate seamlessly with your projects while maintaining excellent performance.',
+        'Sie sind ein kleines oder wachsendes Unternehmen. Sie haben (noch) keine eigene Marketingabteilung – oder brauchen externen Fokus. Sie wollen raus aus dem „Wir müssten mal…“ – und rein in ein System, das Ergebnisse bringt. Dann ist das hier genau richtig.',
     button: {
-        text: 'View All Components',
-        link: '/components',
+        text: 'Lassen Sie uns sprechen ',
+        link: '/kontakt',
         variant: 'primary' as const,
         target: '_self' as const,
     },
@@ -136,16 +153,18 @@ const recentPostsSection = {
 <Layout footerCta={FooterCta} title={seoTitle} description={seoDescription}>
     <Hero content={heroContent} />
     <SplitPanel content={aboutMe} imagePosition="right" background="light" padding="base" />
+    <SplitPanel content={aboutMe2} imagePosition="left" background="light" padding="base" />
     <Features content={featuresSection} padding="base" background="base" />
-    <RecentPosts
+    <CtaBanner content={forWhomCta} variant="contained" background="light" paddingBottom="base" />
+    <Faqs content={faqsSection} background="base" padding="base" />
+    <!-- <RecentPosts
         content={recentPostsSection}
         background="light"
         padding="base"
         postsToShow={3}
         category="Theme Usage"
-    />
-    <!-- <CtaBanner content={mainCta} variant="contained" background="light" paddingBottom="base" /> -->
+    /> -->
+
     <!-- <Logos content={logosSection} background="base" padding="small" /> -->
     <!-- <Stats content={sideBySideStats} background="dark" padding="base" /> -->
-    <Faqs content={faqsSection} background="base" padding="base" />
 </Layout>

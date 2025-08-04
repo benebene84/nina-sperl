@@ -21,26 +21,31 @@ export const featureLists: Record<string, FeatureList> = {
         features: [
             {
                 icon: Zap,
-                title: 'Pinterest Marketing',
+                title: 'Website & Texte',
                 description:
-                    'Durch ansprechende Pins, thematische Pinnwände und gezielte Keywords können Unternehmen ihre Reichweite erhöhen, Traffic auf ihre Website lenken und langfristig Kunden gewinnen. Besonders effektiv ist Pinterest für Lifestyle-, Mode-, Food- und DIY-Themen.',
+                    'Struktur, Nutzerführung und Inhalte, die Vertrauen schaffen – und zur Anfrage führen.',
             },
             {
                 icon: Shield,
-                title: 'Email / Funnel Management',
+                title: 'E-Mail & Funnel',
                 description:
-                    'E-Mail- und Funnel-Management umfasst den strategischen Aufbau und die Pflege automatisierter E-Mail-Kampagnen, um Interessenten systematisch zu Kunden zu machen. Dabei werden Kontakte durch einen Sales Funnel geführt – vom ersten Kontakt bis zum Kaufabschluss.',
+                    'Vom Leadmagnet bis zur automatisierten E-Mail-Strecke: Für mehr Anfragen und weniger Aufwand.',
             },
             {
                 icon: TabletSmartphone,
-                title: 'Content Creation',
+                title: 'Content & Sichtbarkeit',
                 description:
-                    'Ziel ist es, die Zielgruppe zu informieren, zu unterhalten oder zum Handeln zu bewegen – etwa durch Blogartikel, Social-Media-Posts oder Website-Inhalte. Hochwertiger Content stärkt die Markenpräsenz, verbessert die Sichtbarkeit bei Suchmaschinen und fördert die Kundenbindung.',
+                    'Blogartikel, Webseiten, Formate – gezielt geplant, gut geschrieben, suchmaschinenfreundlich.',
             },
             {
                 icon: Smile,
-                title: 'Meinen Mann lieben',
-                description: 'Und mich für seine Arbeit erkenntlich zeigen.',
+                title: 'Social Media Strategie',
+                description: 'Präsenz auf den Kanälen, die für Ihr Unternehmen sinnvoll sind – mit Plan statt Dauerstress.',
+            },
+            {
+                icon: Smile,
+                title: 'Projektleitung & Sparring',
+                description: 'Ich begleite Prozesse, halte Projekte auf Kurs und koordiniere, was liegen geblieben ist.',
             },
         ],
     },
