@@ -37,7 +37,7 @@ const isCurrentPage = (link: string) => {
                                         class:list={[
                                             'text-small font-medium rounded-md px-2 py-1 focus:outline-none focus:ring-2 focus:ring-nav-text-active',
                                             isCurrentPage(item.link)
-                                                ? 'text-nav-text-current font-semibold'
+                                                ? 'text-nav-text hover:text-nav-text-hover font-semibold'
                                                 : 'text-nav-text hover:text-nav-text-hover',
                                         ]}
                                         aria-current={isCurrentPage(item.link) ? 'page' : undefined}
