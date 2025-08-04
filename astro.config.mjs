@@ -10,9 +10,6 @@ export default defineConfig({
     site,
     vite: {
         plugins: [tailwindcss()],
-        optimizeDeps: {
-            include: ['aos'],
-        },
     },
     markdown: {
         shikiConfig: {
