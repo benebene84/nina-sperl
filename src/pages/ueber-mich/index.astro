@@ -1,14 +1,36 @@
 ---
 import Layout from '@layouts/Layout.astro';
 import Hero from '@components/sections/Hero.astro';
+import Faqs from '@components/sections/Faqs.astro';
+import { faqLists } from '@data/faqs';
+import CtaBanner from '@components/sections/CtaBanner.astro';
 
 const aboutMe = {
     title: 'Ich bin Nina Sperl – Marketing-Managerin auf Zeit.',
     description:
         'Ich helfe Unternehmen dabei, ihr Marketing gezielt weiterzuentwickeln – mit einer Website, die überzeugt, Inhalten, die Vertrauen schaffen, und Systemen, die entlasten. Damit aus Sichtbarkeit echte Anfragen werden.',
 };
+
+const faqs = {
+    eyebrow: 'FAQ',
+    title: 'Häufig gestellte Fragen',
+    description:
+        'Hier finden Sie Antworten auf Fragen, die mir rund um meine Arbeit und meinen Ansatz besonders oft gestellt werden.',
+    faqs: faqLists.aboutMe.faqs,
+};
+
+const ctaBanner = {
+    title: 'Überzeugt?',
+    description: 'Lernen Sie mich in einem unverbindlichen Gespräch kennen',
+    button: {
+        text: 'Kennenlerngespräch vereinbaren',
+        link: '/kontakt',
+    },
+};
 ---
 
 <Layout title="Über mich" description="Über mich">
     <Hero content={aboutMe} />
+    <Faqs content={faqs} background="light" padding="small" />
+    <CtaBanner content={ctaBanner} variant="full-width" background="base" padding="small" />
 </Layout>

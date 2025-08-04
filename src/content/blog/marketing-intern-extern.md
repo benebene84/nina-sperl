@@ -1,7 +1,7 @@
 ---
 title: 'Marketing auslagern oder intern machen? Warum externe Expert:innen der Wachstumstreiber kleiner Unternehmen sind'
 excerpt: 'Externe Marketing-Unterstützung kann kleinen Unternehmen und Selbstständigen entscheidenden Vorsprung bringen. Erfahre, warum sich die Investition lohnt – auch am Anfang.'
-featuredImage: './images/titan-studio-themes.jpg'
+featuredImage: './images/insights-marketing-extern.png'
 publishDate: '2025-08-04'
 publish: true
 categories: ['Marketing']

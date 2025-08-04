@@ -1,7 +1,7 @@
 ---
 title: 'Sichtbar werden ohne Social Media: Diese 3 Marketingwege funktionieren langfristig'
 excerpt: 'Jeden Tag posten, sichtbar sein, performen – und am Ende trotzdem keine echten Anfragen? Wenn du dich vom Social-Media-Druck lösen willst, bist du hier richtig.'
-featuredImage: './images/titan-studio-themes.jpg'
+featuredImage: './images/insights-social-media.png'
 publishDate: '2025-08-04'
 publish: true
 categories: ['Marketing']

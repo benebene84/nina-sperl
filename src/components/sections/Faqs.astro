@@ -55,7 +55,7 @@ const textColor = getTextColor(background);
                                 {question}
                             </span>
                             <div class="overflow-hidden">
-                                <div class:list={['pt-4 pr-8 text-small', textColor]}>{answer}</div>
+                                <div class:list={['pt-4 pr-8 text-small', textColor]} set:html={answer} />
                             </div>
                         </Details>
                     ))
