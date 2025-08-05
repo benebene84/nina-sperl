@@ -9,7 +9,7 @@ interface Content {
     eyebrow?: string;
     headline: string;
     subheadline?: string;
-    description?: string;
+    description?: string | any;
     image: {
         src: string | any;
         alt?: string;
@@ -81,7 +81,7 @@ const textColor = getTextColor(background);
                 {eyebrow && <Eyebrow text={eyebrow} background={background} />}
                 <h2 class={textColor}>{headline}</h2>
                 {subheadline && <h3 class:list={['mt-4 text-h5', textColor]}>{subheadline}</h3>}
-                {description && <p class:list={['mt-6 text-base opacity-90', textColor]}>{description}</p>}
+                {description && <div class:list={['mt-6 text-base opacity-90', textColor]} set:html={description} />}
 
                 {
                     buttons.length > 0 && (

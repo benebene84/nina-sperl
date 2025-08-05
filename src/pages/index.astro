@@ -17,7 +17,7 @@ const seoDescription =
 const heroContent = {
     title: 'Marketing mit Struktur. Kommunikation mit Wirkung.',
     description:
-        'Ich bin Nina Sperl – Marketing-Managerin auf Zeit. Ich helfe Unternehmen dabei, ihr Marketing gezielt weiterzuentwickeln – mit einer Website, die überzeugt, Inhalten, die Vertrauen schaffen, und Systemen, die entlasten. Damit aus Sichtbarkeit echte Anfragen werden. Sie sind ein kleines oder wachsendes Unternehmen? Sie haben (noch) keine eigene Marketingabteilung – oder brauchen externen Fokus? Sie wollen raus aus dem „Wir müssten mal…“ – und rein in ein System, das Ergebnisse bringt? Dann ist das hier genau richtig.',
+        'Ich bin Nina Sperl – Marketing-Managerin auf Zeit. Ich helfe kleinen Unternehmen, die offline erfolgreich sind, aber digital noch nicht dort stehen, wo sie gerne wären. Gemeinsam bauen wir eine Online-Präsenz, die klar zeigt, was Sie tun – und neue Kund:innen gezielt anzieht. Mit Strategie, Text und Umsetzung. Ohne Umwege. Ohne Overhead.',
     buttons: [
         {
             text: 'Kostenloses Erstgespräch vereinbaren',
@@ -36,9 +36,8 @@ const heroContent = {
 
 const featuresSection = {
     eyebrow: 'Mein Angebot an Sie',
-    title: 'Leistungen​',
-    description:
-        'Ich übernehme für Sie genau das, was gerade notwendig ist – und helfe Ihnen, Ihr Marketing gezielt weiterzuentwickeln.',
+    title: 'Leistungen – was konkret möglich ist',
+    description: 'Ich übernehme für Sie genau das, was nötig ist – nicht mehr, nicht weniger.',
     features: featureLists.main.features,
     button: {
         text: 'Jetzt Leistungen im Detail ansehen',
@@ -63,9 +62,9 @@ const FooterCta = {
 
 const aboutMe = {
     eyebrow: 'Über mich – und warum das wichtig ist',
-    headline: 'Ich denke nicht nur mit – ich bringe auf den Punkt, was wirklich zählt.',
+    headline: 'Ich bringe Struktur ins Marketing – und Klarheit in die Kommunikation.',
     description:
-        'Ich bin Strategin, Texterin und Projektpartnerin mit 12 Jahren Erfahrung in Marketing und Kommunikation – unter anderem bei Bosch Hausgeräte. Heute begleite ich Unternehmen, die mehr wollen als schöne Folien: mehr Klarheit, mehr Struktur, mehr Wirkung. Was mich auszeichnet: Ich kombiniere Strategie mit Umsetzung. Was wir gemeinsam entwickeln, landet nicht in Präsentationen – sondern online. Als Website, Funnel, Content oder System, das dauerhaft trägt.',
+        'Ich bin Strategin, Texterin und Projektpartnerin mit 12 Jahren Erfahrung – unter anderem bei Bosch Hausgeräte. Heute arbeite ich mit Unternehmen, die keine Marketingabteilung haben (oder nicht mehr aus ihr rausholen) – und digital sichtbarer werden wollen, ohne sich zu verzetteln. Was mich auszeichnet: Ich kombiniere strategisches Denken mit pragmatischer Umsetzung. Was wir gemeinsam entwickeln, landet nicht in Präsentationen – sondern live auf Ihrer Website, im E-Mail-Funnel oder im Kopf Ihrer Kund:innen.',
     image: {
         src: aboutMeImage,
         alt: 'Nina Sperl',
@@ -82,9 +81,9 @@ const aboutMe = {
 
 const aboutMe2 = {
     eyebrow: 'Was wir gemeinsam erreichen',
-    headline: 'Marketing, das klar macht, was Sie tun – und warum man bei Ihnen richtig ist.',
+    headline: 'Ihre digitale Präsenz – endlich klar, professionell und wirksam.',
     description:
-        'Ich entwickle mit Ihnen eine digitale Präsenz, die nicht nur professionell aussieht, sondern verständlich macht, was Sie anbieten – und gezielt die richtigen Kund:innen anzieht. Ob Website, Content, E-Mail oder Struktur im Hintergrund: Wir arbeiten ergebnisorientiert, in Etappen, ohne Marketingshow – aber mit messbarem Effekt.',
+        'Ich entwickle mit Ihnen eine Marketingstruktur, die zeigt, wofür Sie stehen – und wie man mit Ihnen arbeiten kann. Ob Website, Content, E-Mail oder Struktur im Hintergrund: Wir bauen ein System, das nicht laut ist, sondern überzeugend. Kein Dauer-Posten. Kein Tool-Chaos. Sondern: Wirkung mit Plan.',
     image: {
         src: offerImage,
         alt: 'Nina Sperl',
@@ -106,12 +105,19 @@ const faqsSection = {
 };
 
 const ctaBanner = {
-    title: 'Überzeugt?',
-    description: 'Lernen Sie mich in einem unverbindlichen Gespräch kennen',
+    title: 'Sie wissen, dass online mehr möglich wäre – aber Ihnen fehlt der Plan?',
+    description:
+        'Ich unterstütze Sie dabei, gezielt sichtbar zu werden – mit Klarheit, Struktur und einer Umsetzung, die wirklich zu Ihnen passt.',
     button: {
-        text: 'Kennenlerngespräch vereinbaren',
+        text: 'Jetzt kostenloses Erstgespräch vereinbaren',
         link: '/kontakt',
     },
+};
+
+const whoIsThisFor = {
+    title: 'Für wen das sinnvoll ist',
+    description:
+        '<ul><li>Ihr Unternehmen läuft – aber online sind Sie kaum sichtbar</li><li>Sie wollen digital wachsen, ohne ein Marketing-Team aufbauen zu müssen</li><li> Sie wünschen sich Klarheit, Struktur und jemanden, der das Thema endlich anpackt</li></ul>',
 };
 ---
 
@@ -120,6 +126,7 @@ const ctaBanner = {
     <SplitPanel content={aboutMe} imagePosition="left" background="light" padding="base" />
     <SplitPanel content={aboutMe2} imagePosition="right" background="light" padding="base" />
     <Features content={featuresSection} padding="base" background="base" />
+    <CtaBanner content={whoIsThisFor} variant="full-width" background="base" paddingBottom="small" />
     <Faqs content={faqsSection} background="light" padding="base" />
     <CtaBanner content={ctaBanner} variant="full-width" background="base" padding="small" />
 </Layout>

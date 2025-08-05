@@ -23,29 +23,62 @@ export const featureLists: Record<string, FeatureList> = {
                 icon: MonitorSmartphone,
                 title: 'Website & Texte',
                 description:
-                    'Struktur, Nutzerführung und Inhalte, die Vertrauen schaffen – und zur Anfrage führen.',
+                    'Klarer Aufbau, Inhalte, die verstanden werden – und eine Website, die nicht nur nett aussieht, sondern verkauft.',
             },
             {
                 icon: Mails,
                 title: 'E-Mail & Funnel',
                 description:
-                    'Vom Leadmagnet bis zur automatisierten E-Mail-Strecke: Für mehr Anfragen und weniger Aufwand.',
+                    'Systeme, die Interessent:innen in Kund:innen verwandeln – automatisiert, DSGVO-konform und menschlich.',
             },
             {
                 icon: Rss,
                 title: 'Content & Sichtbarkeit',
                 description:
-                    'Blogartikel, Webseiten, Formate – gezielt geplant, gut geschrieben, suchmaschinenfreundlich.',
+                    'Positionierung, die online ankommt – in Blogartikeln, Webseiten oder gezieltem Fachcontent.',
             },
             {
                 icon: MessageCircle,
                 title: 'Social Media Strategie',
-                description: 'Präsenz auf den Kanälen, die für Ihr Unternehmen sinnvoll sind – mit Plan statt Dauerstress.',
+                description: 'Präsenz auf den Kanälen, die wirklich zu Ihnen passen. Kein Druck, sondern Klarheit.',
             },
             {
                 icon: Presentation,
                 title: 'Projektleitung & Sparring',
-                description: 'Ich begleite Prozesse, halte Projekte auf Kurs und koordiniere, was liegen geblieben ist.',
+                description: 'Ich halte Marketingvorhaben auf Kurs – damit sie nicht irgendwo stecken bleiben.',
+            },
+        ],
+    },
+    offer: {
+        id: 'offer',
+        features: [
+            {
+                icon: MonitorSmartphone,
+                title: 'Website & Texte',
+                description:
+                    'Ich entwickle oder überarbeite Ihre Website – mit einer klaren Struktur, verständlichen Inhalten und Handlungsführung, die nicht überfordert, sondern führt.',
+            },
+            {
+                icon: Mails,
+                title: 'E-Mail & Funnel',
+                description:
+                    'Sie gewinnen neue Kontakte – aber verlieren sie wieder? Ich entwickle ein System, das Interessent:innen in Kund:innen verwandelt: mit Leadmagnet, E-Mail-Serie und klarem Ziel.',
+            },
+            {
+                icon: Rss,
+                title: 'Content & Sichtbarkeit',
+                description:
+                    'Ich helfe Ihnen, Inhalte zu entwickeln, die gefunden werden – bei Google, auf Ihrer Seite, über Empfehlungen. Klar positioniert, strategisch aufgebaut.',
+            },
+            {
+                icon: MessageCircle,
+                title: 'Social Media Strategie',
+                description: 'Nicht jedes Unternehmen muss auf Instagram. Aber die richtigen Kanäle gezielt zu bespielen, lohnt sich – wenn man weiß, warum. Ich helfe Ihnen, das sinnvoll anzugehen.',
+            },
+            {
+                icon: Presentation,
+                title: 'Projektleitung & Sparring',
+                description: 'Ich koordiniere externe Partner, halte Prozesse auf Kurs und begleite die Umsetzung – damit das, was geplant wird, auch fertig wird.',
             },
         ],
     },

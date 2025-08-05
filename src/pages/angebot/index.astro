@@ -1,13 +1,85 @@
 ---
 import Layout from '@layouts/Layout.astro';
-import InnerHero from '@components/sections/InnerHero.astro';
+import Hero from '@components/sections/Hero.astro';
+import SplitPanel from '@components/sections/SplitPanel.astro';
+import offer1Image from '@assets/images/home/meet-the-team.jpg';
+import CtaBanner from '@components/sections/CtaBanner.astro';
+import Features from '@components/sections/Features.astro';
+import { featureLists } from '@data/features';
 
 const heroContent = {
-    title: 'Angebot',
-    description: 'Angebot',
+    title: 'Das Fundament für Ihre digitale Sichtbarkeit – professionell, machbar, wirksam.',
+    description:
+        'Sie haben Ihr Unternehmen aufgebaut, etabliert, stabil gemacht. Ihre Leistungen sind gefragt. Ihre Kund:innen kommen – oft auf Empfehlung. Das Business läuft. Aber wenn es um digitales Marketing geht, merken meine Kunden: Da fehlt der Überblick. Da fehlt die Struktur. Und oft auch die Zeit. „Wir wissen, dass wir online mehr machen müssten – aber wir wissen nicht, wie und womit wir anfangen sollen.“ Wenn Sie sich darin wiederfinden, sind Sie hier genau richtig.',
+};
+
+const offer1 = {
+    headline: 'Was Sie mit mir erreichen',
+    description: `Ich helfe Ihnen nicht, „ein bisschen was online“ zu machen. Ich helfe Ihnen, Ihr Marketing so aufzustellen, dass es zeigt, was Ihr Unternehmen leistet – und warum genau Sie die richtige Wahl sind. Klar, fokussiert, professionell.`,
+    image: {
+        src: offer1Image,
+        alt: 'Nina Sperl',
+    },
+};
+
+const offer2 = {
+    title: 'Konkrete Ergebnisse meiner Arbeit:',
+    description: `
+        <ul class="flex flex-col gap-2 md:gap-4">
+            <li>✓ Eine Website, die verständlich macht, was Sie tun – und wie man mit Ihnen zusammenarbeitet</li>
+            <li>✓ Texte und Inhalte, die Vertrauen aufbauen und Ihre Werte transportieren</li>
+            <li>✓ Struktur und Klarheit: für Ihre Sichtbarkeit, Ihre Kanäle, Ihre Prozesse</li>
+            <li>✓ Ein Marketing-Setup, das zu Ihren Ressourcen passt – und dauerhaft tragfähig ist</li>
+            <li>✓ Klarheit, wie Sie digital weiter wachsen können – ohne sich zu verzetteln</li>
+        </ul>`,
+};
+
+const offer3 = {
+    eyebrow: 'Mein Angebot an Sie',
+    title: 'Leistungen im Überblick',
+    features: featureLists.main.features,
+};
+
+const offer4 = {
+    title: 'Wie die Zusammenarbeit abläuft',
+    description: `
+        <ol class="flex flex-col gap-2 md:gap-4 list-decimal pl-8">
+            <li><strong>Erstgespräch:</strong> Wir erkunden, wo Sie stehen – und wie ich Sie unterstützen kann.</li>
+            <li><strong>Angebot:</strong> Sie bekommen ein modulares Angebot, das zu Ihrem Bedarf passt – nicht zu einer vorgefertigten Lösung.</li>
+            <li><strong>Strategie & Inhalte:</strong> Wir definieren, was Sie sagen wollen, wie – und wo das am meisten bringt.</li>
+            <li><strong>Umsetzung & Begleitung:</strong> Ich übernehme die Umsetzung oder arbeite eng mit Ihnen bzw. Ihrem Team zusammen.</li>
+            <li><strong>Übergabe oder laufende Begleitung:</strong> Je nach Bedarf: Projektabschluss oder längerfristige Unterstützung auf Zeit.</li>
+        </ol>`,
+};
+
+const offer5 = {
+    title: 'Für wen das passt',
+    description: `
+        <ul class="flex flex-col gap-2 md:gap-4">
+            <li>✓ Für kleine Unternehmen, die viel leisten – aber online noch keinen klaren Auftritt haben</li>
+            <li>✓ Für Inhaber:innen, die wissen: Es läuft – aber für den nächsten Schritt fehlt Struktur</li>
+            <li>✓ Für alle, die nicht nur Beratung wollen, sondern jemanden, der mitdenkt und umsetzt</li>
+        </ul>`,
+};
+
+const offer6 = {
+    title: 'Nächster Schritt',
+    description:
+        'Wenn Sie wissen, dass Sie digital sichtbarer werden sollten – aber Ihnen bisher der Plan oder die Zeit gefehlt hat, dann lassen Sie uns sprechen. Ich helfe Ihnen, Klarheit zu gewinnen, Prioritäten zu setzen – und Marketing umzusetzen, das Wirkung zeigt.',
+    button: {
+        text: 'Jetzt unverbindlich Erstgespräch vereinbaren',
+        link: '/kontakt',
+        variant: 'primary' as const,
+    },
 };
 ---
 
-<Layout title="Angebot" description="Angebot">
-    <InnerHero content={heroContent} />
+<Layout title="Das Fundament für Ihre digitale Sichtbarkeit – professionell, machbar, wirksam." description="Angebot">
+    <Hero content={heroContent} />
+    <SplitPanel content={offer1} imagePosition="left" background="light" padding="base" />
+    <CtaBanner content={offer2} variant="full-width" background="base" textAlign="start" padding="small" />
+    <Features content={offer3} padding="base" background="base" />
+    <CtaBanner content={offer4} variant="full-width" background="light" textAlign="start" padding="small" />
+    <CtaBanner content={offer5} variant="full-width" background="light" textAlign="start" paddingBottom="small" />
+    <CtaBanner content={offer6} variant="full-width" background="base" textAlign="start" padding="small" />
 </Layout>
