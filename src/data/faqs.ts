@@ -66,7 +66,7 @@ export const faqLists: Record<string, FaqList> = {
                 answer: 'Marketing ist kein Sofortverkauf – aber richtig umgesetzt, merken Sie schnell einen Unterschied: bessere Anfragen, klarere Rückmeldungen, mehr Vertrauen. Wir besprechen realistische Ziele und legen messbare Meilensteine fest.',
             },
             {
-                question: 'Bietest du auch einzelne Leistungen an – oder nur komplette Pakete?',
+                question: 'Bieten Sie auch einzelne Leistungen an – oder nur komplette Pakete?',
                 answer: 'Ich denke immer ganzheitlich, aber nicht alles muss auf einmal passieren. Je nach Bedarf kann ich einzelne Bereiche übernehmen – z. B. Texte, Funnel, Website-Struktur oder Projektleitung.',
             },
             {
@@ -78,7 +78,7 @@ export const faqLists: Record<string, FaqList> = {
                 answer: 'Ich arbeite eigenständig, mit klarer Struktur, Wochenplänen und kurzer Abstimmung per E-Mail oder Video. Sie müssen nicht viel vorbereiten – ich halte Sie auf dem Laufenden, ohne Sie zu überfordern.',
             },
             {
-                question: 'Übernimmst du auch die technische Umsetzung?',
+                question: 'Übernehmen Sie auch die technische Umsetzung?',
                 answer: 'Ich kümmere mich um Inhalte, Struktur und Nutzerführung. Ich kann viel im Bereich Design und Technik selbst machen. Für spezielle Anforderungen arbeite ich mit Spezialist:innen zusammen – oder koordiniere Ihre bestehenden Partner.',
             },
             {

@@ -1,14 +1,14 @@
 ---
-title: 'Warum schönes Design nicht reicht: Was deine Website wirklich verkaufsstark macht'
-excerpt: 'Deine Website sieht gut aus, aber bringt keine Anfragen? Erfahre, woran es liegt – und wie du mit Strategie, Struktur & klarer Sprache wirklich sichtbar wirst.'
+title: 'Warum schönes Design nicht reicht: Was ihre Website wirklich verkaufsstark macht'
+excerpt: 'Ihre Website sieht gut aus, aber bringt keine Anfragen? Erfahre, woran es liegt – und wie Sie mit Strategie, Struktur & klarer Sprache wirklich sichtbar wirst.'
 featuredImage: './images/titan-studio-themes.jpg'
 publishDate: '2025-08-04'
 publish: true
 categories: ['Marketing']
 
 seo:
-    title: 'Deine Website sieht gut aus, aber bringt keine Anfragen? Erfahre, woran es liegt – und wie du mit Strategie, Struktur & klarer Sprache wirklich sichtbar wirst.'
-    description: 'Du willst Kunden gewinnen, ohne täglich auf Instagram zu posten? Hier erfährst du 3 nachhaltige Marketingstrategien, die wirklich funktionieren – auch ohne Social Media.'
+    title: 'Ihre Website sieht gut aus, aber bringt keine Anfragen? Erfahre, woran es liegt – und wie Sie mit Strategie, Struktur & klarer Sprache wirklich sichtbar wirst.'
+    description: 'Sie wollen Kunden gewinnen, ohne täglich auf Instagram zu posten? Hier erfähren Sie 3 nachhaltige Marketingstrategien, die wirklich funktionieren – auch ohne Social Media.'
 ---
 
 ## „Aber meine Website sieht doch eigentlich gut aus …“
@@ -21,20 +21,20 @@ Was heißt das?
 Sie holen niemanden ab. Sie lösen keine Handlung aus.  
 Sie sehen aus wie ein Schaufenster – nur ohne Einladung, ohne Verkäufer:in, ohne Klarheit.
 
-Das liegt nicht daran, dass du etwas falsch gemacht hast.  
+Das liegt nicht daran, dass Sie etwas falsch gemacht haben.  
 Sondern daran, dass viele Websites **vom Design her gedacht werden – und nicht von der Wirkung.**
 Und genau hier liegt der Schlüssel.
 
 ## Was eine Website heute wirklich leisten muss
 
-Deine Website ist kein digitales Poster.  
-Sie ist dein wichtigstes Werkzeug für Sichtbarkeit, Vertrauen und Conversion.
+Ihre Website ist kein digitales Poster.  
+Sie ist ihr wichtigstes Werkzeug für Sichtbarkeit, Vertrauen und Conversion.
 
 Und dafür braucht es mehr als Ästhetik.  
 Eine gute Website …
 
-- bringt in wenigen Sekunden auf den Punkt, **was du anbietest und für wen**
-- führt deine Besucher:innen durch eine **klare Struktur** – vom ersten Klick bis zur Kontaktaufnahme
+- bringt in wenigen Sekunden auf den Punkt, **was Sie anbieten und für wen**
+- führt ihre Besucher:innen durch eine **klare Struktur** – vom ersten Klick bis zur Kontaktaufnahme
 - baut **Vertrauen** auf, ohne laut zu schreien
 - löst eine Handlung aus – ob Download, Terminbuchung oder Kauf
 - funktioniert **mobil**, lädt schnell, ist sauber aufgebaut und messbar
@@ -44,7 +44,7 @@ Vielleicht. Aber es ist machbar – mit Klarheit, Strategie und dem richtigen Fo
 
 ## Die häufigsten Gründe, warum Websites nicht konvertieren
 
-Wenn ich Website-Audits durchführe, sehe ich fast immer dieselben Baustellen – ganz egal, ob es sich um Coaches, Agenturen oder lokale Dienstleister:innen handelt:
+Wenn ich Website-Audits durchführe, sehe ich fast immer dieselben Baustellen – ganz egal, ob es sich um Coaches, Agenturen oder Unternehmen handelt:
 
 ### 1. Kein klarer Einstieg
 
@@ -59,7 +59,7 @@ Ein starker Einstieg braucht einen Hook, ein Nutzenversprechen und eine klare An
 ### 2. Kein Vertrauenstrigger
 
 Design ist gut – aber **Vertrauen entsteht durch Inhalte.**  
-Wer bist du? Wofür stehst du? Was sagen andere über dich?  
+Wer sind Sie? Wofür stehen Sie? Was sagen andere über Sie?  
 Fehlen solche Elemente (z. B. Kundenstimmen, klare Sprache, echte Einblicke), bleibt deine Website „schön – aber austauschbar“.
 
 ### 3. Kein klarer Weg zum Ziel
@@ -72,13 +72,13 @@ Besucher:innen müssen raten, was als Nächstes passiert – und springen ab.
 
 Texte, die für „alle“ geschrieben sind, erreichen am Ende niemanden.  
 Zu viele „wir glauben an …“-Sätze, zu wenig greifbare Aussagen.  
-Wer deine Seite besucht, will sich wiedererkennen – nicht raten, ob dein Angebot zu ihm passt.
+Wer ihre Seite besucht, will sich wiedererkennen – nicht raten, ob dein Angebot zu ihm passt.
 
 ### 5. Kein Datenblick
 
 Viele Websites laufen – aber niemand schaut hin.  
 Kein Tracking, keine Auswertung, keine Heatmaps, keine Scrolltiefe.  
-Ohne Zahlen kannst du nicht wissen, was funktioniert – und was nicht.
+Ohne Zahlen können Sie nicht wissen, was funktioniert – und was nicht.
 
 ## Strategie schlägt Tools – und Design folgt dem Ziel
 
@@ -97,21 +97,21 @@ Strategie kommt zuerst.
 Danach Struktur, Inhalte, Sprache, Technik.  
 Und dann folgt das Design – als Ausdruck dieser Klarheit, nicht als Selbstzweck.
 
-## Fazit: Deine Website darf mehr als schön sein – sie darf für dich arbeiten
+## Fazit: Ihre Website darf mehr als schön sein – sie darf für Sie arbeiten
 
 Eine gute Website denkt mit.  
 Sie beantwortet Fragen, ohne zu überfordern.  
 Sie macht neugierig, ohne zu drängen.  
 Sie verkauft – ohne zu schreien.
 
-Wenn du schon eine Website hast, aber das Gefühl: **„Irgendwie funktioniert sie nicht“**, dann lohnt sich der zweite Blick.
+Wenn Sie schon eine Website haben, aber das Gefühl: **„Irgendwie funktioniert sie nicht“**, dann lohnt sich der zweite Blick.
 
 Vielleicht braucht es keinen Relaunch.  
 Sondern nur **eine neue Struktur, bessere Texte, einen klareren Fokus.**
 
-## Lust auf eine Website, die sichtbar macht, was du wirklich kannst?
+## Lust auf eine Website, die sichtbar macht, was Sie wirklich können?
 
-👉 Ich helfe dir, deine Website so zu gestalten, dass sie nicht nur schön ist – sondern wirkt.
-Ob Strategie, Text, Funnel oder Pinterest-Setup: Gemeinsam machen wir sichtbar, was du zu bieten hast.
+👉 Ich helfe Ihnen, ihre Website so zu gestalten, dass sie nicht nur schön ist – sondern wirkt.
+Ob Strategie, Text, Funnel oder Pinterest-Setup: Gemeinsam machen wir sichtbar, was Sie zu bieten haben.
 
 [Jetzt unverbindlichen Website-Check anfragen](https://calendly.com/ninasperl/30min)

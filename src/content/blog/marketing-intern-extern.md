@@ -29,7 +29,7 @@ Und wer sichtbar werden will, braucht entweder ein starkes internes Team – ode
 
 ## 1. Warum kleine Unternehmen von externen Marketing-Freelancern profitieren
 
-Als Selbstständige oder kleines Unternehmen hast du selten die Ressourcen, um eine komplette Marketingabteilung aufzubauen. Trotzdem brauchst du:
+Als Selbstständige oder kleines Unternehmen haben Sie selten die Ressourcen, um eine komplette Marketingabteilung aufzubauen. Trotzdem brauchen Sie:
 
 - eine durchdachte Kommunikationsstrategie
 - messbare Ergebnisse
@@ -42,7 +42,7 @@ Nicht als Notlösung, sondern als strategischer Partnerin, die oder der:
 - Erfahrung aus vielen Projekten mitbringt
 - dein Business versteht – und ins richtige Licht rückt
 
-Du musst nicht alles selbst können – aber du solltest wissen, wo sich eine Investition in externe Marketing-Unterstützung wirklich lohnt.
+Sie müssen nicht alles selbst können – aber Sie sollten wissen, wo sich eine Investition in externe Marketing-Unterstützung wirklich lohnt.
 
 ## 2. Externe Marketingberatung oder Inhouse-Team – was ist besser?
 
@@ -63,7 +63,7 @@ Ich bin keine Agentur.
 Ich bin auch keine „VA für alles“.  
 Ich bin strategische Partnerin – und helfe dir, sichtbar zu werden, Vertrauen aufzubauen und systematisch Kund:innen zu gewinnen.
 
-Was du mit mir bekommst:
+Was Sie mit mir bekommen:
 
 - **eine klare Sichtbarkeitsstrategie**, die zu deinem Angebot passt
 - **strukturierte Funnel- und Content-Systeme**, z. B. E-Mail-Serie, Pinterest, Freebie-Aufbau
@@ -85,10 +85,10 @@ Denn:
 
 Gerade zu Beginn ist es entscheidend, ein stabiles Fundament zu legen:
 
-- Wer bist du?
-- Was machst du anders?
-- Wen willst du erreichen?
-- Wie wirst du auffindbar – **ohne ständig auf Instagram zu posten?**
+- Wer sind Sie?
+- Was machen Sie anders?
+- Wen wollen Sie erreichen?
+- Wie werden Sie auffindbar – **ohne ständig auf Instagram zu posten?**
 
 Die richtige Marketing-Strategie spart dir nicht nur Geld – sie bringt dir Umsatz, Struktur und Fokus.
 
@@ -103,7 +103,7 @@ Die richtige Marketing-Strategie spart dir nicht nur Geld – sie bringt dir Ums
 
 ## Lass uns gemeinsam den nächsten Schritt gehen
 
-👉 Du willst raus aus der Dauerbaustelle und rein in die Sichtbarkeit?
-Dann buch dir ein kostenloses Erstgespräch. Ich zeige dir, welche Schritte für dich sinnvoll sind – und wie wir sie gemeinsam umsetzen können.
+👉 Sie wollen raus aus der Dauerbaustelle und rein in die Sichtbarkeit?
+Dann buch dir ein kostenloses Erstgespräch. Ich zeige dir, welche Schritte für Sie sinnvoll sind – und wie wir sie gemeinsam umsetzen können.
 
 [Jetzt Kennenlerngespräch vereinbaren](https://calendly.com/ninasperl/30min)
