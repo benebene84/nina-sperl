@@ -14,7 +14,7 @@ export interface Props {
     content: {
         eyebrow?: string;
         title: string;
-        description?: string;
+        description?: any;
         button?: {
             text: string;
             link: string;
@@ -23,6 +23,7 @@ export interface Props {
         };
     };
     variant?: 'contained' | 'full-width';
+    textAlign?: 'start' | 'center' | 'end';
     background?: ThemeColor;
     padding?: PaddingSize;
     paddingTop?: PaddingSize;
@@ -33,6 +34,7 @@ const {
     content: { eyebrow, title, description, button },
     variant = 'contained',
     background = 'dark',
+    textAlign = 'center',
     padding,
     paddingTop,
     paddingBottom,
@@ -54,7 +56,12 @@ const containerBgColor = containerBgColors[background as keyof typeof containerB
 ---
 
 <section class:list={[bgColor, paddingClass]}>
-    <div class:list={[variant === 'contained' ? 'site-container px-4' : 'px-4', 'text-center']}>
+    <div
+        class:list={[
+            variant === 'contained' ? 'site-container px-4' : 'px-4',
+            textAlign === 'start' ? 'text-start' : textAlign === 'end' ? 'text-end' : 'text-center',
+        ]}
+    >
         <div
             class:list={[
                 'mx-auto',
@@ -68,7 +75,7 @@ const containerBgColor = containerBgColors[background as keyof typeof containerB
                 {title}
             </h2>
 
-            {description && <p class:list={['mt-4', textColor, 'opacity-90']}>{description}</p>}
+            {description && <div class:list={['mt-4', textColor, 'opacity-90']} set:html={description} />}
 
             {
                 button && (
