@@ -22,12 +22,12 @@ export const faqLists: Record<string, FaqList> = {
             },
             {
                 question: 'Wir haben bereits eine Agentur – wie passt das?',
-                answer: "Ich arbeite ergänzend, strategisch und koordinierend. Oft braucht es jemanden, der intern mitdenkt, externe Partner:innen steuert und dafür sorgt, dass alles zusammenläuft.",
+                answer: 'Ich arbeite ergänzend, strategisch und koordinierend. Oft braucht es jemanden, der intern mitdenkt, externe Partner:innen steuert und dafür sorgt, dass alles zusammenläuft.',
             },
             {
                 question: 'Wir haben keine Zeit für Marketing.',
                 answer: 'Dann ist es höchste Zeit, sich Unterstützung zu holen. Ich übernehme das für Sie: strukturiert, verlässlich und mit einem klaren Plan.',
-            }
+            },
         ],
     },
     aboutMe: {
@@ -84,7 +84,7 @@ export const faqLists: Record<string, FaqList> = {
             {
                 question: 'Was unterscheidet dich von einer Agentur?',
                 answer: 'Ich bin Ihre direkte Ansprechpartnerin – strategisch wie operativ. Statt großer Teams, wechselnder Zuständigkeiten und Pitch-Folien gibt’s bei mir Klartext, kurze Wege und ehrliche Umsetzung. Persönlich, flexibel und mit Fokus auf Ergebnisse.',
-            }
+            },
         ],
     },
 };

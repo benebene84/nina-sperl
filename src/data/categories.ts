@@ -5,13 +5,11 @@ interface Category {
 }
 
 export const categories: Category[] = [
-
     {
         name: 'Marketing',
         slug: 'marketing',
         description: 'Marketing-Strategie und -Umsetzung',
     },
-
 ];
 
 // Helper function to get category by slug

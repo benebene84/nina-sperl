@@ -40,12 +40,14 @@ export const featureLists: Record<string, FeatureList> = {
             {
                 icon: MessageCircle,
                 title: 'Social Media Strategie',
-                description: 'Sie müssen nicht auf jedem Kanal tanzen. Ich helfe Ihnen, sichtbar zu werden:  wo es für Ihr Unternehmen sinnvoll ist.',
+                description:
+                    'Sie müssen nicht auf jedem Kanal tanzen. Ich helfe Ihnen, sichtbar zu werden:  wo es für Ihr Unternehmen sinnvoll ist.',
             },
             {
                 icon: Presentation,
                 title: 'Projektleitung & Sparring',
-                description: 'Ich bringe Struktur in Ihre Marketingvorhaben, plane mit, halte auf Kurs und sorge dafür, dass die Dinge nicht wieder liegen bleiben.',
+                description:
+                    'Ich bringe Struktur in Ihre Marketingvorhaben, plane mit, halte auf Kurs und sorge dafür, dass die Dinge nicht wieder liegen bleiben.',
             },
         ],
     },
@@ -73,12 +75,14 @@ export const featureLists: Record<string, FeatureList> = {
             {
                 icon: MessageCircle,
                 title: 'Social Media Strategie',
-                description: 'Nicht jedes Unternehmen muss auf Instagram. Aber die richtigen Kanäle gezielt zu bespielen, lohnt sich – wenn man weiß, warum. Ich helfe Ihnen, das sinnvoll anzugehen.',
+                description:
+                    'Nicht jedes Unternehmen muss auf Instagram. Aber die richtigen Kanäle gezielt zu bespielen, lohnt sich – wenn man weiß, warum. Ich helfe Ihnen, das sinnvoll anzugehen.',
             },
             {
                 icon: Presentation,
                 title: 'Projektleitung & Sparring',
-                description: 'Ich koordiniere externe Partner, halte Prozesse auf Kurs und begleite die Umsetzung – damit das, was geplant wird, auch fertig wird.',
+                description:
+                    'Ich koordiniere externe Partner, halte Prozesse auf Kurs und begleite die Umsetzung – damit das, was geplant wird, auch fertig wird.',
             },
         ],
     },
