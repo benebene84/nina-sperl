@@ -35,55 +35,55 @@ export const faqLists: Record<string, FaqList> = {
         faqs: [
             {
                 question: 'Müssen wir unsere komplette Website neu machen?',
-                answer: '<strong>Nicht zwangsläufig.</strong> Oft genügt es, Ihre vorhandene Website gezielt zu überarbeiten: bessere Texte, klarere Struktur, stärkere Handlungsführung. Ich analysiere, was bleiben kann – und was besser werden sollte.',
+                answer: '<strong>Nicht unbedingt.</strong> Oft reicht es, gezielt zu überarbeiten: Texte, Struktur, Nutzerführung, CTAs. Ich prüfe, was sinnvoll ist – und was bleiben kann.',
             },
             {
                 question: 'Brauchen wir Social Media – und wenn ja: welches?',
-                answer: '<strong>Nicht jedes Unternehmen muss überall sichtbar sein.</strong> Wir prüfen gemeinsam, ob Social Media für Ihre Zielgruppe sinnvoll ist – und wenn ja, wo. Kein Aktionismus, sondern Präsenz mit Plan.',
+                answer: '<strong>Nur, wenn es wirklich zu Ihnen passt.</strong> Ich empfehle gezielt Kanäle, die Wirkung zeigen – nicht solche, die nur bespielt werden „weil man’s muss“.',
             },
             {
-                question: 'Wie läuft die Zusammenarbeit mit dir ab?',
-                answer: '<strong>Sie sagen mir, wo Sie stehen – ich entwickle eine konkrete Strategie.</strong> Danach begleite ich die Umsetzung Schritt für Schritt. Ich arbeite selbstständig, halte Sie auf dem Laufenden und sorge für Klarheit im Prozess.',
+                question: 'Wie läuft die Zusammenarbeit ab?',
+                answer: 'Wir starten mit einem klaren Fahrplan, setzen realistische Prioritäten und arbeiten in Etappen. Transparent, strukturiert und immer mit Blick auf Ergebnisse.',
             },
             {
                 question: 'Wir haben niemanden im Team für Marketing. Geht das trotzdem?',
-                answer: '<strong>Ja.</strong> Genau dafür bin ich da. Ich bringe Struktur, koordiniere ggf. externe Partner und halte die Fäden in der Hand – damit Sie sich auf Ihr Tagesgeschäft konzentrieren können.',
+                answer: '<strong>Absolut.</strong> Genau dafür bin ich da – als externe Partnerin mit strategischem Blick und Umsetzungsstärke. Ich denke mit, strukturiere und setze um.',
             },
             {
                 question: 'Was bringt uns das am Ende konkret?',
-                answer: '<strong>Ein Marketing, das funktioniert.</strong> Eine Website, die gefunden wird. Inhalte, die Vertrauen aufbauen. Systeme, die Anfragen bringen. Kein „Wir müssten mal…“, sondern: „Das läuft jetzt.“',
+                answer: 'Eine klare Positionierung, eine professionelle Online-Präsenz, Systeme, die entlasten – und Sichtbarkeit, die zu Anfragen führt.',
             },
             {
                 question: 'Wie viel Zeit müssen wir intern einplanen?',
-                answer: '<strong>Weniger, als Sie denken.</strong> Ich arbeite effizient, mit Wochenzielen, klaren Prioritäten und in Etappen. Sie geben Rückmeldung, ich setze um – und wir bleiben jederzeit auf dem gleichen Stand.',
+                answer: '<strong>Weniger, als Sie denken</strong> – aber etwas Mitarbeit ist nötig, gerade am Anfang. Ich übernehme so viel wie möglich, aber ganz ohne Austausch geht’s nicht.',
             },
             {
-                question: 'Wir haben bereits eine Agentur – wie passt deine Arbeit da rein?',
-                answer: '<strong>Perfekt.</strong> Ich bin keine Konkurrenz zur Agentur – sondern die Verbindung zwischen Ihrer internen Realität und der externen Umsetzung. Ich sorge dafür, dass alle Beteiligten am gleichen Ziel arbeiten: Sie behalten den Überblick, ich bringe Struktur rein – und die Agentur bekommt klare Vorgaben, statt lose To-dos. Ob Strategie, Briefing, Content oder Koordination: Ich bin die Instanz dazwischen, die mitdenkt, mitsteuert – und im Zweifel auch mit übersetzt.',
+                question: 'Wir haben bereits eine Agentur – wie passt Ihre Arbeit da rein?',
+                answer: '<strong>Sehr gut.</strong> ch arbeite gerne ergänzend oder koordinierend – als Schnittstelle zwischen internem Team, Agentur und dem großen Ganzen.',
             },
             {
                 question: 'Wie schnell sehen wir Ergebnisse?',
-                answer: 'Marketing ist kein Sofortverkauf – aber richtig umgesetzt, merken Sie schnell einen Unterschied: bessere Anfragen, klarere Rückmeldungen, mehr Vertrauen. Wir besprechen realistische Ziele und legen messbare Meilensteine fest.',
+                answer: 'Das hängt vom Projekt ab. Erste Effekte zeigen sich meist nach wenigen Wochen – zum Beispiel bessere Nutzerführung oder erste Anfragen über Ihre Website.',
             },
             {
                 question: 'Bieten Sie auch einzelne Leistungen an – oder nur komplette Pakete?',
-                answer: 'Ich denke immer ganzheitlich, aber nicht alles muss auf einmal passieren. Je nach Bedarf kann ich einzelne Bereiche übernehmen – z. B. Texte, Funnel, Website-Struktur oder Projektleitung.',
+                answer: 'Ich schnüre keine starren Pakete. Wir schauen, was Sie wirklich brauchen – und bauen genau das passend auf. Punktuell oder umfassend.',
             },
             {
                 question: 'Was kostet das Ganze?',
-                answer: 'Ich arbeite mit Paketpreisen oder Projektpauschalen – transparent und planbar. Nach dem Kennenlerngespräch bekommen Sie ein Angebot, das zu Ihrer Situation passt.',
+                answer: 'Nach einem ersten Gespräch erhalten Sie ein transparentes Angebot – passend zu Ihrem Ziel, Ihrer Ausgangslage und dem Aufwand.',
             },
             {
                 question: 'Wie läuft die Abstimmung ab, wenn ich keine Zeit habe?',
-                answer: 'Ich arbeite eigenständig, mit klarer Struktur, Wochenplänen und kurzer Abstimmung per E-Mail oder Video. Sie müssen nicht viel vorbereiten – ich halte Sie auf dem Laufenden, ohne Sie zu überfordern.',
+                answer: 'Dann halten wir den Aufwand für Sie so gering wie möglich. Ich arbeite strukturiert vor, hole gezielt Ihr Feedback ein – und bringe Ihr Marketing trotzdem ins Laufen.',
             },
             {
                 question: 'Übernehmen Sie auch die technische Umsetzung?',
-                answer: 'Ich kümmere mich um Inhalte, Struktur und Nutzerführung. Ich kann viel im Bereich Design und Technik selbst machen. Für spezielle Anforderungen arbeite ich mit Spezialist:innen zusammen – oder koordiniere Ihre bestehenden Partner.',
+                answer: ' Ich übernehme vieles selbst – zum Beispiel in WordPress, Mailtools oder Canva. Für spezielle technische Aufgaben ziehe ich auf Wunsch verlässliche Partner:innen hinzu. Sie müssen sich um nichts kümmern.',
             },
             {
                 question: 'Was unterscheidet dich von einer Agentur?',
-                answer: 'Bei mir gibt’s keine PowerPoint-Folien ohne Ergebnis. Ich denke strategisch, aber ich setze auch selbst um. Ich arbeite hands-on, effizient und auf Augenhöhe – ohne unnötige Overhead-Prozesse.',
+                answer: 'Ich bin Ihre direkte Ansprechpartnerin – strategisch wie operativ. Statt großer Teams, wechselnder Zuständigkeiten und Pitch-Folien gibt’s bei mir Klartext, kurze Wege und ehrliche Umsetzung. Persönlich, flexibel und mit Fokus auf Ergebnisse.',
             }
         ],
     },
