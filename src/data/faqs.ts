@@ -14,19 +14,19 @@ export const faqLists: Record<string, FaqList> = {
         faqs: [
             {
                 question: 'Wie läuft das ab?',
-                answer: 'Sie erzählen mir, wo Sie stehen – ich mache einen klaren Vorschlag. Dann starten wir.',
+                answer: 'Wir starten mit einem Erstgespräch, klären Ihre Ziele, und ich mache einen konkreten Vorschlag. Danach legen wir Prioritäten fest und gehen direkt in die Umsetzung.',
             },
             {
                 question: 'Was kostet das?',
-                answer: 'Sie erhalten ein faires, transparentes Angebot nach dem Erstgespräch – modular, ohne Überraschungen.',
+                answer: 'Nach unserem Kennenlernen erhalten Sie ein individuelles Angebot, passend zu Ihrer Situation und mit klar definiertem Umfang. Transparent und planbar.',
             },
             {
-                question: 'Wir haben eine Agentur – wie passt das?',
-                answer: "Ich arbeite als Koordinatorin, Sparringspartnerin oder Ergänzung – damit intern & extern besser zusammenarbeiten.",
+                question: 'Wir haben bereits eine Agentur – wie passt das?',
+                answer: "Ich arbeite ergänzend, strategisch und koordinierend. Oft braucht es jemanden, der intern mitdenkt, externe Partner:innen steuert und dafür sorgt, dass alles zusammenläuft.",
             },
             {
                 question: 'Wir haben keine Zeit für Marketing.',
-                answer: 'Dann wird es höchste Zeit, dass jemand sich kümmert – und dafür sorge ich.',
+                answer: 'Dann ist es höchste Zeit, sich Unterstützung zu holen. Ich übernehme das für Sie: strukturiert, verlässlich und mit einem klaren Plan.',
             }
         ],
     },

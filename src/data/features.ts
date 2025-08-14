@@ -23,29 +23,29 @@ export const featureLists: Record<string, FeatureList> = {
                 icon: MonitorSmartphone,
                 title: 'Website & Texte',
                 description:
-                    'Klarer Aufbau, Inhalte, die verstanden werden – und eine Website, die nicht nur nett aussieht, sondern verkauft.',
+                    'Eine Website, die nicht nur gut aussieht, sondern verkauft: mit klarer Struktur, verständlichen Inhalten und zielgerichteter Nutzerführung.',
             },
             {
                 icon: Mails,
                 title: 'E-Mail & Funnel',
                 description:
-                    'Systeme, die Interessent:innen in Kund:innen verwandeln – automatisiert, DSGVO-konform und menschlich.',
+                    'Ich entwickle E-Mail-Systeme, die aus Interessent:innen echte Kund:innen machen. Automatisiert, datenschutzkonform und persönlich.',
             },
             {
                 icon: Rss,
                 title: 'Content & Sichtbarkeit',
                 description:
-                    'Positionierung, die online ankommt – in Blogartikeln, Webseiten oder gezieltem Fachcontent.',
+                    'Fachartikel, Blogposts oder Website-Texte, die Ihre Positionierung stärken und Sie bei Google sichtbar machen – mit Plan, statt nur irgendwie.',
             },
             {
                 icon: MessageCircle,
                 title: 'Social Media Strategie',
-                description: 'Präsenz auf den Kanälen, die wirklich zu Ihnen passen. Kein Druck, sondern Klarheit.',
+                description: 'Sie müssen nicht auf jedem Kanal tanzen. Ich helfe Ihnen, sichtbar zu werden:  wo es für Ihr Unternehmen sinnvoll ist.',
             },
             {
                 icon: Presentation,
                 title: 'Projektleitung & Sparring',
-                description: 'Ich halte Marketingvorhaben auf Kurs – damit sie nicht irgendwo stecken bleiben.',
+                description: 'Ich bringe Struktur in Ihre Marketingvorhaben, plane mit, halte auf Kurs und sorge dafür, dass die Dinge nicht wieder liegen bleiben.',
             },
         ],
     },
