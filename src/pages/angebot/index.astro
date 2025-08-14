@@ -8,14 +8,14 @@ import Features from '@components/sections/Features.astro';
 import { featureLists } from '@data/features';
 
 const heroContent = {
-    title: 'Das Fundament für Ihre digitale Sichtbarkeit – professionell, machbar, wirksam.',
+    title: 'Das Fundament für Ihre digitale Sichtbarkeit',
     description:
-        'Sie haben Ihr Unternehmen aufgebaut, etabliert, stabil gemacht. Ihre Leistungen sind gefragt. Ihre Kund:innen kommen – oft auf Empfehlung. Das Business läuft. Aber wenn es um digitales Marketing geht, merken meine Kunden: Da fehlt der Überblick. Da fehlt die Struktur. Und oft auch die Zeit. „Wir wissen, dass wir online mehr machen müssten – aber wir wissen nicht, wie und womit wir anfangen sollen.“ Wenn Sie sich darin wiederfinden, sind Sie hier genau richtig.',
+        'Sie haben Ihr Unternehmen erfolgreich aufgebaut, Ihre Leistungen sind gefragt, die Empfehlungen stimmen – aber online? Da bleibt oft Luft nach oben. Viele meiner Kund:innen sagen mir: „Wir wissen, dass wir online mehr machen sollten – aber wir wissen nicht, wo wir anfangen sollen. Uns fehlt der Plan, die Zeit, der Überblick.“ Genau hier setze ich an. Ich helfe Ihnen, Ihr Marketing digital so aufzustellen, dass es zu Ihnen, Ihren Zielen und Ihrem Alltag passt. Mit Struktur, Klarheit und einem System, das nicht nur gut aussieht, sondern wirklich funktioniert. Wenn Sie das Thema endlich angehen wollen, sind Sie hier richtig.',
 };
 
 const offer1 = {
     headline: 'Was Sie mit mir erreichen',
-    description: `Ich helfe Ihnen nicht, „ein bisschen was online“ zu machen. Ich helfe Ihnen, Ihr Marketing so aufzustellen, dass es zeigt, was Ihr Unternehmen leistet – und warum genau Sie die richtige Wahl sind. Klar, fokussiert, professionell.`,
+    description: `Ich helfe Ihnen nicht, „ein bisschen was online“ zu machen. Ich helfe Ihnen, Ihr Marketing so aufzustellen, dass es klar zeigt, was Ihr Unternehmen leistet – und warum genau Sie die richtige Wahl sind. Fokussiert, professionell, umsetzungsstark.`,
     image: {
         src: offer1Image,
         alt: 'Nina Sperl',
@@ -23,7 +23,7 @@ const offer1 = {
 };
 
 const offer2 = {
-    title: 'Konkrete Ergebnisse meiner Arbeit:',
+    title: 'Konkrete Ergebnisse meiner Arbeit',
     description: `
         <ul class="flex flex-col gap-2 md:gap-4">
             <li>✓ Eine Website, die verständlich macht, was Sie tun – und wie man mit Ihnen zusammenarbeitet</li>
@@ -37,18 +37,19 @@ const offer2 = {
 const offer3 = {
     eyebrow: 'Mein Angebot an Sie',
     title: 'Leistungen im Überblick',
-    features: featureLists.main.features,
+    description: `Ich übernehme für Sie genau das, was jetzt sinnvoll ist – keine Dauerberatung, kein One-Size-Fits-All. Sondern passgenaue Lösungen mit System.`,
+    features: featureLists.offer.features,
 };
 
 const offer4 = {
     title: 'Wie die Zusammenarbeit abläuft',
     description: `
         <ol class="flex flex-col gap-2 md:gap-4 list-decimal pl-8">
-            <li><strong>Erstgespräch:</strong> Wir erkunden, wo Sie stehen – und wie ich Sie unterstützen kann.</li>
-            <li><strong>Angebot:</strong> Sie bekommen ein modulares Angebot, das zu Ihrem Bedarf passt – nicht zu einer vorgefertigten Lösung.</li>
-            <li><strong>Strategie & Inhalte:</strong> Wir definieren, was Sie sagen wollen, wie – und wo das am meisten bringt.</li>
-            <li><strong>Umsetzung & Begleitung:</strong> Ich übernehme die Umsetzung oder arbeite eng mit Ihnen bzw. Ihrem Team zusammen.</li>
-            <li><strong>Übergabe oder laufende Begleitung:</strong> Je nach Bedarf: Projektabschluss oder längerfristige Unterstützung auf Zeit.</li>
+            <li><strong>Erstgespräch:</strong> Wir klären, wo Sie stehen – und was Sie mit Ihrem Marketing erreichen wollen.</li>
+            <li><strong>Passendes Angebot:</strong> Sie erhalten ein modulares Angebot, das auf Ihre Situation passt. Keine Standardpakete, sondern Lösungen mit Substanz.</li>
+            <li><strong>Strategie & Inhalte:</strong> Wir definieren gemeinsam, was gesagt werden soll, wie es gesagt wird – und worüber Ihre Kund:innen Sie finden.</li>
+            <li><strong>Umsetzung & Begleitung:</strong> Ich setze um oder arbeite eng mit Ihrem Team. Hands-on, lösungsorientiert und effizient.</li>
+            <li><strong>Übergabe oder laufende Begleitung:</strong> Je nach Bedarf begleite ich Sie punktuell oder dauerhaft – als externe Marketing-Partnerin auf Zeit.</li>
         </ol>`,
 };
 
@@ -57,17 +58,17 @@ const offer5 = {
     description: `
         <ul class="flex flex-col gap-2 md:gap-4">
             <li>✓ Für kleine Unternehmen, die viel leisten – aber online noch keinen klaren Auftritt haben</li>
-            <li>✓ Für Inhaber:innen, die wissen: Es läuft – aber für den nächsten Schritt fehlt Struktur</li>
-            <li>✓ Für alle, die nicht nur Beratung wollen, sondern jemanden, der mitdenkt und umsetzt</li>
+            <li>✓ Für Inhaber:innen, die wissen: Es läuft, aber für den nächsten Schritt fehlt Struktur</li>
+            <li>✓ Für alle, die jemanden suchen, der nicht nur berät – sondern mitdenkt, mitplant und mit umsetzt</li>
         </ul>`,
 };
 
 const offer6 = {
     title: 'Nächster Schritt',
     description:
-        'Wenn Sie wissen, dass Sie digital sichtbarer werden sollten – aber Ihnen bisher der Plan oder die Zeit gefehlt hat, dann lassen Sie uns sprechen. Ich helfe Ihnen, Klarheit zu gewinnen, Prioritäten zu setzen – und Marketing umzusetzen, das Wirkung zeigt.',
+        'Sie wissen, dass Sie digital sichtbarer werden sollten – aber es fehlte bisher an Zeit, Plan oder Klarheit? Dann lassen Sie uns sprechen. Ich helfe Ihnen, Prioritäten zu setzen, messbar sichtbar zu werden – und ein Marketing aufzubauen, das zu Ihrem Unternehmen passt.',
     button: {
-        text: 'Jetzt unverbindlich Erstgespräch vereinbaren',
+        text: 'Jetzt kostenloses Kennenlerngespräch buchen',
         link: '/kontakt',
         variant: 'primary' as const,
     },

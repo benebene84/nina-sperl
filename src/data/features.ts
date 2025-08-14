@@ -58,31 +58,31 @@ export const featureLists: Record<string, FeatureList> = {
                 icon: MonitorSmartphone,
                 title: 'Website & Texte',
                 description:
-                    'Ich entwickle oder überarbeite Ihre Website – mit einer klaren Struktur, verständlichen Inhalten und Handlungsführung, die nicht überfordert, sondern führt.',
+                    'Ein klarer Aufbau, verständliche Inhalte und eine Website, die nicht nur nett aussieht – sondern überzeugt und verkauft.',
             },
             {
                 icon: Mails,
                 title: 'E-Mail & Funnel',
                 description:
-                    'Sie gewinnen neue Kontakte – aber verlieren sie wieder? Ich entwickle ein System, das Interessent:innen in Kund:innen verwandelt: mit Leadmagnet, E-Mail-Serie und klarem Ziel.',
+                    'Systeme, die Interessent:innen in Kund:innen verwandeln. DSGVO-konform, menschlich, automatisiert – und mit Fokus auf Wirkung.',
             },
             {
                 icon: Rss,
                 title: 'Content & Sichtbarkeit',
                 description:
-                    'Ich helfe Ihnen, Inhalte zu entwickeln, die gefunden werden – bei Google, auf Ihrer Seite, über Empfehlungen. Klar positioniert, strategisch aufgebaut.',
+                    'Positionierung, die online ankommt: In Blogartikeln, Webseiten oder Formaten, die Ihnen Reichweite bringen.',
             },
             {
                 icon: MessageCircle,
                 title: 'Social Media Strategie',
                 description:
-                    'Nicht jedes Unternehmen muss auf Instagram. Aber die richtigen Kanäle gezielt zu bespielen, lohnt sich – wenn man weiß, warum. Ich helfe Ihnen, das sinnvoll anzugehen.',
+                    'Wenn Social Media sinnvoll ist, entwickeln wir eine klare Präsenz – ohne Dauerstress, aber mit klarer Linie.',
             },
             {
                 icon: Presentation,
                 title: 'Projektleitung & Sparring',
                 description:
-                    'Ich koordiniere externe Partner, halte Prozesse auf Kurs und begleite die Umsetzung – damit das, was geplant wird, auch fertig wird.',
+                    'Ich halte Marketingprojekte auf Kurs, priorisiere, strukturiere und begleite Sie operativ – damit aus Planung echte Umsetzung wird.',
             },
         ],
     },

@@ -33,3 +33,7 @@ Harthauser Str. 119
 Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
 
 Quelle: https://www.e-recht24.de
+
+## Technische Umsetzung
+
+<a href="https://www.benedikt-sperl.de" target="_blank">Benedikt Sperl</a>
