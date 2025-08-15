@@ -1,7 +1,7 @@
 ---
 title: 'Warum schönes Design nicht reicht: Was ihre Website wirklich verkaufsstark macht'
 excerpt: 'Ihre Website sieht gut aus, aber bringt keine Anfragen? Erfahre, woran es liegt – und wie Sie mit Strategie, Struktur & klarer Sprache wirklich sichtbar wirst.'
-featuredImage: './images/titan-studio-themes.jpg'
+featuredImage: './images/insights-website.png'
 publishDate: '2025-08-04'
 publish: true
 categories: ['Marketing']
