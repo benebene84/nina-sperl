@@ -51,7 +51,11 @@ const textColor = getTextColor(background);
                 {
                     faqs.map(({ question, answer }) => (
                         <Details class="py-6">
-                            <span slot="heading" class="pr-8 text-xl font-semibold" class:list={[headlineColor]}>
+                            <span
+                                slot="heading"
+                                class="pr-8 text-xl font-semibold text-left"
+                                class:list={[headlineColor]}
+                            >
                                 {question}
                             </span>
                             <div class="overflow-hidden">
