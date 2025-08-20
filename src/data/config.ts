@@ -3,7 +3,7 @@ export const siteConfig = {
     siteUrl: 'https://ninasperl.de/',
     Socials: {
         LinkedIn: 'https://www.linkedin.com/in/nina-sperl-digital-marketing/',
-        Email: 'info@ninasperl.de',
+        Email: 'ninasperl@outlook.de',
         Phone: '+49 160 7931457',
         Location: 'München, Deutschland',
     },

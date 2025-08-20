@@ -16,7 +16,7 @@ Harthauser Str. 119
 ## Kontakt
 
 Telefon: +49 160 7931457  
-E-Mail: info@ninasperl.de
+E-Mail: ninasperl@outlook.de
 
 ## Gewerbeanmeldung
 
