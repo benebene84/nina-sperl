@@ -59,7 +59,7 @@ export const faqLists: Record<string, FaqList> = {
             },
             {
                 question: 'Wir haben bereits eine Agentur – wie passt Ihre Arbeit da rein?',
-                answer: '<strong>Sehr gut.</strong> ch arbeite gerne ergänzend oder koordinierend – als Schnittstelle zwischen internem Team, Agentur und dem großen Ganzen.',
+                answer: '<strong>Sehr gut.</strong> Ich arbeite gerne ergänzend oder koordinierend – als Schnittstelle zwischen internem Team, Agentur und dem großen Ganzen.',
             },
             {
                 question: 'Wie schnell sehen wir Ergebnisse?',
