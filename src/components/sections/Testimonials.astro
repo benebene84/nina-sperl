@@ -1,0 +1,108 @@
+---
+import Button from '@components/ui/Button.astro';
+import Eyebrow from '@components/ui/Eyebrow.astro';
+import TestimonialTeaser from '@components/ui/TestimonialTeaser.astro';
+import {
+    getBackgroundColor,
+    getHeadlineColor,
+    getPaddingClass,
+    getTextColor,
+    type PaddingSize,
+    type ThemeColor,
+} from '@utils/styleUtils';
+
+export interface Props {
+    content: {
+        eyebrow?: string;
+        title: string;
+        description?: any;
+        elements?: {
+            headline: string;
+            quote: string;
+            image: {
+                src: string | any;
+                alt?: string;
+            };
+        }[];
+        button?: {
+            text: string;
+            link: string;
+            variant?: 'primary' | 'secondary' | 'ghostLight' | 'ghostDark';
+            target?: '_blank' | '_self';
+        };
+    };
+    variant?: 'contained' | 'full-width';
+    textAlign?: 'start' | 'center' | 'end';
+    background?: ThemeColor;
+    padding?: PaddingSize;
+    paddingTop?: PaddingSize;
+    paddingBottom?: PaddingSize;
+}
+
+const {
+    content: { eyebrow, title, description, button, elements },
+    variant = 'contained',
+    background = 'dark',
+    textAlign = 'center',
+    padding,
+    paddingTop,
+    paddingBottom,
+} = Astro.props;
+
+const bgColor = getBackgroundColor(background);
+const textColor = getTextColor(background);
+const headlineColor = getHeadlineColor(background);
+const paddingClass = getPaddingClass({ padding, paddingTop, paddingBottom });
+
+const containerBgColors = {
+    white: 'bg-background-alt',
+    alt: 'bg-white',
+    dark: 'bg-background-dark/50',
+};
+
+const containerBgColor = containerBgColors[background as keyof typeof containerBgColors];
+---
+
+<section class:list={[bgColor, paddingClass]}>
+    <div
+        class:list={[
+            'site-container px-4',
+            textAlign === 'start' ? 'text-start' : textAlign === 'end' ? 'text-end' : 'text-center',
+        ]}
+    >
+        <div class:list={['mx-auto', variant === 'contained' && containerBgColor]}>
+            {eyebrow && <Eyebrow text={eyebrow} background={background} />}
+
+            <h2 class:list={[headlineColor]}>
+                {title}
+            </h2>
+
+            {description && <div class:list={['mt-4', textColor, 'opacity-90']} set:html={description} />}
+
+            {
+                elements && elements.length > 0 && (
+                    <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        {elements.map((e) => (
+                            <TestimonialTeaser headline={e.headline} quote={e.quote} image={e.image} />
+                        ))}
+                    </div>
+                )
+            }
+
+            {
+                button && (
+                    <div class="mt-8">
+                        <Button
+                            href={button.link}
+                            variant={button.variant || 'primary'}
+                            target={button.target || '_self'}
+                            size="md"
+                        >
+                            {button.text}
+                        </Button>
+                    </div>
+                )
+            }
+        </div>
+    </div>
+</section>
