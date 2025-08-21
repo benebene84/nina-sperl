@@ -7,8 +7,12 @@ import Faqs from '@components/sections/Faqs.astro';
 import { faqLists } from '@data/faqs';
 import aboutMeImage from '../assets/images/home/nina-sperl.jpg';
 import offerImage from '../assets/images/home/nina-tisch.jpg';
+import christianeSchneider from '../assets/images/home/christiane-schneider.jpg';
+import juliaThalhofer from '../assets/images/home/julia-thalhofer.jpg';
+import ulrikeJones from '../assets/images/home/ulrike-jones.jpg';
 import CtaBanner from '@components/sections/CtaBanner.astro';
 import { featureLists } from '@data/features';
+import Testimonials from '@components/sections/Testimonials.astro';
 
 const seoTitle = 'Nina Sperl - Digital Marketing Strategin';
 const seoDescription =
@@ -101,6 +105,38 @@ const ctaBanner = {
         link: '/kontakt',
     },
 };
+
+const testimonialsSection = {
+    eyebrow: 'Kundenstimmen',
+    title: 'Das sagen meine Kunden',
+    description: 'Erfahrungen und Feedback von zufriedenen Kunden.',
+    elements: [
+        {
+            headline: 'Christiane Schneider - Institut für Kinderwunsch Coaching',
+            quote: 'Ich arbeite mit Nina am Aufbau meines Blogs sowie meiner Pinterest-Präsenz – und bin sehr zufrieden! [...]Die Zusammenarbeit ist durchweg angenehm, professionell und auf Augenhöhe. Nina kommuniziert klar, hält Timings ein und passt sich flexibel an, wenn es nötig ist. Sie ist für mich nicht einfach eine Dienstleisterin, sondern eine echte Partnerin – strategisch, mitdenkend und entlastend. Klare Empfehlung für alle, die sich digitale Sichtbarkeit mit Substanz und Struktur wünschen!',
+            image: {
+                src: christianeSchneider,
+                alt: 'Christiane Schneider',
+            },
+        },
+        {
+            headline: 'Julia Thalhofer - Lilamaas Fotografie',
+            quote: 'Ich muss ein großes Lob aussprechen! Nina hat mich sehr gut beraten und mir vor allem Pinterest so gut erklärt wie niemand anderes. Sie hat mich immer auf den neusten Stand gebracht und mich tatkräftig unterstützt. Wir konnten super gut zusammenarbeiten und hatten auch viel Freude bei dem realisieren meiner Vorstellungen. Ich würde Nina immer weiter empfehlen! Professionell, einfühlsam und stark in der Umsetzung! Vielen Dank liebe Nina!',
+            image: {
+                src: juliaThalhofer,
+                alt: 'Julia Thalhofer',
+            },
+        },
+        {
+            headline: 'Ulrike Jones - Global Project Lead bei BSH Home Appliances Group',
+            quote: 'Ich hatte das Vergnügen, mehrere Jahre mit Nina zusammenzuarbeiten, und kann sie uneingeschränkt empfehlen. Sie ist sehr zuverlässig und bringt starke strategische wie operative Expertise im Marketing mit. Besonders beeindruckt haben mich ihre Fähigkeiten im Online-Marketing, insbesondere im E-Mail-Marketing und in den sozialen Medien. Ihr strukturierter Ansatz und ihr Gespür für wirkungsvolle Inhalte haben unsere Projekte spürbar bereichert.',
+            image: {
+                src: ulrikeJones,
+                alt: 'Ulrike Jones',
+            },
+        },
+    ],
+};
 ---
 
 <Layout title={seoTitle} description={seoDescription}>
@@ -108,6 +144,7 @@ const ctaBanner = {
     <SplitPanel content={aboutMe} imagePosition="left" background="light" padding="base" />
     <SplitPanel content={aboutMe2} imagePosition="right" background="light" padding="base" />
     <Features content={featuresSection} padding="base" background="base" />
+    <Testimonials content={testimonialsSection} padding="base" background="light" variant="full-width" />
     <CtaBanner content={ctaBanner} variant="full-width" background="base" padding="small" />
     <Faqs content={faqsSection} background="light" padding="base" />
 </Layout>

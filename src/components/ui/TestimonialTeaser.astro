@@ -1,0 +1,42 @@
+---
+import { Image } from 'astro:assets';
+
+export interface Props {
+    headline: string;
+    quote: string;
+    image: {
+        src: string | any;
+        alt?: string;
+    };
+    className?: string;
+}
+
+const { headline, quote, image, className = '' } = Astro.props;
+const { src, alt = '' } = image;
+---
+
+<div
+    class:list={[
+        'flex flex-col font-medium mb-4 text-sm bg-white rounded-lg gap-6 p-6 justify-between relative pt-32 mt-32',
+        className,
+    ]}
+>
+    {
+        image && image.src && (
+            <Image
+                src={src}
+                alt={alt ?? headline}
+                width={200}
+                height={200}
+                class="w-48 h-48 object-cover absolute rounded-full shrink-0 -top-22 left-1/2 transform -translate-x-1/2 border-2 border-white shadow-lg"
+                quality={80}
+                format="webp"
+            />
+        )
+    }
+    <h3 class="text-h4 mb-2">{headline}</h3>
+
+    <blockquote class:list={['text-base text-start grow italic']}>
+        {quote}
+    </blockquote>
+</div>
