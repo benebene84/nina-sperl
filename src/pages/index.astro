@@ -10,6 +10,7 @@ import offerImage from '../assets/images/home/nina-tisch.jpg';
 import christianeSchneider from '../assets/images/home/christiane-schneider.jpg';
 import juliaThalhofer from '../assets/images/home/julia-thalhofer.jpg';
 import ulrikeJones from '../assets/images/home/ulrike-jones.jpg';
+import sebastianBesendorf from '../assets/images/home/sebastian-besendorf.jpg';
 import CtaBanner from '@components/sections/CtaBanner.astro';
 import { featureLists } from '@data/features';
 import Testimonials from '@components/sections/Testimonials.astro';
@@ -108,8 +109,8 @@ const ctaBanner = {
 
 const testimonialsSection = {
     eyebrow: 'Kundenstimmen',
-    title: 'Das sagen meine Kunden',
-    description: 'Erfahrungen und Feedback von zufriedenen Kunden.',
+    title: 'Ausgewählte Erfahrungen  ',
+    description: 'Ehrliches Feedback von Menschen, die mit mir gearbeitet haben.',
     elements: [
         {
             headline: 'Christiane Schneider - Institut für Kinderwunsch Coaching',
@@ -133,6 +134,14 @@ const testimonialsSection = {
             image: {
                 src: ulrikeJones,
                 alt: 'Ulrike Jones',
+            },
+        },
+        {
+            headline: 'Sebastian Besendorf - Creative Director, Art Director & Photographer',
+            quote: 'Die Zusammenarbeit mit Nina war unkompliziert und effektiv. Ich hatte bei Nina nie das Gefühl nur “Dienstleister” zu sein, sondern es war eine strategische Partnerschaft auf Augenhöhe. Glücklicherweise wusste Nina, was sie wollte, konnte es klar kommunizieren und hat trotzdem Raum für Ideen gelassen.  [...] Wer also eine Brand Managerin sucht, die sowohl das große Bild als auch die Details im Blick hat, ist bei ihr richtig. Ich habe immer gerne mit Nina zusammengearbeitet!',
+            image: {
+                src: sebastianBesendorf,
+                alt: 'Sebastian Besendorf',
             },
         },
     ],
