@@ -75,7 +75,11 @@ const containerBgColor = containerBgColors[background as keyof typeof containerB
                 {title}
             </h2>
 
-            {description && <div class:list={['mt-4', textColor, 'opacity-90']} set:html={description} />}
+            {
+                description && (
+                    <div class:list={['mt-4', textColor, 'opacity-90', 'flex flex-col gap-4']} set:html={description} />
+                )
+            }
 
             {
                 button && (
