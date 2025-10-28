@@ -6,7 +6,10 @@ import { faqLists } from '@data/faqs';
 import CtaBanner from '@components/sections/CtaBanner.astro';
 import aboutMeImage from '@assets/images/home/nina-sperl.jpg';
 import aboutMeImage2 from '@assets/images/aboutme-mood-3.png';
+import aboutMeImage3 from '@assets/images/social-media.png';
 import SplitPanel from '@components/sections/SplitPanel.astro';
+import Sticky from '@components/ui/Sticky.astro';
+import Button from '@components/ui/Button.astro';
 
 const hero = {
     title: 'Offline stark. Online unsichtbar? Das ändern wir.',
@@ -29,9 +32,9 @@ const faqs = {
 };
 
 const ctaBanner = {
-    title: 'Neugierig, wie das für Ihr Unternehmen aussehen könnte?',
+    title: 'Erstgespräch vereinbaren',
     description:
-        'Dann lassen Sie uns sprechen. Ich zeige Ihnen, wie Sie mit klarer Struktur und einem Plan sichtbar werden – ohne Marketing-Overload.',
+        'Wenn Sie das Gefühl haben, Ihr Marketing könnte mehr leisten, aber Ihnen die Zeit oder der rote Faden fehlt, um alles zu strukturieren, dann lassen Sie uns sprechen. In einem unverbindlichen Erstgespräch klären wir, wo Ihr Unternehmen gerade steht, welche Ziele Sie haben und wie wir Ihr Marketing so aufstellen, dass es wieder für Sie arbeitet – und nicht umgekehrt.',
     button: {
         text: 'Jetzt kostenloses Erstgespräch vereinbaren',
         link: '/kontakt',
@@ -53,8 +56,8 @@ const aboutMe = {
     description:
         '<ul class="flex flex-col gap-2"><li><i>„Wir investieren in Marketing, aber wissen nicht, was wirklich etwas bringt.“</i></li><li><i>„Unsere Website sieht gut aus, aber sie bringt keine Anfragen.“</i></li><li><i>„Ich habe weder die Zeit noch das Know-how, alles selbst zu koordinieren.“</i></li></ul><p>Wenn das vertraut klingt, sind Sie hier richtig. Ich arbeite für Unternehmen, die <strong>keine oder nur eine kleine  Marketingabteilung</strong> haben, aber professionelle Ergebnisse erwarten – ohne Agenturchaos oder teure Vollzeitstellen.</p>',
     image: {
-        src: aboutMeImage,
-        alt: 'Nina Sperl',
+        src: aboutMeImage3,
+        alt: 'Social Media',
     },
 };
 
@@ -94,9 +97,26 @@ const aboutMe4 = {
 };
 
 const aboutMe5 = {
-    title: 'Was mir wichtig ist',
+    title: 'Ihr Invest in planbares Marketing',
     description:
-        '<ul class="flex flex-col gap-2"><li><strong>Klarheit</strong> – in der Sprache, der Strategie und den Zielen</li><li><strong>Partnerschaftlichkeit</strong> – weil gute Zusammenarbeit auf Vertrauen basiert</li><li><strong>Wirkung</strong> – weil Marketing messbar sein muss</li><li><strong>Effizienz</strong> – weil Zeit wertvoll ist</li></ul>',
+        '<ul class="flex flex-col gap-4"><li><strong>Audit & Strategieplan</strong><br />- ab 1.200 € einmalig <br />- Klarheit, Prioritäten, Roadmap</li><li><strong>Begleitung & Umsetzung</strong><br />- ab 2.500 € / Monat <br />- Externe Marketing-Managerin als Teil Ihres Teams</li><li><strong>Ergebnis:</strong><br />- Mehr Struktur. Weniger Aufwand. Marketing, das verkauft.</li></ul>',
+};
+
+const aboutMe6 = {
+    title: 'Warum das auch für Ihr Unternehmen Sinn macht ',
+    description:
+        '<ul class="flex flex-col gap-4"><li>✓ Kein internes Marketing-Team, aber Wunsch nach Ergebnissen</li><li>✓ Bedarf an klarer Struktur und Entlastung</li><li>✓ Fokus auf messbare Wirkung statt Aktionismus</li><li>✓ Wunsch nach jemandem, der strategisch denkt und operativ mit anpackt</li></ul>',
+};
+
+const aboutMe7 = {
+    eyebrow: 'Hier kann ich helfen',
+    headline: 'Über mich',
+    description:
+        'Über zwölf Jahre Erfahrung im internationalen Marketing bei Bosch Hausgeräte GmbH – heute spezialisiert auf KMU, Praxen und Betriebe, die endlich Marketing mit Struktur und Wirkung wollen. Ich arbeite wie eine interne Marketing-Managerin: strategisch, operativ, zuverlässig.',
+    image: {
+        src: aboutMeImage,
+        alt: 'Nina Sperl',
+    },
 };
 ---
 
@@ -108,6 +128,14 @@ const aboutMe5 = {
     <CtaBanner content={aboutMe4} variant="full-width" textAlign="start" background="base" paddingTop="small" />
     <CtaBanner content={aboutMe5} variant="full-width" textAlign="start" background="base" padding="small" />
     <CtaBanner content={ctaBanner} variant="full-width" background="light" padding="small" />
-    <Faqs content={faqs} background="base" padding="small" />
-    <CtaBanner content={ctaBanner2} variant="full-width" background="light" padding="small" />
+    <CtaBanner content={aboutMe6} variant="full-width" textAlign="start" background="base" padding="small" />
+    <!-- <Faqs content={faqs} background="base" padding="small" /> -->
+    <!-- <CtaBanner content={ctaBanner2} variant="full-width" background="light" padding="small" /> -->
+    <SplitPanel content={aboutMe7} imagePosition="right" background="light" padding="base" />
+    <Sticky>
+        <div class="flex items-center bg-white py-4 rounded-t-lg mx-auto px-4 gap-6 shadow-md max-w-fit">
+            <div class="text-body-base text-medium">Kostenloses Erstgespräch:</div>
+            <Button href="/kontakt">Jetzt buchen</Button>
+        </div>
+    </Sticky>
 </Layout>
