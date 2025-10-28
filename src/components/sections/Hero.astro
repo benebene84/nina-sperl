@@ -50,7 +50,7 @@ const opacity = content.overlayOpacity ?? 1; // Default opacity if not specified
         class="site-container mx-auto px-4 py-large relative z-10 flex flex-col md:items-center md:justify-center md:text-center"
     >
         <h1 class="text-headline text-balance">{content.title}</h1>
-        <p class="text-body-base mt-2 text-balance" set:html={content.description} />
+        <p class="text-body-base mt-2 text-balance flex flex-col gap-4" set:html={content.description} />
         {
             content.buttons && content.buttons.length > 0 && (
                 <div class="flex flex-wrap gap-4 mt-8">

@@ -1,8 +1,6 @@
 ---
 import Layout from '@layouts/Layout.astro';
 import Hero from '@components/sections/Hero.astro';
-import Faqs from '@components/sections/Faqs.astro';
-import { faqLists } from '@data/faqs';
 import CtaBanner from '@components/sections/CtaBanner.astro';
 import aboutMeImage from '@assets/images/home/nina-sperl.jpg';
 import aboutMeImage2 from '@assets/images/aboutme-mood-3.png';
@@ -14,21 +12,13 @@ import Button from '@components/ui/Button.astro';
 const hero = {
     title: 'Offline stark. Online unsichtbar? Das ändern wir.',
     description:
-        'Ich bin <strong>Nina Sperl</strong>, <strong>externe Marketing-Managerin auf Zeit</strong>. Ich bringe Struktur, Strategie und Umsetzung in Ihr Online-Marketing – damit Sie sich auf Ihr Kerngeschäft konzentrieren können, während Ihr Marketing planbar Anfragen bringt.',
+        '<span>Ich bin <strong>Nina Sperl</strong>, <strong>externe Marketing-Managerin auf Zeit</strong>. Ich bringe Struktur, Strategie und Umsetzung in Ihr Online-Marketing – damit Sie sich auf Ihr Kerngeschäft konzentrieren können, während Ihr Marketing planbar Anfragen bringt.</span><span> In 10 Tagen wissen Sie, wo Ihr Marketing steht und wie Sie planbar Kunden gewinnen. ✓ Audit. ✓ Klarheit. ✓ Umsetzung: alles aus einer Hand.</span>',
     buttons: [
         {
             text: 'Jetzt kostenloses Erstgespräch vereinbaren',
             link: '/kontakt',
         },
     ],
-};
-
-const faqs = {
-    eyebrow: 'FAQ',
-    title: 'Häufig gestellte Fragen',
-    description:
-        'Hier finden Sie Antworten auf typische Fragen, die mir rund um meine Arbeitsweise, meine Rolle im Team und meinen Fokus auf Struktur & Umsetzung häufig gestellt werden:',
-    faqs: faqLists.aboutMe.faqs,
 };
 
 const ctaBanner = {
@@ -51,7 +41,6 @@ const ctaBanner2 = {
 };
 
 const aboutMe = {
-    eyebrow: 'Hier kann ich helfen',
     headline: 'Was viele meiner Kund:innen beschäftigt',
     description:
         '<ul class="flex flex-col gap-2"><li><i>„Wir investieren in Marketing, aber wissen nicht, was wirklich etwas bringt.“</i></li><li><i>„Unsere Website sieht gut aus, aber sie bringt keine Anfragen.“</i></li><li><i>„Ich habe weder die Zeit noch das Know-how, alles selbst zu koordinieren.“</i></li></ul><p>Wenn das vertraut klingt, sind Sie hier richtig. Ich arbeite für Unternehmen, die <strong>keine oder nur eine kleine  Marketingabteilung</strong> haben, aber professionelle Ergebnisse erwarten – ohne Agenturchaos oder teure Vollzeitstellen.</p>',
@@ -62,7 +51,6 @@ const aboutMe = {
 };
 
 const aboutMe2 = {
-    eyebrow: 'Was mich motiviert',
     headline: 'Was Sie durch die Zusammenarbeit gewinnen',
     description:
         '<p><strong>Klarheit statt Bauchgefühl</strong><br />Ich analysiere, was in Ihrem Marketing wirklich wirkt – und was nicht. Sie erhalten einen klaren Fahrplan mit den nächsten Schritten, die sofort Wirkung zeigen.</p>' +
@@ -109,7 +97,6 @@ const aboutMe6 = {
 };
 
 const aboutMe7 = {
-    eyebrow: 'Hier kann ich helfen',
     headline: 'Über mich',
     description:
         'Über zwölf Jahre Erfahrung im internationalen Marketing bei Bosch Hausgeräte GmbH – heute spezialisiert auf KMU, Praxen und Betriebe, die endlich Marketing mit Struktur und Wirkung wollen. Ich arbeite wie eine interne Marketing-Managerin: strategisch, operativ, zuverlässig.',
@@ -123,14 +110,12 @@ const aboutMe7 = {
 <Layout title="Offline stark. Online unsichtbar?" description="Offline stark. Online unsichtbar? Das ändern wir.">
     <Hero content={hero} />
     <SplitPanel content={aboutMe} imagePosition="left" background="light" padding="base" />
-    <SplitPanel content={aboutMe2} imagePosition="right" background="light" padding="base" />
+    <SplitPanel content={aboutMe2} imagePosition="left" background="light" padding="base" />
     <CtaBanner content={aboutMe3} variant="full-width" textAlign="start" background="base" paddingTop="small" />
     <CtaBanner content={aboutMe4} variant="full-width" textAlign="start" background="base" paddingTop="small" />
     <CtaBanner content={aboutMe5} variant="full-width" textAlign="start" background="base" padding="small" />
     <CtaBanner content={ctaBanner} variant="full-width" background="light" padding="small" />
     <CtaBanner content={aboutMe6} variant="full-width" textAlign="start" background="base" padding="small" />
-    <!-- <Faqs content={faqs} background="base" padding="small" /> -->
-    <!-- <CtaBanner content={ctaBanner2} variant="full-width" background="light" padding="small" /> -->
     <SplitPanel content={aboutMe7} imagePosition="right" background="light" padding="base" />
     <Sticky>
         <div class="flex items-center bg-white py-4 rounded-t-lg mx-auto px-4 gap-6 shadow-md max-w-fit">
