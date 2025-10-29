@@ -16,7 +16,9 @@ const hero = {
     buttons: [
         {
             text: 'Jetzt kostenloses Erstgespräch vereinbaren',
-            link: '/kontakt',
+            link: 'https://calendly.com/ninasperl/30min',
+            id: 'stage-cta',
+            target: '_blank',
         },
     ],
 };
@@ -27,18 +29,12 @@ const ctaBanner = {
         'Wenn Sie das Gefühl haben, Ihr Marketing könnte mehr leisten, aber Ihnen die Zeit oder der rote Faden fehlt, um alles zu strukturieren, dann lassen Sie uns sprechen. In einem unverbindlichen Erstgespräch klären wir, wo Ihr Unternehmen gerade steht, welche Ziele Sie haben und wie wir Ihr Marketing so aufstellen, dass es wieder für Sie arbeitet – und nicht umgekehrt.',
     button: {
         text: 'Jetzt kostenloses Erstgespräch vereinbaren',
-        link: '/kontakt',
+        link: 'https://calendly.com/ninasperl/30min',
+        id: 'cta_bottom',
+        target: '_blank',
+        variant: 'primary',
     },
-};
-
-const ctaBanner2 = {
-    title: 'Überzeugt?',
-    description: 'Lernen Sie mich in einem unverbindlichen Gespräch kennen',
-    button: {
-        text: 'Kennenlerngespräch vereinbaren',
-        link: '/kontakt',
-    },
-};
+} as const;
 
 const aboutMe = {
     headline: 'Was viele meiner Kund:innen beschäftigt',
@@ -120,7 +116,23 @@ const aboutMe7 = {
     <Sticky>
         <div class="flex items-center bg-white py-4 rounded-t-lg mx-auto px-4 gap-6 shadow-md max-w-fit">
             <div class="text-body-base text-medium">Kostenloses Erstgespräch:</div>
-            <Button href="/kontakt">Jetzt buchen</Button>
+            <Button id="cta" href="https://calendly.com/ninasperl/30min" target="_blank"> Jetzt buchen </Button>
         </div>
     </Sticky>
 </Layout>
+
+<script type="module">
+    import { trackEvent } from '/src/scripts/analytics.js';
+    const btn = document.getElementById('cta');
+    btn?.addEventListener('click', () => {
+        trackEvent('sticky_cta_button_click');
+    });
+    const stageBtn = document.getElementById('stage-cta');
+    stageBtn?.addEventListener('click', () => {
+        trackEvent('stage_cta_button_click');
+    });
+    const ctaBottomBtn = document.getElementById('cta_bottom');
+    ctaBottomBtn?.addEventListener('click', () => {
+        trackEvent('cta_bottom_button_click');
+    });
+</script>

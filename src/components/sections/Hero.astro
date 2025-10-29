@@ -10,6 +10,7 @@ interface HeroContent {
         link: string;
         variant?: 'primary' | 'secondary' | 'ghostLight' | 'ghostDark';
         target?: string;
+        id?: string;
     }[];
     backgroundImage?: string | any; // Using any for now to handle both string paths and imported images
     overlayOpacity?: number; // Value between 0 and 1
@@ -59,6 +60,7 @@ const opacity = content.overlayOpacity ?? 1; // Default opacity if not specified
                             href={button.link}
                             target={button.target || '_self'}
                             variant={button.variant || 'primary'}
+                            id={button.id}
                         >
                             {button.text}
                         </Button>

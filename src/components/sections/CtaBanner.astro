@@ -20,6 +20,7 @@ export interface Props {
             link: string;
             variant?: 'primary' | 'secondary' | 'ghostLight' | 'ghostDark';
             target?: '_blank' | '_self';
+            id?: string;
         };
     };
     variant?: 'contained' | 'full-width';
@@ -89,6 +90,7 @@ const containerBgColor = containerBgColors[background as keyof typeof containerB
                             variant={button.variant || 'primary'}
                             target={button.target || '_self'}
                             size="md"
+                            id={button.id}
                         >
                             {button.text}
                         </Button>
