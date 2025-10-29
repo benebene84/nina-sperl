@@ -66,18 +66,7 @@ const fullCanonicalUrl = new URL(canonicalPath, siteConfig.siteUrl).toString();
             import '../scripts/consent.js';
         </script>
         <script>
-            import { initAnalytics } from '../scripts/analytics.js';
-            import { trackEvent } from '../scripts/analytics.js';
-
-            // @ts-ignore
-            window.dataLayer = window.dataLayer || [];
-
-            initAnalytics();
-
-            trackEvent('page_view', {
-                page_path: window.location.pathname,
-                page_title: document.title,
-            });
+            import '../scripts/analytics-init.js';
         </script>
     </head>
     <body class="min-h-screen flex flex-col">
