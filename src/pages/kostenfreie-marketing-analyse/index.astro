@@ -1,0 +1,137 @@
+---
+import Layout from '@layouts/Layout.astro';
+import Hero from '@components/sections/Hero.astro';
+import CtaBanner from '@components/sections/CtaBanner.astro';
+import aboutMeImage from '@assets/images/home/nina-sperl.jpg';
+import aboutMeImage2 from '@assets/images/aboutme-mood-3.png';
+import aboutMeImage3 from '@assets/images/social-media.png';
+import SplitPanel from '@components/sections/SplitPanel.astro';
+import Sticky from '@components/ui/Sticky.astro';
+import Button from '@components/ui/Button.astro';
+
+const hero = {
+    title: 'Kostenfreie Marketing-Analyse für Unternehmen',
+    description:
+        '<span>Klarheit statt Bauchgefühl: Finden Sie heraus, was wirklich wirkt. Unabhängiger Blick von außen. Klar. Verständlich. Praxisnah.</span><span>Weil eine klare Einschätzung der beste Ausgangspunkt für jede mögliche Zusammenarbeit ist.</span>',
+    buttons: [
+        {
+            text: 'Jetzt kostenfreie Analyse anfragen',
+            link: 'https://tally.so/r/woP6zx',
+            id: 'stage-cta',
+            target: '_blank',
+        },
+    ],
+};
+
+const ctaBanner = {
+    title: 'Viel Einsatz, aber zu wenig Klarheit im Ergebnis?',
+    description:
+        '<span>Viele Unternehmen investieren Zeit und Energie, ohne sicher zu wissen, was wirklich Wirkung erzeugt. Vielleicht kennen Sie das:</span><ul class="flex flex-col gap-2 pl-8"><li>Die Website wird besucht, aber echte Anfragen bleiben aus.</li><li>Inhalte entstehen, doch der klare Nutzen für die Zielgruppe fehlt.</li><li>Eine strukturierte Planung, die innen wie außen Orientierung gibt, fehlt.</li><li>Entscheidungen dauern länger als nötig, weil Prioritäten unklar sind.</li><li>Marketing fühlt sich anstrengend an statt entlastend.</li></ul><span><strong>Und genau hier entsteht ein entscheidender Engpass:</strong><br />Wenn vieles gleichzeitig passiert und dennoch wenig Wirkung entsteht, hilft keine zusätzliche Maßnahme.</span><span>Was es jetzt braucht, ist ein klarer Blick von außen:<br /><strong>Was funktioniert? Was bremst? Und was ist als nächster Schritt sinnvoll?</strong></span>',
+    button: {
+        text: 'Jetzt kostenfreie Analyse anfragen',
+        link: 'https://tally.so/r/woP6zx',
+        id: 'cta_bottom',
+        target: '_blank',
+        variant: 'primary',
+    },
+} as const;
+
+const aboutMe = {
+    headline: 'Viel Einsatz, aber zu wenig Klarheit im Ergebnis?',
+    description:
+        '<span>Viele Unternehmen investieren Zeit und Energie, ohne sicher zu wissen, was wirklich Wirkung erzeugt. Vielleicht kennen Sie das:</span><ul class="flex flex-col gap-2 pl-8 list-disc"><li>Die Website wird besucht, aber echte Anfragen bleiben aus.</li><li>Inhalte entstehen, doch der klare Nutzen für die Zielgruppe fehlt.</li><li>Eine strukturierte Planung, die innen wie außen Orientierung gibt, fehlt.</li><li>Entscheidungen dauern länger als nötig, weil Prioritäten unklar sind.</li><li>Marketing fühlt sich anstrengend an statt entlastend.</li></ul><span><strong>Und genau hier entsteht ein entscheidender Engpass:</strong><br />Wenn vieles gleichzeitig passiert und dennoch wenig Wirkung entsteht, hilft keine zusätzliche Maßnahme.</span><span>Was es jetzt braucht, ist ein klarer Blick von außen:<br /><strong>Was funktioniert? Was bremst? Und was ist als nächster Schritt sinnvoll?</strong></span>',
+    image: {
+        src: aboutMeImage3,
+        alt: 'Social Media',
+    },
+};
+
+const aboutMe2 = {
+    headline: 'In 3 Schritten zur Klarheit',
+    description:
+        '<ol class="flex flex-col gap-2 md:gap-4 list-decimal pl-8">' +
+        '<li><strong>Anfragen</strong><br />Sie füllen das Formular aus – so ausführlich, wie es für Sie sinnvoll ist.</li>' +
+        '<li><strong>Analyse</strong><br />Ich prüfe Ihren Außenauftritt und erstelle eine klare, kompakte Einschätzung als PDF.</li>' +
+        '<li><strong>Gespräch</strong><br />Wir besprechen gemeinsam, was wirklich zählt und welche nächsten Schritte Wirkung bringen.</li>' +
+        '</ol>',
+
+    image: {
+        src: aboutMeImage2,
+        alt: 'Nina Sperl',
+    },
+    buttons: [
+        {
+            text: 'Jetzt kostenfreie Analyse anfragen',
+            link: 'https://tally.so/r/woP6zx',
+            id: 'stage-cta',
+            target: '_blank',
+        },
+    ],
+};
+
+const aboutMe3 = {
+    title: 'Warum gerade jetzt ein Marketing-Check sinnvoll ist',
+    description:
+        '<span>Wenn zu viel gleichzeitig passiert und dennoch wenig Wirkung entsteht, hilft keine weitere Maßnahme.</span>' +
+        '<span>Es braucht einen klaren Blick darauf, was trägt, was bremst und was jetzt sinnvoll ist.</span>',
+};
+
+const aboutMe4 = {
+    title: 'In 3 Schritten zur Klarheit',
+    description:
+        '<ol class="flex flex-col gap-2 md:gap-4 list-decimal pl-8">' +
+        '<li><strong>Anfragen</strong><br />Sie füllen das Formular aus – so ausführlich, wie es für Sie sinnvoll ist.</li>' +
+        '<li><strong>Analyse</strong><br />Ich prüfe Ihren Außenauftritt und erstelle eine klare, kompakte Einschätzung als PDF.</li>' +
+        '<li><strong>Gespräch</strong><br />Wir besprechen gemeinsam, was wirklich zählt und welche nächsten Schritte Wirkung bringen.</li>' +
+        '</ol>',
+};
+
+const aboutMe5 = {
+    title: 'Worauf ich für Sie schaue',
+    description:
+        '<ul class="flex flex-col gap-4">' +
+        '<li><strong>🔍 Website & Klarheit</strong><br />Wird in wenigen Sekunden verständlich, welches Problem Sie lösen?</li>' +
+        '<li><strong>📢 Sichtbarkeit & Content</strong><br />Wo entsteht Wirkung – und wo verpufft sie?</li>' +
+        '<li><strong>🧭 Customer Journey</strong><br />Wie leicht und logisch ist der Weg zur Anfrage?</li>' +
+        '<li><strong>🚀 Quick Wins & Prioritäten</strong><br />Welche Schritte bringen sofort spürbare Verbesserungen?</li>' +
+        '</ul>',
+};
+
+const aboutMe6 = {
+    title: 'Für wen ist diese Analyse ideal?',
+    description:
+        '<ul class="flex flex-col gap-4"><li>✓ Geschäftsführer:innen kleiner Unternehmen</li><li>✓ Teams ohne eigene Marketing-Abteilung</li><li>✓ Betriebe, die weniger Aktionismus und mehr Struktur wollen</li><li>✓ Menschen, die ehrliches Feedback statt Marketing-Floskeln suchen</li></ul>',
+};
+
+const aboutMe7 = {
+    eyebrow: 'Wer ich bin',
+    headline: 'Nina Sperl – Externe Marketing-Managerin auf Zeit',
+    description:
+        'Ich unterstütze Unternehmen, die klare Strukturen und professionelle Umsetzung benötigen. Mein Anspruch: Marketing, das entlastet, verständlich bleibt und messbar wirksam ist. Mit über zwölf Jahren Erfahrung in Markenführung, digitalem Marketing und Projektmanagement kenne ich sowohl die Herausforderungen kleiner Unternehmen als auch die Mechanismen großer Konzerne. Diese Mischung hilft mir, schnell zu erkennen, wo Klarheit fehlt, welche Maßnahmen tragen und wie Marketing wieder leicht und wirkungsvoll werden kann – strategisch und operativ.',
+    image: {
+        src: aboutMeImage,
+        alt: 'Nina Sperl',
+    },
+};
+---
+
+<Layout
+    title="Kostenfreie Marketing-Analyse für Unternehmen"
+    description="Klarheit statt Bauchgefühl: Finden Sie heraus, was wirklich wirkt. Unabhängiger Blick von außen. Klar. Verständlich. Praxisnah."
+>
+    <Hero content={hero} />
+    <CtaBanner content={ctaBanner} variant="full-width" background="light" padding="small" />
+    <!-- <SplitPanel content={aboutMe} imagePosition="left" background="light" padding="base" /> -->
+    <!-- <CtaBanner content={aboutMe3} variant="full-width" textAlign="start" background="base" paddingTop="small" />
+    <CtaBanner content={aboutMe4} variant="full-width" textAlign="start" background="base" padding="small" /> -->
+    <SplitPanel content={aboutMe2} imagePosition="left" background="base" padding="base" />
+    <!-- <CtaBanner content={aboutMe5} variant="full-width" textAlign="start" background="base" padding="small" />
+    <CtaBanner content={aboutMe6} variant="full-width" textAlign="start" background="base" padding="small" /> -->
+    <SplitPanel content={aboutMe7} imagePosition="right" background="light" padding="base" />
+    <Sticky>
+        <div class="flex items-center bg-white py-4 rounded-t-lg mx-auto px-4 gap-6 shadow-md max-w-fit">
+            <div class="text-body-base text-medium">Kostenloses Erstgespräch:</div>
+            <Button id="cta" href="https://calendly.com/ninasperl/30min" target="_blank"> Jetzt buchen </Button>
+        </div>
+    </Sticky>
+</Layout>
