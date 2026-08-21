@@ -1,0 +1,66 @@
+---
+import type { HomeContent } from '@data/home/types';
+import Hero from '@components/sections/Hero.astro';
+import OutcomeStrip from '@components/sections/OutcomeStrip.astro';
+import SplitPanel from '@components/sections/SplitPanel.astro';
+import TextSplit from '@components/sections/TextSplit.astro';
+import Comparison from '@components/sections/Comparison.astro';
+import Features from '@components/sections/Features.astro';
+import Testimonials from '@components/sections/Testimonials.astro';
+import Faqs from '@components/sections/Faqs.astro';
+import CtaBanner from '@components/sections/CtaBanner.astro';
+
+interface Props {
+    content: HomeContent;
+}
+
+const { content } = Astro.props;
+---
+
+<Hero id="top" content={content.hero} />
+<OutcomeStrip items={content.outcomes} />
+<SplitPanel
+    id={content.anchors.about}
+    content={content.about}
+    imagePosition="left"
+    background="white"
+    padding="base"
+    align="start"
+>
+    <div class="mt-8 p-6 rounded-lg bg-background-base">
+        <h3 class="text-h4 mb-2">{content.about.aside.title}</h3>
+        <p class="text-body-base">{content.about.aside.body}</p>
+    </div>
+</SplitPanel>
+<TextSplit content={content.principle} />
+<Comparison fit={content.fit.fit} notFit={content.fit.notFit} />
+<Features
+    id={content.anchors.work}
+    content={{
+        eyebrow: content.caseStudy.eyebrow,
+        title: content.caseStudy.title,
+        kicker: content.caseStudy.kicker,
+        features: content.caseStudy.features,
+        quote: content.caseStudy.quote,
+        columns: 3,
+        align: 'start',
+        cardBackground: 'light',
+    }}
+    background="white"
+    padding="base"
+/>
+<Features
+    id={content.anchors.services}
+    content={{
+        eyebrow: content.services.eyebrow,
+        title: content.services.title,
+        features: content.services.features,
+        columns: 2,
+        align: 'start',
+    }}
+    background="base"
+    padding="base"
+/>
+<Testimonials content={content.testimonials} padding="base" background="light" variant="full-width" />
+<Faqs content={content.faqs} background="light" padding="base" layout="split" />
+<CtaBanner content={content.cta} variant="full-width" padding="base" surface="primary" />

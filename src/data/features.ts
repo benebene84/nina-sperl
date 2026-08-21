@@ -4,7 +4,7 @@ import { Zap, Heart, Coffee, Smile, MonitorSmartphone, Mails, Rss, MessageCircle
 type LucideIcon = typeof Zap;
 
 export interface Feature {
-    icon: LucideIcon;
+    icon?: LucideIcon;
     title: string;
     description: string;
 }

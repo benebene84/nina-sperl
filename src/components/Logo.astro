@@ -3,9 +3,10 @@ import { Image } from 'astro:assets';
 import logo from '../assets/logo.png';
 interface Props {
     variant?: 'header' | 'footer' | 'dark';
+    href?: string;
 }
 
-const { variant = 'header' } = Astro.props;
+const { variant = 'header', href = '/' } = Astro.props;
 
 // Determine the appropriate CSS class based on the variant
 const getLogoClass = () => {
@@ -22,6 +23,6 @@ const getLogoClass = () => {
 };
 ---
 
-<a href="/" class:list={['logo uppercase font-logo transition-colors duration-200 font-light', getLogoClass()]}>
+<a href={href} class:list={['logo uppercase font-logo transition-colors duration-200 font-light', getLogoClass()]}>
     <Image src={logo} alt="Nina Sperl" class="w-32 h-auto" />
 </a>

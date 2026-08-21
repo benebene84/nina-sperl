@@ -8,6 +8,13 @@ const site = process.env.PUBLIC_SITE_URL || 'https://www.ninasperl.de';
 
 export default defineConfig({
     site,
+    i18n: {
+        defaultLocale: 'de',
+        locales: ['de', 'en'],
+        routing: {
+            prefixDefaultLocale: false,
+        },
+    },
     vite: {
         plugins: [tailwindcss()],
     },
@@ -17,8 +24,6 @@ export default defineConfig({
             wrap: true,
             langs: [],
             transformers: [],
-            showLineNumbers: false,
-            lineNumbersPrefix: '',
         },
     },
     integrations: [
@@ -26,8 +31,15 @@ export default defineConfig({
             changefreq: 'weekly',
             priority: 0.7,
             lastmod: new Date(),
-            filter: (page) => !page.includes('/404'), // Only exclude 404 page
-            entryLimit: 10000, // Increase entry limit if you have many pages
+            filter: (page) => !page.includes('/404'),
+            entryLimit: 10000,
+            i18n: {
+                defaultLocale: 'de',
+                locales: {
+                    de: 'de-DE',
+                    en: 'en',
+                },
+            },
         }),
     ],
     image: {

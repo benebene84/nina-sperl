@@ -16,11 +16,15 @@ export interface Props {
     padding?: PaddingSize;
     paddingTop?: PaddingSize;
     paddingBottom?: PaddingSize;
+    id?: string;
+    layout?: 'stacked' | 'split';
 }
 
 const {
     content: { eyebrow, title, description, faqs },
     background = 'base',
+    id,
+    layout = 'stacked',
 } = Astro.props;
 
 const bgColor = getBackgroundColor(background);
@@ -34,37 +38,63 @@ const headlineColor = getHeadlineColor(background);
 const textColor = getTextColor(background);
 ---
 
-<section class:list={['relative', bgColor, paddingClass]}>
+<section id={id} class:list={['relative', bgColor, paddingClass]}>
     <div class="site-container px-4">
         {
-            (title || description) && (
-                <div class="max-w-3xl mx-auto text-center mb-12">
-                    {eyebrow && <Eyebrow text={eyebrow} background={background} />}
-                    {title && <h2 class:list={['text-3xl font-bold mb-4', headlineColor]}>{title}</h2>}
-                    {description && <p class:list={['text-lg', textColor]}>{description}</p>}
+            layout === 'split' ? (
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div>
+                        {eyebrow && <Eyebrow text={eyebrow} background={background} />}
+                        {title && <h2 class:list={[headlineColor]}>{title}</h2>}
+                        {description && <p class:list={['mt-4', textColor]}>{description}</p>}
+                    </div>
+                    <div class="divide-y divide-gray-200">
+                        {faqs.map(({ question, answer }) => (
+                            <Details class="py-6">
+                                <span
+                                    slot="heading"
+                                    class="pr-8 text-xl font-semibold text-left"
+                                    class:list={[headlineColor]}
+                                >
+                                    {question}
+                                </span>
+                                <div class="overflow-hidden">
+                                    <div class:list={['pt-4 pr-8 text-small', textColor]} set:html={answer} />
+                                </div>
+                            </Details>
+                        ))}
+                    </div>
                 </div>
+            ) : (
+                <>
+                    {(title || description) && (
+                        <div class="max-w-3xl mx-auto text-center mb-12">
+                            {eyebrow && <Eyebrow text={eyebrow} background={background} />}
+                            {title && <h2 class:list={['text-3xl font-bold mb-4', headlineColor]}>{title}</h2>}
+                            {description && <p class:list={['text-lg', textColor]}>{description}</p>}
+                        </div>
+                    )}
+
+                    <div class="max-w-3xl mx-auto">
+                        <div class="divide-y divide-gray-200">
+                            {faqs.map(({ question, answer }) => (
+                                <Details class="py-6">
+                                    <span
+                                        slot="heading"
+                                        class="pr-8 text-xl font-semibold text-left"
+                                        class:list={[headlineColor]}
+                                    >
+                                        {question}
+                                    </span>
+                                    <div class="overflow-hidden">
+                                        <div class:list={['pt-4 pr-8 text-small', textColor]} set:html={answer} />
+                                    </div>
+                                </Details>
+                            ))}
+                        </div>
+                    </div>
+                </>
             )
         }
-
-        <div class="max-w-3xl mx-auto">
-            <div class="divide-y divide-gray-200">
-                {
-                    faqs.map(({ question, answer }) => (
-                        <Details class="py-6">
-                            <span
-                                slot="heading"
-                                class="pr-8 text-xl font-semibold text-left"
-                                class:list={[headlineColor]}
-                            >
-                                {question}
-                            </span>
-                            <div class="overflow-hidden">
-                                <div class:list={['pt-4 pr-8 text-small', textColor]} set:html={answer} />
-                            </div>
-                        </Details>
-                    ))
-                }
-            </div>
-        </div>
     </div>
 </section>

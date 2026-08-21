@@ -1,6 +1,6 @@
 export const siteConfig = {
     companyName: 'Nina Sperl Digital Marketing',
-    siteUrl: 'https://ninasperl.de/',
+    siteUrl: 'https://www.ninasperl.de/',
     Socials: {
         LinkedIn: 'https://www.linkedin.com/in/nina-sperl-digital-marketing/',
         Email: 'ninasperl@outlook.de',

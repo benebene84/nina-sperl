@@ -267,6 +267,16 @@ body {
     height: 100%;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
 [x-cloak] {
     display: none !important;
 }
@@ -280,6 +290,10 @@ body {
 
 .header-offset {
     @apply pt-24;
+}
+
+section[id] {
+    scroll-margin-top: 6rem;
 }
 
 .hero-background {

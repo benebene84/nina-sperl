@@ -1,30 +1,33 @@
 ---
-import { headerMenu } from '@data/menu';
+import { chrome, getLocale, homePaths, type Locale } from '@data/i18n';
 import Logo from '@components/Logo.astro';
 import { Menu, X, ChevronDown } from 'lucide-astro';
 import Button from '@components/ui/Button.astro';
 
-const ctaButton = {
-    name: 'Kontakt',
-    link: '/kontakt',
-};
+interface Props {
+    locale?: Locale;
+}
 
-// Get the current path to determine active menu item
-const currentPath = Astro.url.pathname;
+const locale = getLocale(Astro.props.locale ?? Astro.currentLocale);
+const copy = chrome[locale];
+const headerMenu = copy.nav;
+const ctaButton = copy.cta;
+const homeHref = homePaths[locale];
 
-// Function to check if a link is the current page or a parent of the current page
+const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
+
 const isCurrentPage = (link: string) => {
-    if (link === '/') {
-        return currentPath === '/';
-    }
-    return currentPath.startsWith(link);
+    if (link.includes('#')) return false;
+    const target = link.replace(/\/+$/, '') || '/';
+    if (target === '/') return currentPath === '/';
+    return currentPath === target || currentPath.startsWith(`${target}/`);
 };
 ---
 
 <header class="fixed top-0 z-50 w-full left-0">
     <div class="site-container mx-auto px-0 lg:px-4">
         <div class="flex justify-between items-center bg-white py-4 rounded-b-lg px-4">
-            <Logo />
+            <Logo href={homeHref} />
             <nav class="relative flex items-center gap-2 lg:gap-8" aria-label="Site Navigation">
                 {/* Desktop Menu */}
                 <ul class="hidden lg:flex lg:gap-8 items-center">
@@ -176,9 +179,8 @@ const isCurrentPage = (link: string) => {
                         }
                     </ul>
 
-                    {/* Updated mobile CTA button styling */}
                     <div class="mt-8 pb-8">
-                        <Button href={ctaButton.link} variant="primary">{ctaButton.name} </Button>
+                        <Button href={ctaButton.link} variant="primary">{ctaButton.name}</Button>
                     </div>
                 </div>
             </nav>

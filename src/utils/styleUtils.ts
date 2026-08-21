@@ -1,5 +1,5 @@
 export type PaddingSize = 'small' | 'base' | 'large';
-export type ThemeColor = 'base' | 'light' | 'dark';
+export type ThemeColor = 'base' | 'light' | 'dark' | 'white';
 
 interface PaddingOptions {
     padding?: PaddingSize;
@@ -21,6 +21,7 @@ export const getBackgroundColor = (background: ThemeColor = 'base'): string => {
         base: 'bg-background-base',
         light: 'bg-background-light',
         dark: 'bg-background-dark',
+        white: 'bg-white',
     };
     return bgColors[background];
 };
@@ -30,6 +31,7 @@ export const getTextColor = (background: ThemeColor = 'base'): string => {
         base: 'text-body-base',
         light: 'text-body-light',
         dark: 'text-body-dark',
+        white: 'text-body-light',
     };
     return textColors[background];
 };
@@ -39,6 +41,7 @@ export const getHeadlineColor = (background: ThemeColor = 'base'): string => {
         base: 'text-headline',
         light: 'text-headline-light',
         dark: 'text-headline-dark',
+        white: 'text-headline-light',
     };
     return headlineColors[background];
 };
@@ -48,6 +51,7 @@ export const getEyebrowColor = (background: ThemeColor = 'base'): string => {
         base: 'text-eyebrow',
         light: 'text-eyebrow-light',
         dark: 'text-eyebrow-dark',
+        white: 'text-eyebrow-light',
     };
     return eyebrowColors[background];
 };
@@ -57,6 +61,7 @@ export const getInputBackgroundColor = (background: ThemeColor = 'base'): string
         base: 'bg-input',
         light: 'bg-input-light',
         dark: 'bg-input-dark',
+        white: 'bg-input-light',
     };
     return inputBgColors[background];
 };
@@ -66,6 +71,7 @@ export const getInputTextColor = (background: ThemeColor = 'base'): string => {
         base: 'text-input-text',
         light: 'text-input-text-light',
         dark: 'text-input-text-dark',
+        white: 'text-input-text-light',
     };
     return inputTextColors[background];
 };

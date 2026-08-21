@@ -1,4 +1,5 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
 import { categories } from '@data/categories';
 
@@ -33,11 +34,11 @@ const team = defineCollection({
             headshot: image().optional(),
             jobTitle: z.string(),
             email: z.string().optional(),
-            linkedin: z.string().url().optional(),
+            linkedin: z.url().optional(),
             linkedinUsername: z.string().optional(),
-            xSocial: z.string().url().optional(),
+            xSocial: z.url().optional(),
             xSocialUsername: z.string().optional(),
-            github: z.string().url().optional(),
+            github: z.url().optional(),
             githubUsername: z.string().optional(),
             order: z.number().default(999),
             publish: z.boolean().default(true),
