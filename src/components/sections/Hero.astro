@@ -31,7 +31,7 @@ const layout = content.layout ?? 'center';
 const isSplit = layout === 'split';
 ---
 
-<section id={id} class:list={['header-offset relative', isSplit && 'bg-background-base']}>
+<section {id} class:list={['header-offset relative', isSplit && 'bg-background-base']}>
     {
         content.backgroundImage && (
             <div class="absolute inset-0 left-0 top-0 w-full h-full overflow-hidden">
@@ -70,9 +70,7 @@ const isSplit = layout === 'split';
         {
             isSplit ? (
                 <div class="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-8 items-end">
-                    {content.description && (
-                        <p class="text-body-base text-lg" set:html={content.description} />
-                    )}
+                    {content.description && <p class="text-body-base text-lg" set:html={content.description} />}
                     {content.buttons && content.buttons.length > 0 && (
                         <div class="lg:text-right">
                             {content.buttons.map((button) => (
@@ -91,7 +89,10 @@ const isSplit = layout === 'split';
             ) : (
                 <>
                     {content.description && (
-                        <p class="text-body-base mt-2 text-balance flex flex-col gap-4" set:html={content.description} />
+                        <p
+                            class="text-body-base mt-2 text-balance flex flex-col gap-4"
+                            set:html={content.description}
+                        />
                     )}
                     {content.buttons && content.buttons.length > 0 && (
                         <div class="flex flex-wrap gap-4 mt-8">

@@ -1,23 +1,6 @@
 ---
-import { footerMenu, legalMenu } from '@data/menu';
-import Logo from '@components/Logo.astro';
-import Button from '@components/ui/Button.astro';
+import { legalMenu } from '@data/menu';
 import { siteConfig } from '@data/config';
-
-interface ButtonProps {
-    text: string;
-    link: string;
-    target?: string;
-}
-
-interface Props {
-    footerCta?: {
-        title: string;
-        description: string;
-        hideCta: boolean;
-        button: ButtonProps;
-    };
-}
 
 const currentYear = new Date().getFullYear();
 ---

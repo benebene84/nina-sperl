@@ -1,3 +1,4 @@
+import { siteConfig } from '../config';
 import type { HomeContent } from './types';
 import aboutMeImage from '../../assets/images/home/nina-sperl.jpg';
 import christianeSchneider from '../../assets/images/home/christiane-schneider.jpg';
@@ -8,8 +9,7 @@ import sebastianBesendorf from '../../assets/images/home/sebastian-besendorf.jpg
 export const homeEn: HomeContent = {
     seo: {
         title: 'Nina Sperl | Fractional Marketing Lead',
-        description:
-            'I set priorities, align teams and partners, and get marketing projects across the finish line.',
+        description: 'I set priorities, align teams and partners, and get marketing projects across the finish line.',
     },
     anchors: {
         about: 'about',
@@ -26,8 +26,9 @@ export const homeEn: HomeContent = {
         buttons: [
             {
                 text: 'Discuss a project',
-                link: '/kontakt',
+                link: siteConfig.calendlyUrl,
                 variant: 'primary',
+                target: '_blank',
             },
         ],
     },
@@ -192,8 +193,9 @@ export const homeEn: HomeContent = {
             'Tell me what is currently competing for attention. I will be honest about where I would start – and whether I am the right person to help.',
         button: {
             text: 'Discuss a project',
-            link: '/kontakt',
+            link: siteConfig.calendlyUrl,
             variant: 'white',
+            target: '_blank',
         },
     },
 };

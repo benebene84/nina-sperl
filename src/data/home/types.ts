@@ -21,6 +21,7 @@ export interface HomeContent {
             text: string;
             link: string;
             variant: 'primary';
+            target?: string;
         }[];
     };
     outcomes: string[];
@@ -105,6 +106,7 @@ export interface HomeContent {
             text: string;
             link: string;
             variant: 'white';
+            target?: '_blank' | '_self';
         };
     };
 }

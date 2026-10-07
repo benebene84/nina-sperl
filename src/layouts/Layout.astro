@@ -12,16 +12,6 @@ interface Props {
     title?: string;
     description?: string;
     image?: string;
-    footerCta?: {
-        title: string;
-        description: string;
-        hideCta: boolean;
-        button: {
-            text: string;
-            link: string;
-            target?: string;
-        };
-    };
     canonicalUrl?: string;
     fullTitle?: string;
     alternates?: {
@@ -30,7 +20,7 @@ interface Props {
     };
 }
 
-const { title, description, image, footerCta, canonicalUrl, fullTitle, alternates } = Astro.props;
+const { title, description, image, canonicalUrl, fullTitle, alternates } = Astro.props;
 
 const locale = getLocale(Astro.currentLocale);
 const { htmlLang, ogLocale } = localeMeta[locale];
@@ -97,11 +87,11 @@ const alternateUrls = alternates
         </script>
     </head>
     <body class="min-h-screen flex flex-col">
-        <Header locale={locale} />
+        <Header {locale} />
         <main class="flex flex-col grow">
             <slot />
         </main>
-        <Footer {footerCta} />
+        <Footer />
         <div
             id="cookie-banner"
             class="fixed inset-x-0 bottom-0 z-50 bg-white text-black border-t border-neutral-200 dark:border-neutral-800 shadow p-4 md:p-5"

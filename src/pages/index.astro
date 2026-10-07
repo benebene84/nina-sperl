@@ -4,10 +4,6 @@ import HomeSections from '@components/HomeSections.astro';
 import { homeDe } from '@data/home/de';
 ---
 
-<Layout
-    fullTitle={homeDe.seo.title}
-    description={homeDe.seo.description}
-    alternates={{ de: '/', en: '/en/' }}
->
+<Layout fullTitle={homeDe.seo.title} description={homeDe.seo.description} alternates={{ de: '/', en: '/en/' }}>
     <HomeSections content={homeDe} />
 </Layout>

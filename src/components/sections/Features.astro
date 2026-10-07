@@ -1,13 +1,12 @@
 ---
-import type { Feature } from '@data/features';
 import Button from '@components/ui/Button.astro';
 import Eyebrow from '@components/ui/Eyebrow.astro';
 import { getPaddingClass, getBackgroundColor, getTextColor, getHeadlineColor } from '@utils/styleUtils';
 import type { PaddingSize, ThemeColor } from '@utils/styleUtils';
 
-export interface FeatureCard extends Omit<Feature, 'icon' | 'description'> {
-    icon?: Feature['icon'];
+export interface FeatureCard {
     number?: string;
+    title: string;
     description?: string;
     items?: string[];
 }
@@ -40,7 +39,18 @@ export interface Props {
 }
 
 const {
-    content: { eyebrow, title, description, kicker, button, features, quote, columns = 'auto', align = 'center', cardBackground = 'white' },
+    content: {
+        eyebrow,
+        title,
+        description,
+        kicker,
+        button,
+        features,
+        quote,
+        columns = 'auto',
+        align = 'center',
+        cardBackground = 'white',
+    },
     background = 'base',
     id,
 } = Astro.props;
@@ -64,7 +74,7 @@ const gridClass =
 const cardBg = cardBackground === 'light' ? 'bg-background-light' : 'bg-white';
 ---
 
-<section id={id} class:list={['relative', bgColor, paddingClass]}>
+<section {id} class:list={['relative', bgColor, paddingClass]}>
     <div class="site-container px-4">
         {
             (title || description || eyebrow) && (
@@ -92,19 +102,15 @@ const cardBg = cardBackground === 'light' ? 'bg-background-light' : 'bg-white';
             {
                 features.map((feature) => (
                     <div class:list={['p-6 rounded-lg flex flex-col', cardBg]}>
-                        {feature.icon && (
-                            <div
-                                class:list={['w-12 h-12 flex items-center justify-center rounded-lg mb-4', 'bg-primary']}
-                            >
-                                <feature.icon size={24} class="text-white" />
-                            </div>
-                        )}
                         {feature.number && <span class="text-primary text-sm">{feature.number}</span>}
                         <h3 class:list={[feature.number ? 'text-h4 mt-8 mb-3' : 'text-h4 mb-2', textColor]}>
                             {feature.title}
                         </h3>
                         {feature.description && (
-                            <div class:list={['text-base', textColor, 'opacity-90 flex flex-col gap-3']} set:html={feature.description} />
+                            <div
+                                class:list={['text-base', textColor, 'opacity-90 flex flex-col gap-3']}
+                                set:html={feature.description}
+                            />
                         )}
                         {feature.items && (
                             <ul class:list={['flex flex-col gap-4', textColor]}>

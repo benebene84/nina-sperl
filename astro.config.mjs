@@ -6,8 +6,23 @@ import sitemap from '@astrojs/sitemap';
 // Get the site URL from environment variable or use a default for local development
 const site = process.env.PUBLIC_SITE_URL || 'https://www.ninasperl.de';
 
+const toHome = { status: 301, destination: '/' };
+
 export default defineConfig({
     site,
+    redirects: {
+        '/ueber-mich': toHome,
+        '/angebot': toHome,
+        '/insights': toHome,
+        '/insights/warum-schoenes-design-nicht-reicht': toHome,
+        '/insights/sichtbar-werden-ohne-social-media': toHome,
+        '/insights/marketing-intern-extern': toHome,
+        '/category/marketing': toHome,
+        '/kontakt': toHome,
+        '/offline-stark-online-unsichtbar': toHome,
+        '/kostenfreie-marketing-analyse': toHome,
+        '/legal': { status: 301, destination: '/legal/impressum' },
+    },
     i18n: {
         defaultLocale: 'de',
         locales: ['de', 'en'],

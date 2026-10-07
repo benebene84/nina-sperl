@@ -1,6 +1,7 @@
 export const siteConfig = {
     companyName: 'Nina Sperl Digital Marketing',
     siteUrl: 'https://www.ninasperl.de/',
+    calendlyUrl: 'https://calendly.com/ninasperl/30min',
     Socials: {
         LinkedIn: 'https://www.linkedin.com/in/nina-sperl-digital-marketing/',
         Email: 'ninasperl@outlook.de',
@@ -14,8 +15,4 @@ export const SEO = {
     SiteName: 'Nina Sperl Digital Marketing',
     defaultDescription:
         'Pinterest Marketing & Sichtbarkeitsstrategie für Selbstständige: Mit System zur Kundengewinnung – ohne Instagram-Stress. Jetzt mehr erfahren.',
-};
-
-export const blogSetting = {
-    postsPerPage: 6,
 };

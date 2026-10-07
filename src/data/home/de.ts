@@ -1,3 +1,4 @@
+import { siteConfig } from '../config';
 import type { HomeContent } from './types';
 import aboutMeImage from '../../assets/images/home/nina-sperl.jpg';
 import christianeSchneider from '../../assets/images/home/christiane-schneider.jpg';
@@ -26,8 +27,9 @@ export const homeDe: HomeContent = {
         buttons: [
             {
                 text: 'Projekt besprechen',
-                link: '/kontakt',
+                link: siteConfig.calendlyUrl,
                 variant: 'primary',
+                target: '_blank',
             },
         ],
     },
@@ -192,8 +194,9 @@ export const homeDe: HomeContent = {
             'Erzähl mir, was gerade gleichzeitig auf deinem Tisch liegt. Ich sage dir ehrlich, wo ich ansetzen würde – und ob ich dafür die Richtige bin.',
         button: {
             text: 'Projekt besprechen',
-            link: '/kontakt',
+            link: siteConfig.calendlyUrl,
             variant: 'white',
+            target: '_blank',
         },
     },
 };

@@ -1,10 +1,10 @@
+import { siteConfig } from './config';
+
 export type Locale = 'de' | 'en';
 
 export type MenuItem = {
     name: string;
     link: string;
-    children?: MenuItem[];
-    showArrow?: boolean;
 };
 
 export type ChromeCopy = {
@@ -12,6 +12,7 @@ export type ChromeCopy = {
     cta: {
         name: string;
         link: string;
+        target?: string;
     };
     cookie: {
         message: string;
@@ -40,7 +41,8 @@ export const chrome: Record<Locale, ChromeCopy> = {
         ],
         cta: {
             name: 'Projekt besprechen',
-            link: '/kontakt',
+            link: siteConfig.calendlyUrl,
+            target: '_blank',
         },
         cookie: {
             message:
@@ -58,7 +60,8 @@ export const chrome: Record<Locale, ChromeCopy> = {
         ],
         cta: {
             name: 'Discuss a project',
-            link: '/kontakt',
+            link: siteConfig.calendlyUrl,
+            target: '_blank',
         },
         cookie: {
             message:
