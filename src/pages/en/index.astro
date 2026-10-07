@@ -1,0 +1,9 @@
+---
+import Layout from '@layouts/Layout.astro';
+import HomeSections from '@components/HomeSections.astro';
+import { homeEn } from '@data/home/en';
+---
+
+<Layout fullTitle={homeEn.seo.title} description={homeEn.seo.description} alternates={{ de: '/', en: '/en/' }}>
+    <HomeSections content={homeEn} />
+</Layout>

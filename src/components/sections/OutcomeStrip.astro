@@ -1,0 +1,18 @@
+---
+import { getPaddingClass } from '@utils/styleUtils';
+import type { PaddingSize } from '@utils/styleUtils';
+
+export interface Props {
+    items: string[];
+    padding?: PaddingSize;
+}
+
+const { items, padding = 'small' } = Astro.props;
+const paddingClass = getPaddingClass({ padding });
+---
+
+<section class:list={['bg-primary', paddingClass]}>
+    <div class="site-container px-4 grid grid-cols-1 md:grid-cols-3 gap-6 text-center text-body-light">
+        {items.map((item) => <p class="text-h4">{item}</p>)}
+    </div>
+</section>

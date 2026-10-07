@@ -1,21 +1,9 @@
-// src/data/menu.ts
-
 type MenuItem = {
     name: string;
     link: string;
-    children?: MenuItem[];
-    showArrow?: boolean;
 };
 
-export const headerMenu: MenuItem[] = [
-    { name: 'Über mich', link: '/ueber-mich' },
-    { name: 'Angebot', link: '/angebot' },
-    { name: 'Insights', link: '/insights' },
-];
-
-export const footerMenu = [{ name: 'Style Guide', link: '/style-guide' }];
-
-export const legalMenu = [
+export const legalMenu: MenuItem[] = [
     { name: 'Datenschutz', link: '/legal/datenschutz' },
     { name: 'Impressum', link: '/legal/impressum' },
 ];

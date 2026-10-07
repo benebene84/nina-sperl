@@ -6,7 +6,7 @@ const consentManager = configureConsentManager({
 });
 
 export const store = createConsentManagerStore(consentManager, {
-    initialGdprTypes: ['necessary'],
+    initialConsentCategories: ['necessary'],
     scripts: [
         {
             id: 'google-analytics',
@@ -31,7 +31,7 @@ function showBanner() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    if (store.getState().hasConsented('necessary') || store.getState().hasConsented('marketing')) {
+    if (store.getState().hasConsented()) {
         hideBanner();
         return;
     }
@@ -57,6 +57,3 @@ document.addEventListener('DOMContentLoaded', () => {
         hideBanner();
     });
 });
-
-// Expose store for debugging/usage elsewhere if needed
-globalThis.c15tStore = store;

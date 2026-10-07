@@ -1,49 +1,91 @@
 ---
-import type { Feature } from '@data/features';
 import Button from '@components/ui/Button.astro';
 import Eyebrow from '@components/ui/Eyebrow.astro';
-import { getPaddingClass, getBackgroundColor, getTextColor } from '@utils/styleUtils';
+import { getPaddingClass, getBackgroundColor, getTextColor, getHeadlineColor } from '@utils/styleUtils';
 import type { PaddingSize, ThemeColor } from '@utils/styleUtils';
+
+export interface FeatureCard {
+    number?: string;
+    title: string;
+    description?: string;
+    items?: string[];
+}
 
 export interface Props {
     content: {
         eyebrow?: string;
         title?: string;
         description?: string;
+        kicker?: string;
         button?: {
             text: string;
             link: string;
             variant?: 'primary' | 'secondary' | 'ghostLight' | 'ghostDark';
         };
-        features: Feature[];
+        features: FeatureCard[];
+        quote?: {
+            text: string;
+            attribution?: string;
+        };
+        columns?: 2 | 3 | 'auto';
+        align?: 'center' | 'start';
+        cardBackground?: 'white' | 'light';
     };
     background?: ThemeColor;
     padding?: PaddingSize;
     paddingTop?: PaddingSize;
     paddingBottom?: PaddingSize;
+    id?: string;
 }
 
 const {
-    content: { eyebrow, title, description, button, features },
+    content: {
+        eyebrow,
+        title,
+        description,
+        kicker,
+        button,
+        features,
+        quote,
+        columns = 'auto',
+        align = 'center',
+        cardBackground = 'white',
+    },
     background = 'base',
+    id,
 } = Astro.props;
 
 const bgColor = getBackgroundColor(background);
 const textColor = getTextColor(background);
+const headlineColor = getHeadlineColor(background);
 const paddingClass = getPaddingClass({
     padding: Astro.props.padding,
     paddingTop: Astro.props.paddingTop,
     paddingBottom: Astro.props.paddingBottom,
 });
+
+const gridClass =
+    columns === 2
+        ? 'grid grid-cols-1 md:grid-cols-2 gap-6 auto-rows-fr'
+        : columns === 3
+          ? 'grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-fr'
+          : 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-auto-fit gap-8 auto-rows-fr';
+
+const cardBg = cardBackground === 'light' ? 'bg-background-light' : 'bg-white';
 ---
 
-<section class:list={['relative', bgColor, paddingClass]}>
+<section {id} class:list={['relative', bgColor, paddingClass]}>
     <div class="site-container px-4">
         {
-            (title || description) && (
-                <div class="text-center mb-16 max-w-3xl mx-auto">
+            (title || description || eyebrow) && (
+                <div
+                    class:list={[
+                        align === 'start' ? 'text-start max-w-4xl mb-8' : 'text-center mb-16 max-w-3xl mx-auto',
+                    ]}
+                >
                     {eyebrow && <Eyebrow text={eyebrow} background={background} />}
-                    {title && <h2 class:list={[textColor]}>{title}</h2>}
+                    {title && <h2 class:list={[headlineColor]}>{title}</h2>}
+                    {kicker && <p class="mt-3 text-primary uppercase tracking-wider text-sm">{kicker}</p>}
                     {description && <p class:list={['mt-4', textColor, 'opacity-90']}>{description}</p>}
                     {button && (
                         <div class="mt-8">
@@ -56,19 +98,42 @@ const paddingClass = getPaddingClass({
             )
         }
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-auto-fit gap-8 auto-rows-fr">
+        <div class={gridClass}>
             {
-                features.map((feature, index) => (
-                    <div class:list={['p-6 rounded-lg bg-white', 'flex flex-col']}>
-                        <div class:list={['w-12 h-12 flex items-center justify-center rounded-lg mb-4', 'bg-primary']}>
-                            <feature.icon size={24} class="text-white" />
-                        </div>
-                        <h3 class:list={['text-h4 mb-2', textColor]}>{feature.title}</h3>
-                        <p class:list={['text-base', textColor, 'opacity-90']}>{feature.description}</p>
+                features.map((feature) => (
+                    <div class:list={['p-6 rounded-lg flex flex-col', cardBg]}>
+                        {feature.number && <span class="text-primary text-sm">{feature.number}</span>}
+                        <h3 class:list={[feature.number ? 'text-h4 mt-8 mb-3' : 'text-h4 mb-2', textColor]}>
+                            {feature.title}
+                        </h3>
+                        {feature.description && (
+                            <div
+                                class:list={['text-base', textColor, 'opacity-90 flex flex-col gap-3']}
+                                set:html={feature.description}
+                            />
+                        )}
+                        {feature.items && (
+                            <ul class:list={['flex flex-col gap-4', textColor]}>
+                                {feature.items.map((item) => (
+                                    <li>{item}</li>
+                                ))}
+                            </ul>
+                        )}
                     </div>
                 ))
             }
         </div>
+
+        {
+            quote && (
+                <blockquote class:list={['mt-8 text-h3 italic', headlineColor]}>
+                    {quote.text}
+                    {quote.attribution && (
+                        <small class:list={['block mt-2 text-sm not-italic', textColor]}>{quote.attribution}</small>
+                    )}
+                </blockquote>
+            )
+        }
     </div>
 </section>
 

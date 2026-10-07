@@ -30,16 +30,19 @@ export interface Props {
     paddingTop?: PaddingSize;
     paddingBottom?: PaddingSize;
     padding?: PaddingSize;
+    id?: string;
+    align?: 'center' | 'start';
 }
 
 const {
     content,
-    // Layout props
     imagePosition = 'right',
     background = 'base',
     paddingTop,
     paddingBottom,
     padding,
+    id,
+    align = 'center',
 } = Astro.props;
 
 const { eyebrow, headline, subheadline, description, image, buttons = [] } = content;
@@ -50,11 +53,12 @@ const bgColor = getBackgroundColor(background);
 const textColor = getTextColor(background);
 ---
 
-<section class:list={['relative', bgColor, paddingClass]}>
+<section {id} class:list={['relative', bgColor, paddingClass]}>
     <div class="site-container px-4">
         <div
             class:list={[
-                'grid gap-16 items-center',
+                'grid gap-16',
+                align === 'start' ? 'items-start' : 'items-center',
                 'md:grid-cols-2',
                 imagePosition === 'left' ? 'md:grid-cols-[1fr_1fr]' : '',
             ]}
@@ -105,6 +109,8 @@ const textColor = getTextColor(background);
                         </div>
                     )
                 }
+
+                <slot />
             </div>
 
             {/* Image Side (right position) */}

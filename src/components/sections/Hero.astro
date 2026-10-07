@@ -1,10 +1,14 @@
 ---
 import Button from '@components/ui/Button.astro';
+import Eyebrow from '@components/ui/Eyebrow.astro';
 import { Image } from 'astro:assets';
 
 interface HeroContent {
     title: string;
     description: any;
+    eyebrow?: string;
+    subtitle?: string;
+    layout?: 'center' | 'split';
     buttons?: {
         text: string;
         link: string;
@@ -12,19 +16,22 @@ interface HeroContent {
         target?: string;
         id?: string;
     }[];
-    backgroundImage?: string | any; // Using any for now to handle both string paths and imported images
-    overlayOpacity?: number; // Value between 0 and 1
+    backgroundImage?: string | any;
+    overlayOpacity?: number;
 }
 
 interface Props {
     content: HeroContent;
+    id?: string;
 }
 
-const { content } = Astro.props;
-const opacity = content.overlayOpacity ?? 1; // Default opacity if not specified
+const { content, id } = Astro.props;
+const opacity = content.overlayOpacity ?? 1;
+const layout = content.layout ?? 'center';
+const isSplit = layout === 'split';
 ---
 
-<section class="header-offset relative">
+<section {id} class:list={['header-offset relative', isSplit && 'bg-background-base']}>
     {
         content.backgroundImage && (
             <div class="absolute inset-0 left-0 top-0 w-full h-full overflow-hidden">
@@ -48,24 +55,60 @@ const opacity = content.overlayOpacity ?? 1; // Default opacity if not specified
     }
 
     <div
-        class="site-container mx-auto px-4 py-large relative z-10 flex flex-col md:items-center md:justify-center md:text-center"
+        class:list={[
+            'site-container mx-auto px-4 relative z-10 flex flex-col',
+            isSplit ? 'py-base' : 'py-large md:items-center md:justify-center md:text-center',
+        ]}
     >
-        <h1 class="text-headline text-balance">{content.title}</h1>
-        <p class="text-body-base mt-2 text-balance flex flex-col gap-4" set:html={content.description} />
+        {content.eyebrow && <Eyebrow text={content.eyebrow} />}
+        <h1 class:list={['text-headline text-balance', isSplit && 'max-w-5xl']}>{content.title}</h1>
         {
-            content.buttons && content.buttons.length > 0 && (
-                <div class="flex flex-wrap gap-4 mt-8">
-                    {content.buttons.map((button) => (
-                        <Button
-                            href={button.link}
-                            target={button.target || '_self'}
-                            variant={button.variant || 'primary'}
-                            id={button.id}
-                        >
-                            {button.text}
-                        </Button>
-                    ))}
+            content.subtitle && (
+                <p class:list={['text-h2 mt-4 text-primary', !isSplit && 'text-balance']}>{content.subtitle}</p>
+            )
+        }
+        {
+            isSplit ? (
+                <div class="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-8 items-end">
+                    {content.description && <p class="text-body-base text-lg" set:html={content.description} />}
+                    {content.buttons && content.buttons.length > 0 && (
+                        <div class="lg:text-right">
+                            {content.buttons.map((button) => (
+                                <Button
+                                    href={button.link}
+                                    target={button.target || '_self'}
+                                    variant={button.variant || 'primary'}
+                                    id={button.id}
+                                >
+                                    {button.text}
+                                </Button>
+                            ))}
+                        </div>
+                    )}
                 </div>
+            ) : (
+                <>
+                    {content.description && (
+                        <p
+                            class="text-body-base mt-2 text-balance flex flex-col gap-4"
+                            set:html={content.description}
+                        />
+                    )}
+                    {content.buttons && content.buttons.length > 0 && (
+                        <div class="flex flex-wrap gap-4 mt-8">
+                            {content.buttons.map((button) => (
+                                <Button
+                                    href={button.link}
+                                    target={button.target || '_self'}
+                                    variant={button.variant || 'primary'}
+                                    id={button.id}
+                                >
+                                    {button.text}
+                                </Button>
+                            ))}
+                        </div>
+                    )}
+                </>
             )
         }
     </div>

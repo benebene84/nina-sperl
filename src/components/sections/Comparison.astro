@@ -1,0 +1,63 @@
+---
+import { getPaddingClass } from '@utils/styleUtils';
+import type { PaddingSize } from '@utils/styleUtils';
+
+interface Side {
+    eyebrow: string;
+    title: string;
+    items: string[];
+    tone: 'primary' | 'white';
+}
+
+export interface Props {
+    fit: Side;
+    notFit: Side;
+    padding?: PaddingSize;
+}
+
+const { fit, notFit, padding = 'base' } = Astro.props;
+const paddingClass = getPaddingClass({ padding });
+---
+
+<section class:list={['bg-background-light', paddingClass]}>
+    <div class="site-container px-4 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div
+            class:list={[
+                'p-6 rounded-lg',
+                fit.tone === 'primary' ? 'bg-primary text-body-light' : 'bg-white text-body-light',
+            ]}
+        >
+            <div
+                class:list={[
+                    'text-sm uppercase tracking-wider mb-4',
+                    fit.tone === 'primary' ? '' : 'text-eyebrow-light',
+                ]}
+            >
+                {fit.eyebrow}
+            </div>
+            <h2 class:list={['text-h2 mb-6', fit.tone === 'white' && 'text-headline-light']}>{fit.title}</h2>
+            <ul class="flex flex-col gap-4">
+                {fit.items.map((item) => <li>{item}</li>)}
+            </ul>
+        </div>
+        <div
+            class:list={[
+                'p-6 rounded-lg',
+                notFit.tone === 'primary' ? 'bg-primary text-body-light' : 'bg-white text-body-light',
+            ]}
+        >
+            <div
+                class:list={[
+                    'text-sm uppercase tracking-wider mb-4',
+                    notFit.tone === 'primary' ? '' : 'text-eyebrow-light',
+                ]}
+            >
+                {notFit.eyebrow}
+            </div>
+            <h2 class:list={['text-h2 mb-6', notFit.tone === 'white' && 'text-headline-light']}>{notFit.title}</h2>
+            <ul class="flex flex-col gap-4">
+                {notFit.items.map((item) => <li>{item}</li>)}
+            </ul>
+        </div>
+    </div>
+</section>

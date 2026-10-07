@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SEO, siteConfig } from '../data/config';
 import Button from '@components/ui/Button.astro';
+import { chrome, getLocale, localeMeta } from '@data/i18n';
 
 const { SiteName, Separator, defaultDescription } = SEO;
 
@@ -11,30 +12,36 @@ interface Props {
     title?: string;
     description?: string;
     image?: string;
-    footerCta?: {
-        title: string;
-        description: string;
-        hideCta: boolean;
-        button: {
-            text: string;
-            link: string;
-            target?: string;
-        };
-    };
     canonicalUrl?: string;
+    fullTitle?: string;
+    alternates?: {
+        de: string;
+        en: string;
+    };
 }
 
-const { title, description, image, footerCta, canonicalUrl } = Astro.props;
+const { title, description, image, canonicalUrl, fullTitle, alternates } = Astro.props;
 
-const pageTitle = title ? `${title} ${Separator} ${SiteName}` : SiteName;
+const locale = getLocale(Astro.currentLocale);
+const { htmlLang, ogLocale } = localeMeta[locale];
+const copy = chrome[locale];
+
+const pageTitle = fullTitle ? fullTitle : title ? `${title} ${Separator} ${SiteName}` : SiteName;
 const pageDescription = description || defaultDescription || '';
 const pageImage = image || '';
 const canonicalPath = canonicalUrl || Astro.url.pathname;
 const fullCanonicalUrl = new URL(canonicalPath, siteConfig.siteUrl).toString();
+
+const alternateUrls = alternates
+    ? {
+          de: new URL(alternates.de, siteConfig.siteUrl).toString(),
+          en: new URL(alternates.en, siteConfig.siteUrl).toString(),
+      }
+    : undefined;
 ---
 
 <!doctype html>
-<html lang="de">
+<html lang={htmlLang}>
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width" />
@@ -45,12 +52,22 @@ const fullCanonicalUrl = new URL(canonicalPath, siteConfig.siteUrl).toString();
         <link rel="manifest" href="/site.webmanifest" />
         <link rel="sitemap" href="/sitemap-index.xml" />
         <link rel="canonical" href={fullCanonicalUrl} />
+        {
+            alternateUrls && (
+                <>
+                    <link rel="alternate" hreflang="de" href={alternateUrls.de} />
+                    <link rel="alternate" hreflang="en" href={alternateUrls.en} />
+                    <link rel="alternate" hreflang="x-default" href={alternateUrls.de} />
+                </>
+            )
+        }
         <meta name="generator" content={Astro.generator} />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
         <meta name="robots" content="index, follow" />
         <!-- Open Graph / Facebook -->
         <meta property="og:type" content="website" />
+        <meta property="og:locale" content={ogLocale} />
         <meta property="og:url" content={fullCanonicalUrl} />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
@@ -70,11 +87,11 @@ const fullCanonicalUrl = new URL(canonicalPath, siteConfig.siteUrl).toString();
         </script>
     </head>
     <body class="min-h-screen flex flex-col">
-        <Header />
+        <Header {locale} />
         <main class="flex flex-col grow">
             <slot />
         </main>
-        <Footer {footerCta} />
+        <Footer />
         <div
             id="cookie-banner"
             class="fixed inset-x-0 bottom-0 z-50 bg-white text-black border-t border-neutral-200 dark:border-neutral-800 shadow p-4 md:p-5"
@@ -82,12 +99,11 @@ const fullCanonicalUrl = new URL(canonicalPath, siteConfig.siteUrl).toString();
         >
             <div class="mx-auto max-w-6xl flex flex-col md:flex-row items-start md:items-center gap-3 md:gap-4">
                 <p class="text-sm grow">
-                    Wir verwenden Cookies, um die Website bereitzustellen und zu verbessern. Du kannst notwendige
-                    Cookies zulassen oder alle akzeptieren.
+                    {copy.cookie.message}
                 </p>
                 <div class="flex items-center gap-2 shrink-0">
-                    <Button variant="primary" id="cookie-accept-all">Alle akzeptieren</Button>
-                    <Button id="cookie-accept-necessary" variant="secondary">Nur notwendige</Button>
+                    <Button variant="primary" id="cookie-accept-all">{copy.cookie.acceptAll}</Button>
+                    <Button id="cookie-accept-necessary" variant="secondary">{copy.cookie.acceptNecessary}</Button>
                 </div>
             </div>
         </div>
