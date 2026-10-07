@@ -67,7 +67,7 @@ export interface HomeContent {
             title: string;
             description: string;
         }[];
-        quote: {
+        quote?: {
             text: string;
             attribution: string;
         };

@@ -100,10 +100,6 @@ export const homeEn: HomeContent = {
                     'Campaigns, website work and content production now follow shared priorities. Separate activities are becoming one brand with a clear voice.',
             },
         ],
-        quote: {
-            text: '“Client testimonial to follow.”',
-            attribution: 'Owner & Creative Director · Boutique Resort',
-        },
     },
     services: {
         eyebrow: 'Ways to work together',

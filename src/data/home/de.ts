@@ -37,7 +37,7 @@ export const homeDe: HomeContent = {
     about: {
         eyebrow: 'Über mich – und was du davon hast',
         headline:
-            'Zehn Jahre Markenführung bei Bosch/BSH. Heute bringe ich dieses Niveau in Unternehmen, die keine eigene Marketingleitung brauchen.',
+            'Zehn Jahre Markenführung bei Bosch/BSH. Heute bringe ich dieses Niveau in Unternehmen, die keine eigene Marketingleitung haben.',
         description:
             '<p>Ich habe selbst Content entwickelt, Kampagnen gesteuert, Websites aufgebaut, Funnels konzipiert und Marken positioniert. Deshalb kann ich einschätzen, was eine gute Lösung braucht – und ob ein Vorschlag wirklich trägt oder nur gut klingt.</p><p>Vor allem aber sehe ich, wenn Dinge auseinanderlaufen: wenn Entscheidungen fehlen, zwei Dienstleister am gleichen Thema arbeiten oder eine gute Idee in der Umsetzung verwässert. Dann sortiere ich, entscheide mit dir und bringe das Thema weiter.</p><p>Am Ende soll nicht noch ein Konzept auf deinem Tisch liegen. Die Kampagne soll live sein. Die Website soll funktionieren. Der Content soll produziert werden. Und du sollst wissen, woran dein Marketing gerade arbeitet und warum.</p>',
         aside: {
@@ -101,10 +101,6 @@ export const homeDe: HomeContent = {
                     'Kampagnen, Website und Content-Produktion folgen gemeinsamen Prioritäten. Aus Einzelmaßnahmen entsteht eine Marke mit klarer Stimme.',
             },
         ],
-        quote: {
-            text: '„Testimonial folgt.“',
-            attribution: 'Owner & Creative Director · Boutique-Resort',
-        },
     },
     services: {
         eyebrow: 'Zusammenarbeit',
