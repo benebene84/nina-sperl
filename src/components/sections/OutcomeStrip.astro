@@ -8,10 +8,9 @@ export interface Props {
 }
 
 const { items, padding = 'small' } = Astro.props;
-const paddingClass = getPaddingClass({ padding });
 ---
 
-<section class:list={['bg-background-base', paddingClass]}>
+<section class:list={['bg-background-base pt-4 pb-small']}>
     <div class="site-container px-4">
         <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 border-t border-black/10 pt-6">
             {
