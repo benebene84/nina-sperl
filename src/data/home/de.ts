@@ -115,17 +115,17 @@ export const homeDe: HomeContent = {
             {
                 title: 'Aufbau: Ich mache sichtbar, was wirkt, und baue um.',
                 description:
-                    '<p>Drei Monate. Ich finde heraus, was dein Marketing bringt, richte Messung ein, wo sie fehlt, und baue Kanäle, Kampagnen und Abläufe so um, dass sie funktionieren. Umsetzung inklusive.</p><p><strong>Monatlicher Festpreis ab 3.200 € zzgl. MwSt., Laufzeit 3 Monate.</strong></p>',
+                    '<p>Drei Monate. Ich finde heraus, was dein Marketing bringt, richte Messung ein, wo sie fehlt, und baue Kanäle, Kampagnen und Abläufe so um, dass sie funktionieren. Umsetzung inklusive.</p><p><strong>Monatlicher Festpreis ab 3.200 € zzgl. MwSt., Laufzeit 3 Monate.</strong></p><p><a class="underline underline-offset-4 font-medium text-headline" href="/zusammenarbeit">Alle Details zur Zusammenarbeit</a></p>',
             },
             {
                 title: 'Betrieb: Ich halte es auf Kurs.',
                 description:
-                    '<p>Jeden Monat ein klarer Stand: was läuft, was es bringt, was als Nächstes kommt. Ich steuere nach, baue weiter und stimme mich mit deinem Team und deinen Dienstleistern ab.</p><p><strong>Monatlicher Festpreis ab 1.600 € zzgl. MwSt.</strong></p>',
+                    '<p>Jeden Monat ein klarer Stand: was läuft, was es bringt, was als Nächstes kommt. Ich steuere nach, baue weiter und stimme mich mit deinem Team und deinen Dienstleistern ab.</p><p><strong>Monatlicher Festpreis ab 1.600 € zzgl. MwSt.</strong></p><p><a class="underline underline-offset-4 font-medium text-headline" href="/zusammenarbeit">Alle Details zur Zusammenarbeit</a></p>',
             },
             {
                 title: 'Lieber selbst machen? Feedright.',
                 description:
-                    '<p>Mein Social-Media-Werkzeug für Claude. Es plant und baut deine Posts aus deinen eigenen Fotos, in deinem Look, und prüft sie, bevor du postest.</p><p><strong>Ab 79 € einmalig.</strong> Einrichtung durch mich für 490 €.</p>',
+                    '<p>Mein Social-Media-Werkzeug für Claude. Es plant und baut deine Posts aus deinen eigenen Fotos, in deinem Look, und prüft sie, bevor du postest.</p><p><strong>Ab 79 € einmalig.</strong> Einrichtung durch mich für 490 €.</p><p><a class="underline underline-offset-4 font-medium text-headline" href="/feedright">Zu Feedright</a></p>',
             },
         ],
     },
