@@ -102,13 +102,15 @@ export const homeDe: HomeContent = {
                 number: '03',
                 title: 'Ergebnis',
                 description:
-                    'Kein Tracking, das haben wir geändert: Anbindung an GA4, alles mit Kennzahlen und Tracking-Links hinterlegt. Jeder QR-Code, jeder Link und jede Buchung wird erfasst.',
+                    'Kein Tracking, das haben wir geändert: Anbindung an GA4, alles mit Kennzahlen und Tracking-Links hinterlegt. Jeder QR-Code und jeder Link wird erfasst.',
             },
         ],
     },
     services: {
         eyebrow: 'Zusammenarbeit',
         title: 'Erst aufbauen, dann laufen lassen.',
+        description:
+            'Du bekommst, was sonst eine kleine Marketingabteilung macht. Von einer Person, mit KI für die Umsetzung.',
         features: [
             {
                 title: 'Aufbau: Ich mache sichtbar, was wirkt, und baue um.',
