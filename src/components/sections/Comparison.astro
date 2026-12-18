@@ -19,45 +19,33 @@ const { fit, notFit, padding = 'base' } = Astro.props;
 const paddingClass = getPaddingClass({ padding });
 ---
 
-<section class:list={['bg-background-light', paddingClass]}>
-    <div class="site-container px-4 grid grid-cols-1 lg:grid-cols-2 gap-8">
-        <div
-            class:list={[
-                'p-6 rounded-lg',
-                fit.tone === 'primary' ? 'bg-primary text-body-light' : 'bg-white text-body-light',
-            ]}
-        >
-            <div
-                class:list={[
-                    'text-sm uppercase tracking-wider mb-4',
-                    fit.tone === 'primary' ? '' : 'text-eyebrow-light',
-                ]}
-            >
-                {fit.eyebrow}
-            </div>
-            <h2 class:list={['text-h2 mb-6', fit.tone === 'white' && 'text-headline-light']}>{fit.title}</h2>
-            <ul class="flex flex-col gap-4">
-                {fit.items.map((item) => <li>{item}</li>)}
-            </ul>
+<section class:list={['bg-white', paddingClass]}>
+    <div class="site-container px-4 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+        <div class="lg:col-span-5">
+            <div class="text-sm uppercase tracking-wider mb-4 font-medium text-eyebrow">{fit.eyebrow}</div>
+            <h2 class="text-headline-light text-balance">{fit.title}</h2>
         </div>
-        <div
-            class:list={[
-                'p-6 rounded-lg',
-                notFit.tone === 'primary' ? 'bg-primary text-body-light' : 'bg-white text-body-light',
-            ]}
-        >
-            <div
-                class:list={[
-                    'text-sm uppercase tracking-wider mb-4',
-                    notFit.tone === 'primary' ? '' : 'text-eyebrow-light',
-                ]}
-            >
-                {notFit.eyebrow}
-            </div>
-            <h2 class:list={['text-h2 mb-6', notFit.tone === 'white' && 'text-headline-light']}>{notFit.title}</h2>
-            <ul class="flex flex-col gap-4">
-                {notFit.items.map((item) => <li>{item}</li>)}
+        <div class="lg:col-span-7 lg:pt-10">
+            <ul class="flex flex-col gap-5">
+                {
+                    fit.items.map((item) => (
+                        <li class="flex gap-4 items-start text-base text-body-light">
+                            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary" aria-hidden="true">
+                                <svg class="h-3.5 w-3.5 text-headline" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3">
+                                    <path d="M4 10.5l4 4 8-9" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            <span>{item}</span>
+                        </li>
+                    ))
+                }
             </ul>
+            <div class="mt-12 pt-8 border-t border-black/10">
+                <div class="text-sm uppercase tracking-wider mb-3 text-body-light opacity-60">{notFit.eyebrow}</div>
+                <ul class="flex flex-col gap-2 text-small text-body-light opacity-70">
+                    {notFit.items.map((item) => <li>{item}</li>)}
+                </ul>
+            </div>
         </div>
     </div>
 </section>

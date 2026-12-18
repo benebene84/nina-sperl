@@ -1,0 +1,217 @@
+---
+import Layout from '@layouts/Layout.astro';
+import Hero from '@components/sections/Hero.astro';
+import Features from '@components/sections/Features.astro';
+import Comparison from '@components/sections/Comparison.astro';
+import TextSplit from '@components/sections/TextSplit.astro';
+import Faqs from '@components/sections/Faqs.astro';
+import CtaBanner from '@components/sections/CtaBanner.astro';
+import { siteConfig } from '@data/config';
+
+// TODO: Digistore24-Links eintragen, sobald die Produkte angelegt sind
+const buyLink = 'mailto:nina@ninasperl.de?subject=Feedright';
+---
+
+<Layout
+    fullTitle="Feedright: Social-Media-Posts aus deinen eigenen Fotos | Nina Sperl"
+    description="Feedright plant, baut und prüft deine Social-Media-Posts direkt in Claude. Aus deinen eigenen Fotos, in deinem Look. Ab 79 € einmalig."
+>
+    <Hero
+        id="top"
+        content={{
+            eyebrow: 'Feedright',
+            title: 'Deine Posts für die nächsten zwei Wochen stehen.',
+            subtitle: 'Aus deinen eigenen Fotos, in deinem Look, geprüft.',
+            description:
+                'Feedright plant, baut und prüft deine Social-Media-Posts direkt in Claude. Karussells, Reels, Stories, LinkedIn. Du gibst frei und postest. Keine KI-Bilder, keine Vorlagen, die man schon zwanzigmal gesehen hat.',
+            layout: 'split',
+            buttons: [{ text: 'Feedright holen, ab 79 €', link: buyLink, variant: 'primary' }],
+        }}
+    />
+
+    <Comparison
+        fit={{
+            eyebrow: 'Für dich, wenn',
+            title: 'Social Media läuft nebenher. Meistens sonntagabends, meistens zu spät.',
+            items: [
+                'Du hast gute Fotos von deinem Produkt, deinem Laden oder deiner Arbeit, aber daraus wird selten ein Post.',
+                'Eine Agentur ist dir zu teuer, Canva-Vorlagen sehen nach Canva-Vorlagen aus.',
+                'Du willst, dass dein Feed nach dir aussieht und nicht nach einem Bildgenerator.',
+            ],
+            tone: 'primary',
+        }}
+        notFit={{
+            eyebrow: 'Nicht für dich, wenn',
+            title: '',
+            items: [
+                'Du keine eigenen Fotos hast und auch keine machen willst. Feedright arbeitet mit deinem Material, nicht mit erfundenem.',
+            ],
+            tone: 'white',
+        }}
+    />
+
+    <Features
+        content={{
+            eyebrow: 'So funktioniert es',
+            title: 'Einmal einrichten, dann alle zwei Wochen planen lassen.',
+            features: [
+                {
+                    number: '01',
+                    title: 'Einmal einrichten',
+                    description:
+                        '<p>Feedright fragt dich in einem Interview nach Zielgruppe, Ton, Farben, Schriften und Kanälen. Daraus entsteht dein Markenprofil. Farben und Look wählst du selbst.</p>',
+                },
+                {
+                    number: '02',
+                    title: 'Fotos ablegen',
+                    description: '<p>Du legst deine Fotos und Videos in einen Ordner. Unterordner sind egal.</p>',
+                },
+                {
+                    number: '03',
+                    title: 'Planen lassen',
+                    description:
+                        '<p>„Plane meine nächsten zwei Wochen.“ Du bekommst einen Plan mit Vorschau, wie dein Feed danach aussieht.</p>',
+                },
+                {
+                    number: '04',
+                    title: 'Posts bauen lassen',
+                    description:
+                        '<p>Feedright erstellt fertige Bilder, Karussells, Reels, Stories und LinkedIn-Dokumente samt Captions, direkt in deinem Ordner.</p>',
+                },
+                {
+                    number: '05',
+                    title: 'Automatisch prüfen',
+                    description:
+                        '<p>Jeder Post läuft durch einen Check: Lesbarkeit, Auflösung, Format pro Kanal und ob Text und Bild zusammenpassen.</p>',
+                },
+                {
+                    number: '06',
+                    title: 'Freigeben und posten',
+                    description: '<p>Du entscheidest. Feedright postet nie von allein.</p>',
+                },
+            ],
+            columns: 3,
+            align: 'start',
+            cardBackground: 'light',
+        }}
+        background="white"
+        padding="base"
+    />
+
+    <TextSplit
+        content={{
+            eyebrow: 'Woher das kommt',
+            headline: 'Gebaut für meine<br>eigene Kundenarbeit.',
+            lead: 'Zehn Jahre Marketing bei Bosch, zuletzt als Global Social Media Manager.',
+            body: '<p>Feedright ist das, was ich dort gern für jede kleine Marke gehabt hätte, die kein Team hat. Gebaut habe ich es für meine eigene Kundenarbeit, und dort läuft es jede Woche.</p>',
+        }}
+    />
+
+    <Features
+        id="preise"
+        content={{
+            eyebrow: 'Pakete und Preise',
+            title: 'Einmal zahlen, behalten.',
+            description: 'Updates der gekauften Version sind dabei. Alle Preise inkl. MwSt.',
+            features: [
+                {
+                    title: 'Eine Marke',
+                    description: '<p>Für dich und dein Unternehmen.</p><p><strong>79 € einmalig</strong></p>',
+                },
+                {
+                    title: 'Drei Marken',
+                    description: '<p>Für mehrere eigene Marken oder Shops.</p><p><strong>179 € einmalig</strong></p>',
+                },
+                {
+                    title: 'Agentur',
+                    description:
+                        '<p>Für alle, die Social Media für Kundinnen und Kunden betreuen. Bis 5 Kundenmarken, jede weitere 69 €.</p><p><strong>490 € einmalig</strong></p>',
+                },
+                {
+                    title: 'Hilfe-Stunde',
+                    description:
+                        '<p>60 Minuten per Video-Call, bei Einrichtung, Look oder Plan.</p><p><strong>120 €</strong></p>',
+                },
+                {
+                    title: 'Einrichtung durch mich',
+                    description:
+                        '<p>Markeninterview mit dir, Profil, Look und dein erster Zwei-Wochen-Plan.</p><p><strong>490 €</strong></p>',
+                },
+            ],
+            columns: 3,
+            align: 'start',
+        }}
+        background="base"
+        padding="base"
+    />
+
+    <Comparison
+        fit={{
+            eyebrow: 'Dabei',
+            title: 'Was du bekommst.',
+            items: [
+                'Feedright als Plugin für Claude, mit Planung, Produktion, Qualitätscheck, Trend-Suche und Auswertung.',
+                'Schritt-für-Schritt-Anleitung zur Einrichtung.',
+                'Updates der gekauften Version.',
+            ],
+            tone: 'primary',
+        }}
+        notFit={{
+            eyebrow: 'Nicht dabei',
+            title: '',
+            items: [
+                'Dein Claude-Abo. Du brauchst einen bezahlten Plan und die Claude-Desktop-App.',
+                'Persönliche Hilfe per Mail oder Telefon. Dafür gibt es die Hilfe-Stunde.',
+                'Automatisches Posten. Du lädst hoch oder nutzt dein Planungstool.',
+            ],
+            tone: 'white',
+        }}
+    />
+
+    <Faqs
+        content={{
+            eyebrow: 'Häufige Fragen',
+            title: 'Bevor du kaufst.',
+            faqs: [
+                {
+                    question: 'Brauche ich technisches Wissen?',
+                    answer: 'Nein. Du legst einen Ordner an und sagst Claude, was du willst. Die Anleitung führt dich durch jeden Klick. Wenn du lieber nichts davon machst: Einrichtung buchen.',
+                },
+                {
+                    question: 'Macht Feedright KI-Bilder?',
+                    answer: 'Nein. Feedright schneidet, setzt Text und legt deinen Look über deine Fotos und Videos. Es erfindet keine Menschen, Produkte oder Orte.',
+                },
+                {
+                    question: 'Für welche Kanäle?',
+                    answer: 'Instagram, Facebook, LinkedIn und TikTok. Formate, Maße und Textlängen pro Kanal sind eingebaut.',
+                },
+                {
+                    question: 'Postet Feedright für mich?',
+                    answer: 'Nein, mit Absicht. Du gibst jeden Post frei. Wenn du ein Planungstool nutzt, übergibst du die fertigen Posts dorthin.',
+                },
+                {
+                    question: 'Ich betreue Kundinnen und Kunden. Reicht die Drei-Marken-Lizenz?',
+                    answer: 'Nein. Für Kundenmarken gibt es die Agenturlizenz, auch wenn du die Betreuung unentgeltlich machst.',
+                },
+                {
+                    question: 'Kann ich dich trotzdem fragen?',
+                    answer: 'Ja, gebucht. Eine Hilfe-Stunde kostet 120 €. Mails mit „nur ganz kurz“ dauern nie ganz kurz.',
+                },
+            ],
+        }}
+        background="light"
+        padding="base"
+        layout="split"
+    />
+
+    <CtaBanner
+        content={{
+            title: 'Dein Feed für die nächsten zwei Wochen.',
+            description: 'Einmal einrichten, dann planen lassen. Den Kaffee dazu musst du selbst machen.',
+            button: { text: 'Feedright holen', link: buyLink, variant: 'white' },
+        }}
+        variant="full-width"
+        padding="base"
+        surface="primary"
+    />
+</Layout>

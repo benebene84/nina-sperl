@@ -40,7 +40,7 @@ export const chrome: Record<Locale, ChromeCopy> = {
             { name: 'EN', link: '/en' },
         ],
         cta: {
-            name: 'Projekt besprechen',
+            name: 'Erstgespräch buchen',
             link: siteConfig.calendlyUrl,
             target: '_blank',
         },
@@ -55,11 +55,11 @@ export const chrome: Record<Locale, ChromeCopy> = {
         nav: [
             { name: 'About', link: '/en#about' },
             { name: 'Work', link: '/en#work' },
-            { name: 'Ways to work', link: '/en#services' },
+            { name: 'Working together', link: '/en#services' },
             { name: 'DE', link: '/' },
         ],
         cta: {
-            name: 'Discuss a project',
+            name: 'Book an intro call',
             link: siteConfig.calendlyUrl,
             target: '_blank',
         },

@@ -8,8 +8,9 @@ import sebastianBesendorf from '../../assets/images/home/sebastian-besendorf.jpg
 
 export const homeEn: HomeContent = {
     seo: {
-        title: 'Nina Sperl | Fractional Marketing Lead',
-        description: 'I set priorities, align teams and partners, and get marketing projects across the finish line.',
+        title: 'Freelance Head of Marketing, Munich | Nina Sperl',
+        description:
+            'I make visible what your marketing achieves, rebuild what isn\'t working and do the work myself. For businesses without an in-house marketing team.',
     },
     anchors: {
         about: 'about',
@@ -17,31 +18,34 @@ export const homeEn: HomeContent = {
         services: 'services',
     },
     hero: {
-        eyebrow: 'Fractional Marketing Lead',
-        title: 'Too many marketing projects. Not enough actually getting finished?',
-        subtitle: 'I get your marketing across the finish line.',
+        eyebrow: 'External head of marketing, based in Munich',
+        title: 'A post here, an ad there. Whether any of it changes anything, nobody quite knows.',
+        subtitle: 'I make visible what your marketing achieves.',
         description:
-            'I set clear priorities, resolve open decisions and keep teams and partners moving until the website, campaign or content is genuinely live. For owner-led businesses that already invest in marketing and need more output from it.',
+            'Then I rebuild what isn\'t working and do the work myself. From then on, you know what you are paying for. For owner-led businesses that already put money into marketing. No in-house marketing team required.',
         layout: 'split',
         buttons: [
             {
-                text: 'Discuss a project',
+                text: 'Book a free intro call',
                 link: siteConfig.calendlyUrl,
                 variant: 'primary',
                 target: '_blank',
             },
         ],
     },
-    outcomes: ['Clearer decisions.', 'Less drift.', 'More delivered.'],
+    outcomes: [
+        '10 years of marketing at Bosch/BSH, from CRM to social media.',
+        'Strategy and execution from one person.',
+        'In person in Munich, remote everywhere else.',
+    ],
     about: {
-        eyebrow: 'About me – and why that matters to you',
-        headline:
-            'Ten years of brand leadership at Bosch/BSH. Now applied to businesses that do not need a full-time marketing department.',
+        eyebrow: 'About me',
+        headline: 'Ten years at Bosch. Now without the corporation around it.',
         description:
-            '<p>I have developed content, led campaigns, built websites, designed funnels and positioned brands myself. That means I can tell what a strong solution needs – and whether an idea will hold up beyond the presentation.</p><p>More importantly, I see when work starts to drift: when a decision is missing, two partners are solving the same problem, or a strong idea gets diluted in execution. I step in, create clarity and move the work forward.</p><p>The outcome should not be another deck on your desk. The campaign should be live. The website should work. The content should get produced. And you should know what marketing is working on – and why.</p>',
+            '<p>At Bosch/BSH I rebuilt CRM and email marketing across all products and channels, co-developed “Like a Bosch” as part of the team and finally led social media globally. I always wanted to know what happened after my part was done.</p><p>That is what I do now for businesses without a marketing department: I know what is missing, I build it and I make sure it runs.</p>',
         aside: {
-            title: 'AI where it genuinely helps.',
-            body: 'I build AI into workflows when it removes repetitive work or improves quality. If the traditional route works better, we use the traditional route.',
+            title: 'I use AI every day.',
+            body: 'It makes the execution faster, so you pay me for decisions and results. I check everything before it goes out.',
         },
         image: {
             src: aboutMeImage,
@@ -50,70 +54,78 @@ export const homeEn: HomeContent = {
     },
     principle: {
         eyebrow: 'How I work',
-        headline: 'Better done<br>than perfect.',
-        lead: 'A strong first version teaches us more than a perfect version that never launches.',
-        body: '<p>I have seen teams spend months pushing work from 100 to 110 percent internally – only to discover after launch that the market needs something else. Or that the opportunity has already moved on.</p><p>I prefer a clear MVP: professional enough to represent the business well, focused enough to launch quickly. From there, we improve based on real behaviour, data and feedback – not assumptions made in a meeting room.</p><p><strong>Not half-finished. Not careless. Pragmatic, responsible and close to the market.</strong></p>',
+        headline: 'First make it visible,<br>then make it better.',
+        lead: 'A good first version goes live. Then we improve it with real numbers.',
+        body: '<p><strong>Build.</strong> I look at what you are doing, what it costs and what it brings in. Where nobody can measure it, I set that up. Then I rebuild what isn\'t working: channels, campaigns, website, processes. And I build it so it keeps running without me.</p><p><strong>Run.</strong> After that I look at the numbers every month, adjust and keep building. Your team or your agencies handle the day-to-day. I set the direction and follow up.</p>',
     },
     fit: {
         fit: {
-            eyebrow: 'A good fit if',
-            title: 'Your marketing is busy. But too little is making it over the line.',
+            eyebrow: 'This is for you if',
+            title: 'You do marketing, but nobody can tell you what it achieves.',
             items: [
-                'You already invest in marketing, but too much time is lost in coordination and unclear decisions.',
-                'You work with several partners or a small team, but no one owns the bigger picture.',
-                'You need senior marketing leadership and hands-on support without a full-time hire.',
+                'You spend money on marketing, but nobody can tell you which part brings in enquiries or bookings.',
+                'There is no marketing department. Or there is someone who feels responsible for half of it.',
+                'You know there is more potential, but not where to start or who should take it on.',
+                'A full-time marketing hire does not make sense for you. You still need marketing.',
             ],
             tone: 'primary',
         },
         notFit: {
-            eyebrow: 'Probably not a fit if',
-            title: 'You mainly need inexpensive hands for isolated tasks.',
+            eyebrow: 'Probably not if',
+            title: 'You are mainly looking for cheap hands for individual tasks.',
             items: [
-                'You do not have a defined marketing budget yet.',
-                'Your main priority is the cheapest execution resource.',
-                'You need someone to simply work through a task list.',
+                'You don\'t have a fixed marketing budget yet.',
+                'You are looking for someone to tick off to-dos without thinking along.',
+                'You would rather not know exactly what works.',
             ],
             tone: 'white',
         },
     },
     caseStudy: {
-        eyebrow: 'Selected work',
-        title: 'From fragmented outlets to one brand with a clear voice.',
-        kicker: 'Boutique resort · East Africa',
+        eyebrow: 'Selected project',
+        title: 'Plenty on offer, no in-house marketing team.',
+        kicker: 'Boutique hotel · East Africa',
         features: [
             {
                 number: '01',
-                title: 'The starting point',
+                title: 'Starting point',
                 description:
-                    'Accommodation, restaurants, experiences and events – but no internal marketing structure, consistent brand identity or reliable content pipeline.',
+                    'Hotel, several restaurants and bars, activities, events. Marketing ran across many channels at once, but nobody could say which of it brought in bookings.',
             },
             {
                 number: '02',
-                title: 'My role',
+                title: 'What I built',
                 description:
-                    'I lead day-to-day marketing and strategic direction, coordinate partners and the creative team, and steer campaigns, productions and shoots.',
+                    'A weekly KPI cockpit for management. A rebuilt Google Ads account. Review management for every outlet. The newsletter moved to a new system. A social media workflow the team can run themselves. A new website, with ongoing improvements to the pages and the tracking.',
             },
             {
                 number: '03',
-                title: 'What changed',
+                title: 'Result',
                 description:
-                    'Campaigns, website work and content production now follow shared priorities. Separate activities are becoming one brand with a clear voice.',
+                    'There was no tracking. That has changed: GA4 connected, everything backed by KPIs and tracking links. Every QR code and every link is now measured.',
             },
         ],
     },
     services: {
-        eyebrow: 'Ways to work together',
-        title: 'Ongoing leadership or a focused project.',
+        eyebrow: 'Working together',
+        title: 'Build it first, then let it run.',
+        description:
+            'You get what a small marketing department would do. From one person, using AI for the execution.',
         features: [
             {
-                title: 'I keep your marketing on course.',
+                title: 'Build: I make visible what works and rebuild the rest.',
                 description:
-                    '<p>I help decide what needs to happen first, assign clear ownership and follow through until the work is done.</p><p>That means fewer reactive one-offs, less duplicated effort and more output tied to a shared goal.</p>',
+                    '<p>Three months. I find out what your marketing achieves, set up measurement where it is missing and rebuild channels, campaigns and processes until they work. Execution included.</p><p><strong>Fixed monthly fee from €3,200 plus VAT, 3-month term.</strong></p>',
             },
             {
-                title: 'I get a defined project delivered.',
+                title: 'Run: I keep it on course.',
                 description:
-                    '<p>A positioning, campaign or website relaunch. We define what needs to exist at the end – and I take ownership of getting there.</p><p>Strategy, coordination and hands-on execution come together.</p>',
+                    '<p>A clear status every month: what is running, what it brings in, what comes next. I adjust, keep building and coordinate with your team and agencies.</p><p><strong>Fixed monthly fee from €1,600 plus VAT.</strong></p>',
+            },
+            {
+                title: 'Rather do it yourself? Feedright.',
+                description:
+                    '<p>My social media tool for Claude. It plans and builds your posts from your own photos, in your look, and checks them before you post.</p><p><strong>From €79, one-off.</strong> Set-up by me for €490.</p>',
             },
         ],
     },
@@ -124,7 +136,7 @@ export const homeEn: HomeContent = {
         elements: [
             {
                 headline: 'Ulrike Jones - Global Project Lead at BSH Home Appliances Group',
-                quote: 'Ich hatte das Vergnügen, mehrere Jahre mit Nina zusammenzuarbeiten, und kann sie uneingeschränkt empfehlen. Sie ist sehr zuverlässig und bringt starke strategische wie operative Expertise im Marketing mit. Besonders beeindruckt haben mich ihre Fähigkeiten im Online-Marketing, insbesondere im E-Mail-Marketing und in den sozialen Medien. Ihr strukturierter Ansatz und ihr Gespür für wirkungsvolle Inhalte haben unsere Projekte spürbar bereichert.',
+                quote: 'Ich hatte das Vergnügen, mehrere Jahre mit Nina zusammenzuarbeiten, und kann sie uneingeschränkt empfehlen. Sie ist sehr zuverlässig und bringt starke strategische wie operative Expertise im Marketing mit.',
                 image: {
                     src: ulrikeJones,
                     alt: 'Ulrike Jones',
@@ -132,7 +144,7 @@ export const homeEn: HomeContent = {
             },
             {
                 headline: 'Sebastian B. - Creative Director',
-                quote: 'Die Zusammenarbeit mit Nina war unkompliziert und effektiv. Ich hatte bei Nina nie das Gefühl nur “Dienstleister” zu sein, sondern es war eine strategische Partnerschaft auf Augenhöhe. Glücklicherweise wusste Nina, was sie wollte, konnte es klar kommunizieren und hat trotzdem Raum für Ideen gelassen.  [...] Wer also eine Brand Managerin sucht, die sowohl das große Bild als auch die Details im Blick hat, ist bei ihr richtig. Ich habe immer gerne mit Nina zusammengearbeitet!',
+                quote: 'Ich hatte bei Nina nie das Gefühl nur “Dienstleister” zu sein, sondern es war eine strategische Partnerschaft auf Augenhöhe. [...] Wer also eine Brand Managerin sucht, die sowohl das große Bild als auch die Details im Blick hat, ist bei ihr richtig.',
                 image: {
                     src: sebastianBesendorf,
                     alt: 'Sebastian B.',
@@ -140,7 +152,7 @@ export const homeEn: HomeContent = {
             },
             {
                 headline: 'Christiane Schneider - Institut für Kinderwunsch Coaching',
-                quote: 'Ich arbeite mit Nina am Aufbau meines Blogs sowie meiner Pinterest-Präsenz – und bin sehr zufrieden! [...]Die Zusammenarbeit ist durchweg angenehm, professionell und auf Augenhöhe. Nina kommuniziert klar, hält Timings ein und passt sich flexibel an, wenn es nötig ist. Sie ist für mich nicht einfach eine Dienstleisterin, sondern eine echte Partnerin – strategisch, mitdenkend und entlastend. Klare Empfehlung für alle, die sich digitale Sichtbarkeit mit Substanz und Struktur wünschen!',
+                quote: 'Sie ist für mich nicht einfach eine Dienstleisterin, sondern eine echte Partnerin – strategisch, mitdenkend und entlastend. Klare Empfehlung für alle, die sich digitale Sichtbarkeit mit Substanz und Struktur wünschen!',
                 image: {
                     src: christianeSchneider,
                     alt: 'Christiane Schneider',
@@ -148,7 +160,7 @@ export const homeEn: HomeContent = {
             },
             {
                 headline: 'Julia Thalhofer - Lilamaas Fotografie',
-                quote: 'Ich muss ein großes Lob aussprechen! Nina hat mich sehr gut beraten und mir vor allem Pinterest so gut erklärt wie niemand anderes. Sie hat mich immer auf den neusten Stand gebracht und mich tatkräftig unterstützt. Wir konnten super gut zusammenarbeiten und hatten auch viel Freude bei dem realisieren meiner Vorstellungen. Ich würde Nina immer weiter empfehlen! Professionell, einfühlsam und stark in der Umsetzung! Vielen Dank liebe Nina!',
+                quote: 'Nina hat mich sehr gut beraten und mir vor allem Pinterest so gut erklärt wie niemand anderes. Professionell, einfühlsam und stark in der Umsetzung!',
                 image: {
                     src: juliaThalhofer,
                     alt: 'Julia Thalhofer',
@@ -157,38 +169,46 @@ export const homeEn: HomeContent = {
         ],
     },
     faqs: {
-        eyebrow: 'Frequently asked questions',
-        title: 'What you may want to know before we talk.',
+        eyebrow: 'FAQ',
+        title: 'What you might want to know before we talk.',
         faqs: [
             {
                 question: 'How do we start?',
-                answer: 'You tell me what is running, where things are stuck and what the business actually needs to achieve. I then give you an honest assessment and a concrete proposal – not an inflated strategy deck.',
+                answer: 'You tell me what is running, where it is stuck and what you want to achieve. Then you get an honest assessment and a concrete proposal.',
             },
             {
                 question: 'What does it cost?',
-                answer: 'That depends on the number of workstreams, people and partners I manage, and how much I execute myself. After our first conversation, you receive a clear and transparent proposal.',
+                answer: 'Build from €3,200 a month for three months, run from €1,600 a month, both plus VAT. After the intro call you get a fixed quote, without renegotiation.',
             },
             {
-                question: 'We already have an agency or team. Why would we need you?',
-                answer: 'Because strong individual work still needs direction. I set priorities, resolve open decisions and make sure everyone is working towards the same business outcome.',
+                question: 'What happens after the build phase?',
+                answer: 'You decide. I stay on for the running phase, or your team takes over. Everything I build is set up to keep running without me.',
             },
             {
-                question: 'Can you lead remotely?',
-                answer: 'Yes. I manage complex marketing workstreams fully remotely and across countries and time zones. Clear ownership and fast decisions matter more than sharing an office.',
+                question: 'And if something turns out not to work?',
+                answer: 'Then we switch it off or change it and put the money into what works.',
             },
             {
-                question: 'Are you hands-on as well?',
-                answer: 'Yes. If something sits within my expertise and is faster to do directly, I do it. At the same time, I make sure I do not become the bottleneck for everything.',
+                question: 'We already have a team or an agency. Why do we need you?',
+                answer: 'So that good individual work adds up to a good overall result. I set direction, resolve open decisions and make sure everyone works towards the same goal.',
+            },
+            {
+                question: 'Do you need to be on site?',
+                answer: 'No. In Munich I am happy to come by, everything else runs remotely. It works when responsibilities are clear and decisions don\'t sit around for days. That is what I take care of.',
+            },
+            {
+                question: 'Do you do the work yourself?',
+                answer: 'Yes. If something needs doing quickly and is within my expertise, I do it myself. At the same time I make sure I don\'t become the bottleneck for everything.',
             },
         ],
     },
     cta: {
-        eyebrow: 'Too many open threads and no one holding them together?',
-        title: 'Let’s get your marketing moving again.',
+        eyebrow: 'Intro call',
+        title: 'Tell me everything you are working on right now.',
         description:
-            'Tell me what is currently competing for attention. I will be honest about where I would start – and whether I am the right person to help.',
+            'I will tell you honestly which of it brings results and what you can skip. 30 minutes, free of charge.',
         button: {
-            text: 'Discuss a project',
+            text: 'Book a free intro call',
             link: siteConfig.calendlyUrl,
             variant: 'white',
             target: '_blank',

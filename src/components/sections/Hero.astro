@@ -57,22 +57,22 @@ const isSplit = layout === 'split';
     <div
         class:list={[
             'site-container mx-auto px-4 relative z-10 flex flex-col',
-            isSplit ? 'py-base' : 'py-large md:items-center md:justify-center md:text-center',
+            isSplit ? 'pt-large pb-12' : 'py-large md:items-center md:justify-center md:text-center',
         ]}
     >
         {content.eyebrow && <Eyebrow text={content.eyebrow} />}
-        <h1 class:list={['text-headline text-balance', isSplit && 'max-w-5xl']}>{content.title}</h1>
+        <h1 class:list={['text-headline text-balance', isSplit && 'max-w-4xl']}>{content.title}</h1>
         {
             content.subtitle && (
-                <p class:list={['text-h2 mt-4 text-primary', !isSplit && 'text-balance']}>{content.subtitle}</p>
+                <p class:list={['text-h2 mt-6 text-headline', !isSplit && 'text-balance']}>{content.subtitle}</p>
             )
         }
         {
             isSplit ? (
-                <div class="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-8 items-end">
+                <div class="mt-8 max-w-2xl">
                     {content.description && <p class="text-body-base text-lg" set:html={content.description} />}
                     {content.buttons && content.buttons.length > 0 && (
-                        <div class="lg:text-right">
+                        <div class="mt-8 flex flex-wrap gap-4">
                             {content.buttons.map((button) => (
                                 <Button
                                     href={button.link}

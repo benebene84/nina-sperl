@@ -75,6 +75,7 @@ export interface HomeContent {
     services: {
         eyebrow: string;
         title: string;
+        description?: string;
         features: {
             title: string;
             description: string;

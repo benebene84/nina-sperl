@@ -85,7 +85,7 @@ const cardBg = cardBackground === 'light' ? 'bg-background-light' : 'bg-white';
                 >
                     {eyebrow && <Eyebrow text={eyebrow} background={background} />}
                     {title && <h2 class:list={[headlineColor]}>{title}</h2>}
-                    {kicker && <p class="mt-3 text-primary uppercase tracking-wider text-sm">{kicker}</p>}
+                    {kicker && <p class="mt-3 text-eyebrow uppercase tracking-wider text-sm">{kicker}</p>}
                     {description && <p class:list={['mt-4', textColor, 'opacity-90']}>{description}</p>}
                     {button && (
                         <div class="mt-8">
@@ -102,13 +102,13 @@ const cardBg = cardBackground === 'light' ? 'bg-background-light' : 'bg-white';
             {
                 features.map((feature) => (
                     <div class:list={['p-6 rounded-lg flex flex-col', cardBg]}>
-                        {feature.number && <span class="text-primary text-sm">{feature.number}</span>}
+                        {feature.number && <span class="text-eyebrow text-sm font-medium">{feature.number}</span>}
                         <h3 class:list={[feature.number ? 'text-h4 mt-8 mb-3' : 'text-h4 mb-2', textColor]}>
                             {feature.title}
                         </h3>
                         {feature.description && (
                             <div
-                                class:list={['text-base', textColor, 'opacity-90 flex flex-col gap-3']}
+                                class:list={['text-base', textColor, 'opacity-90 flex flex-col gap-3 flex-1 [&>p:last-child:not(:first-child)]:mt-auto [&>p:last-child:not(:first-child)]:pt-4']}
                                 set:html={feature.description}
                             />
                         )}
