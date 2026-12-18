@@ -57,14 +57,14 @@ const isSplit = layout === 'split';
     <div
         class:list={[
             'site-container mx-auto px-4 relative z-10 flex flex-col',
-            isSplit ? 'py-large' : 'py-large md:items-center md:justify-center md:text-center',
+            isSplit ? 'pt-large pb-12' : 'py-large md:items-center md:justify-center md:text-center',
         ]}
     >
         {content.eyebrow && <Eyebrow text={content.eyebrow} />}
         <h1 class:list={['text-headline text-balance', isSplit && 'max-w-4xl']}>{content.title}</h1>
         {
             content.subtitle && (
-                <p class:list={['text-h2 mt-4 text-primary', !isSplit && 'text-balance']}>{content.subtitle}</p>
+                <p class:list={['text-h2 mt-6 text-headline', !isSplit && 'text-balance']}>{content.subtitle}</p>
             )
         }
         {
