@@ -1,0 +1,177 @@
+---
+import Layout from '@layouts/Layout.astro';
+import Hero from '@components/sections/Hero.astro';
+import Features from '@components/sections/Features.astro';
+import Comparison from '@components/sections/Comparison.astro';
+import TextSplit from '@components/sections/TextSplit.astro';
+import Faqs from '@components/sections/Faqs.astro';
+import CtaBanner from '@components/sections/CtaBanner.astro';
+import { siteConfig } from '@data/config';
+
+const cta = {
+    text: 'Kostenloses Erstgespräch buchen',
+    link: siteConfig.calendlyUrl,
+    variant: 'primary' as const,
+    target: '_blank',
+};
+---
+
+<Layout
+    fullTitle="Zusammenarbeit: Aufbau und Betrieb | Nina Sperl"
+    description="So läuft die Zusammenarbeit: drei Monate Aufbau, danach Betrieb. Was passiert, was du bekommst, was es kostet und was nicht dabei ist."
+>
+    <Hero
+        id="top"
+        content={{
+            eyebrow: 'Zusammenarbeit',
+            title: 'Erst aufbauen, dann laufen lassen.',
+            subtitle: 'Was passiert, was du bekommst und was es kostet.',
+            description:
+                'Alles, was du vor einer Entscheidung wissen willst. Wenn danach noch eine Frage offen ist, klären wir sie im Erstgespräch.',
+            layout: 'split',
+            buttons: [cta],
+        }}
+    />
+
+    <Features
+        content={{
+            eyebrow: 'Stufe 1',
+            title: 'Aufbau: drei Monate bis zum funktionierenden System.',
+            kicker: 'Ab 3.200 € im Monat zzgl. MwSt. · Laufzeit 3 Monate',
+            features: [
+                {
+                    number: 'Wochen 1 bis 2',
+                    title: 'Bestandsaufnahme',
+                    description:
+                        '<p>Ich schaue mir an, was läuft, was es kostet und was es bringt: Kanäle, Website, Anzeigen, Tools, Zahlen. Danach weißt du, wo Geld verpufft und wo Potenzial liegt.</p>',
+                },
+                {
+                    number: 'Wochen 3 bis 4',
+                    title: 'Messung einrichten',
+                    description:
+                        '<p>Wo niemand sehen kann, was wirkt, richte ich es ein: Tracking, Kennzahlen und ein Cockpit, das du ohne Erklärung lesen kannst.</p>',
+                },
+                {
+                    number: 'Monat 2 bis 3',
+                    title: 'Umbauen und umsetzen',
+                    description:
+                        '<p>Ich baue um, was nicht wirkt, und setze es selbst um: Kampagnen, Website, Anzeigen, Abläufe. So, dass dein Team es danach weiterführen kann.</p>',
+                },
+            ],
+            columns: 3,
+            align: 'start',
+            cardBackground: 'light',
+        }}
+        background="white"
+        padding="base"
+    />
+
+    <Features
+        content={{
+            eyebrow: 'Ergebnis und Stufe 2',
+            title: 'Was du danach in der Hand hast.',
+            features: [
+                {
+                    title: 'Nach dem Aufbau',
+                    items: [
+                        'Ein Kennzahlen-Cockpit, das zeigt, was dein Marketing bringt.',
+                        'Kanäle und Kampagnen, die messbar laufen.',
+                        'Abläufe, die dein Team ohne mich weiterführen kann.',
+                        'Einen Plan für die nächsten Monate.',
+                    ],
+                },
+                {
+                    title: 'Betrieb: danach, Monat für Monat',
+                    items: [
+                        'Jeden Monat ein klarer Stand: was läuft, was es bringt, was als Nächstes kommt.',
+                        'Ich steuere nach und baue weiter.',
+                        'Ich stimme mich mit deinem Team und deinen Dienstleistern ab.',
+                        'Ab 1.600 € im Monat zzgl. MwSt.',
+                    ],
+                },
+            ],
+            columns: 2,
+            align: 'start',
+        }}
+        background="base"
+        padding="base"
+    />
+
+    <Comparison
+        fit={{
+            eyebrow: 'Im Preis enthalten',
+            title: 'Du bekommst Strategie und Umsetzung von einer Person.',
+            items: [
+                'Strategie, Umsetzung und Steuerung durch mich persönlich.',
+                'Einrichtung von Tracking und Kennzahlen.',
+                'Abstimmung mit deinem Team und deinen Dienstleistern.',
+                'Ein fester Termin pro Woche, dazwischen per Mail oder WhatsApp.',
+            ],
+            tone: 'primary',
+        }}
+        notFit={{
+            eyebrow: 'Nicht enthalten',
+            title: '',
+            items: [
+                'Werbebudget für Anzeigen. Das zahlst du direkt an Google, Meta und Co.',
+                'Foto- und Videoproduktion. Die organisiere ich, die Produktion wird separat bezahlt.',
+                'Kosten für Tools und Lizenzen.',
+            ],
+            tone: 'white',
+        }}
+    />
+
+    <TextSplit
+        content={{
+            eyebrow: 'Ablauf',
+            headline: 'Vom ersten Gespräch<br>bis zum Start.',
+            lead: 'Vier Schritte, ohne Überraschungen.',
+            body: '<p><strong>1. Erstgespräch.</strong> 30 Minuten, kostenlos. Du erzählst, was läuft und wo es hängt.</p><p><strong>2. Angebot.</strong> Du bekommst ein festes Angebot mit Umfang und Preis, ohne Nachverhandlungen bei jedem To-do.</p><p><strong>3. Kickoff.</strong> Wir legen Ziele und Prioritäten fest. Ich bekomme die Zugänge, die ich brauche.</p><p><strong>4. Start.</strong> Die Bestandsaufnahme beginnt in der ersten Woche.</p>',
+        }}
+    />
+
+    <Faqs
+        content={{
+            eyebrow: 'Häufige Fragen',
+            title: 'Was vor dem Ja meistens noch kommt.',
+            faqs: [
+                {
+                    question: 'Wie lange läuft der Vertrag?',
+                    answer: 'Der Aufbau läuft drei Monate. Danach entscheidest du, ob ich im Betrieb dabeibleibe. Die Laufzeit dafür steht im Angebot.',
+                },
+                {
+                    question: 'Bin ich danach von dir abhängig?',
+                    answer: 'Nein. Was ich baue, läuft in deinen Konten und ist so angelegt, dass dein Team es weiterführen kann.',
+                },
+                {
+                    question: 'Wir haben schon eine Agentur. Passt das zusammen?',
+                    answer: 'Ja. Ich steuere bestehende Dienstleister mit und sage dir ehrlich, wenn einer davon sein Geld nicht wert ist.',
+                },
+                {
+                    question: 'Geht es auch größer?',
+                    answer: 'Ja. Wenn mehr Kanäle oder mehr Umsetzung dazukommen, steht das im Angebot.',
+                },
+                {
+                    question: 'Arbeitest du mit KI?',
+                    answer: 'Ja, jeden Tag. Sie macht die Umsetzung schneller, deshalb bezahlst du bei mir für Entscheidungen und Ergebnisse. Was rausgeht, prüfe ich selbst.',
+                },
+            ],
+        }}
+        background="white"
+        padding="base"
+        layout="split"
+    />
+
+    <CtaBanner
+        content={{
+            eyebrow: 'Erstgespräch',
+            title: 'Erzähl mir, was du gerade alles machst.',
+            description:
+                'Ich sage dir ehrlich, was davon etwas bringt und was du dir sparen kannst. 30 Minuten, kostenlos.',
+            button: { ...cta, variant: 'white', target: '_blank' },
+        }}
+        variant="full-width"
+        padding="base"
+        surface="primary"
+    />
+</Layout>
