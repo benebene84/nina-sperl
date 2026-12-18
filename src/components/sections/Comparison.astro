@@ -20,24 +20,21 @@ const paddingClass = getPaddingClass({ padding });
 ---
 
 <section class:list={['bg-white', paddingClass]}>
-    <div class="site-container px-4">
-        <div class="max-w-3xl">
-            <div class="text-sm uppercase tracking-wider mb-4 text-primary">{fit.eyebrow}</div>
-            <h2 class="mb-8 text-headline-light text-balance">{fit.title}</h2>
+    <div class="site-container px-4 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+        <div class="lg:col-span-5">
+            <div class="text-sm uppercase tracking-wider mb-4 font-medium text-eyebrow">{fit.eyebrow}</div>
+            <h2 class="text-headline-light text-balance">{fit.title}</h2>
+        </div>
+        <div class="lg:col-span-7 lg:pt-10">
             <ul class="flex flex-col gap-5">
                 {
                     fit.items.map((item) => (
-                        <li class="flex gap-4 items-start text-lg text-body-light">
-                            <svg
-                                class="mt-1 h-5 w-5 shrink-0 text-primary"
-                                viewBox="0 0 20 20"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="2.5"
-                                aria-hidden="true"
-                            >
-                                <path d="M4 10.5l4 4 8-9" stroke-linecap="round" stroke-linejoin="round" />
-                            </svg>
+                        <li class="flex gap-4 items-start text-base text-body-light">
+                            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary" aria-hidden="true">
+                                <svg class="h-3.5 w-3.5 text-headline" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3">
+                                    <path d="M4 10.5l4 4 8-9" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
                             <span>{item}</span>
                         </li>
                     ))
@@ -45,7 +42,7 @@ const paddingClass = getPaddingClass({ padding });
             </ul>
             <div class="mt-12 pt-8 border-t border-black/10">
                 <div class="text-sm uppercase tracking-wider mb-3 text-body-light opacity-60">{notFit.eyebrow}</div>
-                <ul class="flex flex-col gap-2 text-base text-body-light opacity-70">
+                <ul class="flex flex-col gap-2 text-small text-body-light opacity-70">
                     {notFit.items.map((item) => <li>{item}</li>)}
                 </ul>
             </div>
