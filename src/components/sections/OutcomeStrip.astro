@@ -11,8 +11,17 @@ const { items, padding = 'small' } = Astro.props;
 const paddingClass = getPaddingClass({ padding });
 ---
 
-<section class:list={['bg-primary', paddingClass]}>
-    <div class="site-container px-4 grid grid-cols-1 md:grid-cols-3 gap-6 text-center text-body-light">
-        {items.map((item) => <p class="text-h4">{item}</p>)}
+<section class:list={['bg-background-base', paddingClass]}>
+    <div class="site-container px-4">
+        <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 border-t border-black/10 pt-6">
+            {
+                items.map((item) => (
+                    <li class="flex gap-3 items-start text-base text-body-base">
+                        <span class="mt-2 h-2 w-2 shrink-0 rounded-full bg-primary" aria-hidden="true" />
+                        <span>{item}</span>
+                    </li>
+                ))
+            }
+        </ul>
     </div>
 </section>
