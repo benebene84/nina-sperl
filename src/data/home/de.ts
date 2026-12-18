@@ -136,7 +136,7 @@ export const homeDe: HomeContent = {
         elements: [
             {
                 headline: 'Ulrike Jones - Global Project Lead bei BSH Home Appliances Group',
-                quote: 'Ich hatte das Vergnügen, mehrere Jahre mit Nina zusammenzuarbeiten, und kann sie uneingeschränkt empfehlen. Sie ist sehr zuverlässig und bringt starke strategische wie operative Expertise im Marketing mit. Besonders beeindruckt haben mich ihre Fähigkeiten im Online-Marketing, insbesondere im E-Mail-Marketing und in den sozialen Medien. Ihr strukturierter Ansatz und ihr Gespür für wirkungsvolle Inhalte haben unsere Projekte spürbar bereichert.',
+                quote: 'Ich hatte das Vergnügen, mehrere Jahre mit Nina zusammenzuarbeiten, und kann sie uneingeschränkt empfehlen. Sie ist sehr zuverlässig und bringt starke strategische wie operative Expertise im Marketing mit.',
                 image: {
                     src: ulrikeJones,
                     alt: 'Ulrike Jones',
@@ -144,7 +144,7 @@ export const homeDe: HomeContent = {
             },
             {
                 headline: 'Sebastian B. - Creative Director',
-                quote: 'Die Zusammenarbeit mit Nina war unkompliziert und effektiv. Ich hatte bei Nina nie das Gefühl nur “Dienstleister” zu sein, sondern es war eine strategische Partnerschaft auf Augenhöhe. Glücklicherweise wusste Nina, was sie wollte, konnte es klar kommunizieren und hat trotzdem Raum für Ideen gelassen.  [...] Wer also eine Brand Managerin sucht, die sowohl das große Bild als auch die Details im Blick hat, ist bei ihr richtig. Ich habe immer gerne mit Nina zusammengearbeitet!',
+                quote: 'Ich hatte bei Nina nie das Gefühl nur “Dienstleister” zu sein, sondern es war eine strategische Partnerschaft auf Augenhöhe. [...] Wer also eine Brand Managerin sucht, die sowohl das große Bild als auch die Details im Blick hat, ist bei ihr richtig.',
                 image: {
                     src: sebastianBesendorf,
                     alt: 'Sebastian B.',
@@ -152,7 +152,7 @@ export const homeDe: HomeContent = {
             },
             {
                 headline: 'Christiane Schneider - Institut für Kinderwunsch Coaching',
-                quote: 'Ich arbeite mit Nina am Aufbau meines Blogs sowie meiner Pinterest-Präsenz – und bin sehr zufrieden! [...]Die Zusammenarbeit ist durchweg angenehm, professionell und auf Augenhöhe. Nina kommuniziert klar, hält Timings ein und passt sich flexibel an, wenn es nötig ist. Sie ist für mich nicht einfach eine Dienstleisterin, sondern eine echte Partnerin – strategisch, mitdenkend und entlastend. Klare Empfehlung für alle, die sich digitale Sichtbarkeit mit Substanz und Struktur wünschen!',
+                quote: 'Sie ist für mich nicht einfach eine Dienstleisterin, sondern eine echte Partnerin – strategisch, mitdenkend und entlastend. Klare Empfehlung für alle, die sich digitale Sichtbarkeit mit Substanz und Struktur wünschen!',
                 image: {
                     src: christianeSchneider,
                     alt: 'Christiane Schneider',
@@ -160,7 +160,7 @@ export const homeDe: HomeContent = {
             },
             {
                 headline: 'Julia Thalhofer - Lilamaas Fotografie',
-                quote: 'Ich muss ein großes Lob aussprechen! Nina hat mich sehr gut beraten und mir vor allem Pinterest so gut erklärt wie niemand anderes. Sie hat mich immer auf den neusten Stand gebracht und mich tatkräftig unterstützt. Wir konnten super gut zusammenarbeiten und hatten auch viel Freude bei dem realisieren meiner Vorstellungen. Ich würde Nina immer weiter empfehlen! Professionell, einfühlsam und stark in der Umsetzung! Vielen Dank liebe Nina!',
+                quote: 'Nina hat mich sehr gut beraten und mir vor allem Pinterest so gut erklärt wie niemand anderes. Professionell, einfühlsam und stark in der Umsetzung!',
                 image: {
                     src: juliaThalhofer,
                     alt: 'Julia Thalhofer',
