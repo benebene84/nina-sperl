@@ -16,14 +16,14 @@ const { content, padding = 'base' } = Astro.props;
 const paddingClass = getPaddingClass({ padding });
 ---
 
-<section class:list={['bg-secondary', paddingClass]}>
+<section class:list={['bg-background-light', paddingClass]}>
     <div class="site-container px-4 grid grid-cols-1 lg:grid-cols-2 gap-12">
         <div>
-            <div class="text-sm uppercase tracking-wider mb-4 text-body-light">{content.eyebrow}</div>
+            <div class="text-sm uppercase tracking-wider mb-4 text-primary">{content.eyebrow}</div>
             <h2 class="text-body-light" set:html={content.headline} />
         </div>
         <div class="text-body-light">
-            <h3 class="text-h2 mb-6">{content.lead}</h3>
+            <h3 class="text-h3 mb-6">{content.lead}</h3>
             <div class="flex flex-col gap-4 opacity-90" set:html={content.body} />
         </div>
     </div>
