@@ -8,9 +8,9 @@ import sebastianBesendorf from '../../assets/images/home/sebastian-besendorf.jpg
 
 export const homeDe: HomeContent = {
     seo: {
-        title: 'Nina Sperl | Externe Marketingleitung',
+        title: 'Externe Marketingleitung München | Nina Sperl',
         description:
-            'Ich setze Prioritäten, steuere Team und Dienstleister und bringe Marketingprojekte wirklich ins Ziel.',
+            'Ich mache sichtbar, was dein Marketing bringt, baue um, was nicht wirkt, und setze es selbst um. Für Unternehmen ohne eigene Marketingabteilung.',
     },
     anchors: {
         about: 'ueber-mich',
@@ -18,31 +18,34 @@ export const homeDe: HomeContent = {
         services: 'zusammenarbeit',
     },
     hero: {
-        eyebrow: 'Externe Marketingleitung / Fractional Marketing Lead',
-        title: 'Zu viele Marketingprojekte. Zu wenig, das wirklich fertig wird?',
-        subtitle: 'Ich bringe dein Marketing ins Ziel.',
+        eyebrow: 'Externe Marketingleitung aus München',
+        title: 'Hier ein Post, da eine Anzeige. Ob sich irgendwas verändert, weiß keiner so genau.',
+        subtitle: 'Ich mache sichtbar, was dein Marketing bringt.',
         description:
-            'Ich setze klare Prioritäten, löse offene Entscheidungen und halte Team und Dienstleister auf Kurs – bis Website, Kampagne oder Content wirklich live sind. Für inhabergeführte Unternehmen, die bereits ins Marketing investieren und jetzt mehr Output daraus brauchen.',
+            'Dann baue ich um, was nicht wirkt, und setze es selbst um. Ab dann weißt du, wofür du bezahlst. Für inhabergeführte Unternehmen, die schon Geld in Marketing stecken. Eigene Marketingabteilung nicht nötig.',
         layout: 'split',
         buttons: [
             {
-                text: 'Projekt besprechen',
+                text: 'Kostenloses Erstgespräch buchen',
                 link: siteConfig.calendlyUrl,
                 variant: 'primary',
                 target: '_blank',
             },
         ],
     },
-    outcomes: ['Klarere Entscheidungen.', 'Weniger Leerlauf.', 'Mehr Umsetzung.'],
+    outcomes: [
+        '10 Jahre Marketing bei Bosch/BSH, von CRM bis Social Media.',
+        'Strategie und Umsetzung aus einer Hand.',
+        'Vor Ort in München, remote überall sonst.',
+    ],
     about: {
-        eyebrow: 'Über mich – und was du davon hast',
-        headline:
-            'Zehn Jahre Markenführung bei Bosch/BSH. Heute bringe ich dieses Niveau in Unternehmen, die keine eigene Marketingleitung haben.',
+        eyebrow: 'Über mich',
+        headline: 'Zehn Jahre Bosch. Jetzt ohne Konzern drumherum.',
         description:
-            '<p>Ich habe selbst Content entwickelt, Kampagnen gesteuert, Websites aufgebaut, Funnels konzipiert und Marken positioniert. Deshalb kann ich einschätzen, was eine gute Lösung braucht – und ob ein Vorschlag wirklich trägt oder nur gut klingt.</p><p>Vor allem aber sehe ich, wenn Dinge auseinanderlaufen: wenn Entscheidungen fehlen, zwei Dienstleister am gleichen Thema arbeiten oder eine gute Idee in der Umsetzung verwässert. Dann sortiere ich, entscheide mit dir und bringe das Thema weiter.</p><p>Am Ende soll nicht noch ein Konzept auf deinem Tisch liegen. Die Kampagne soll live sein. Die Website soll funktionieren. Der Content soll produziert werden. Und du sollst wissen, woran dein Marketing gerade arbeitet und warum.</p>',
+            '<p>Bei Bosch/BSH habe ich CRM und E-Mail-Marketing über alle Produkte und Kanäle neu aufgebaut, „Like a Bosch“ im Team mitentwickelt und zuletzt Social Media global verantwortet. Ich wollte dort immer wissen, wie es nach meinem Teil weitergeht.</p><p>Das mache ich jetzt für Unternehmen ohne Marketingabteilung: Ich weiß, was fehlt, baue es und sorge dafür, dass es läuft.</p>',
         aside: {
-            title: 'KI setze ich ein. Aber nicht fürs Etikett.',
-            body: 'Ich baue KI dort in Prozesse ein, wo sie Arbeit abnimmt oder Qualität absichert – zum Beispiel mit Review-Agenten in einer Content-Pipeline. Wenn der klassische Weg besser ist, bleibt es beim klassischen Weg.',
+            title: 'KI nutze ich jeden Tag.',
+            body: 'Sie macht die Umsetzung schneller, deshalb bezahlst du bei mir für Entscheidungen und Ergebnisse. Was rausgeht, prüfe ich selbst.',
         },
         image: {
             src: aboutMeImage,
@@ -50,19 +53,20 @@ export const homeDe: HomeContent = {
         },
     },
     principle: {
-        eyebrow: 'Mein Arbeitsprinzip',
-        headline: 'Better done<br>than perfect.',
-        lead: 'Eine gute erste Version bringt uns weiter als die perfekte Version, die nie live geht.',
-        body: '<p>Ich habe im Konzern oft genug erlebt, wie lange intern an 100 oder 110 Prozent gearbeitet wird – nur um nach dem Launch festzustellen, dass der Markt etwas anderes braucht. Oder dass man schlicht zu spät dran ist.</p><p>Deshalb arbeite ich lieber mit einem klaren MVP: gut genug, um das Unternehmen professionell zu vertreten, und fokussiert genug, um schnell live zu gehen. Ab dann optimieren wir anhand echter Reaktionen, Daten und Rückmeldungen – nicht nach Bauchgefühl im Konferenzraum.</p><p><strong>Nicht halb fertig. Nicht beliebig. Sondern pragmatisch, verantwortungsvoll und nah am Markt.</strong></p>',
+        eyebrow: 'So arbeite ich',
+        headline: 'Erst sichtbar machen,<br>dann besser machen.',
+        lead: 'Eine gute erste Version geht live. Danach optimieren wir mit echten Zahlen.',
+        body: '<p><strong>Aufbau.</strong> Ich schaue mir an, was du gerade machst, was es kostet und was es bringt. Wo das niemand messen kann, richte ich es ein. Dann baue ich um, was nicht wirkt: Kanäle, Kampagnen, Website, Abläufe. Und zwar so, dass es auch ohne mich weiterläuft.</p><p><strong>Betrieb.</strong> Danach schaue ich jeden Monat auf die Zahlen, steuere nach und baue weiter. Dein Team oder deine Dienstleister setzen den Alltag um. Ich gebe die Richtung vor und hake nach.</p>',
     },
     fit: {
         fit: {
             eyebrow: 'Das passt, wenn',
-            title: 'Dein Marketing macht viel. Aber es kommt zu wenig davon wirklich ins Ziel.',
+            title: 'Du machst Marketing, aber niemand kann dir sagen, was es bringt.',
             items: [
-                'Marketing läuft bereits – kostet aber zu viel Abstimmung und bringt zu wenig verlässlichen Output.',
-                'Du arbeitest mit mehreren Dienstleister:innen oder einem kleinen Team, aber niemand setzt klare Prioritäten.',
-                'Du willst schneller zu guten Entscheidungen kommen, ohne gleich eine eigene Marketingleitung einzustellen.',
+                'Du gibst Geld für Marketing aus, aber niemand kann dir sagen, was davon Anfragen oder Buchungen bringt.',
+                'Es gibt keine Marketingabteilung. Oder es gibt jemanden, der sich nur für die Hälfte zuständig fühlt.',
+                'Du weißt, dass da mehr möglich ist, aber nicht, wo du anfangen sollst und wer es übernimmt.',
+                'Eine eigene Marketingstelle lohnt sich für dich nicht. Marketing brauchst du trotzdem.',
             ],
             tone: 'primary',
         },
@@ -71,50 +75,55 @@ export const homeDe: HomeContent = {
             title: 'Du suchst vor allem günstige Hände für einzelne Aufgaben.',
             items: [
                 'Du hast noch kein festes Marketingbudget.',
-                'Du suchst vor allem möglichst günstige Unterstützung.',
-                'Du brauchst jemanden, der einfach nur eine To-do-Liste abarbeitet.',
+                'Du suchst jemanden, der To-dos abarbeitet und nicht mitdenkt.',
+                'Du willst lieber nicht so genau wissen, was funktioniert.',
             ],
             tone: 'white',
         },
     },
     caseStudy: {
         eyebrow: 'Ausgewähltes Projekt',
-        title: 'Von fragmentierten Outlets zu einer Marke mit klarer Stimme.',
-        kicker: 'Boutique-Resort · Ostafrika',
+        title: 'Viel Angebot, keine eigene Marketingabteilung.',
+        kicker: 'Boutique-Hotel · Ostafrika',
         features: [
             {
                 number: '01',
                 title: 'Ausgangslage',
                 description:
-                    'Unterkunft, Gastronomie, Aktivitäten und Events – aber keine interne Marketingstruktur, keine einheitliche Markenidentität und keine verlässliche Content-Pipeline.',
+                    'Hotel, mehrere Restaurants und Bars, Aktivitäten, Events. Marketing lief über viele Kanäle gleichzeitig, aber niemand konnte sagen, was davon Buchungen bringt.',
             },
             {
                 number: '02',
-                title: 'Meine Rolle',
+                title: 'Was ich gebaut habe',
                 description:
-                    'Ich führe Tagesgeschäft und strategische Richtung, koordiniere Dienstleister und Kreativteam und steuere Content-Produktion, Kampagnen und Shootings.',
+                    'Ein wöchentliches Kennzahlen-Cockpit für die Geschäftsführung. Das Google-Ads-Konto neu aufgesetzt. Bewertungsmanagement für alle Outlets. Den Newsletter auf ein neues System umgezogen. Einen Social-Media-Ablauf, den das Team selbst weiterführen kann. Eine neue Website und laufend Verbesserungen an den Seiten und am Tracking.',
             },
             {
                 number: '03',
-                title: 'Was heute anders läuft',
+                title: 'Ergebnis',
                 description:
-                    'Kampagnen, Website und Content-Produktion folgen gemeinsamen Prioritäten. Aus Einzelmaßnahmen entsteht eine Marke mit klarer Stimme.',
+                    'Kein Tracking, das haben wir geändert: Anbindung an GA4, alles mit Kennzahlen und Tracking-Links hinterlegt. Jeder QR-Code, jeder Link und jede Buchung wird erfasst.',
             },
         ],
     },
     services: {
         eyebrow: 'Zusammenarbeit',
-        title: 'Laufende Führung oder ein klar abgegrenztes Projekt.',
+        title: 'Erst aufbauen, dann laufen lassen.',
         features: [
             {
-                title: 'Ich halte dein Marketing dauerhaft auf Kurs.',
+                title: 'Aufbau: Ich mache sichtbar, was wirkt, und baue um.',
                 description:
-                    '<p>Ich entscheide mit dir, was zuerst passieren muss, verteile klare Verantwortlichkeiten und hake nach, bis etwas wirklich fertig ist.</p><p>So entstehen weniger spontane Einzelaktionen, weniger doppelte Arbeit und mehr Output, der auf ein gemeinsames Ziel einzahlt.</p>',
+                    '<p>Drei Monate. Ich finde heraus, was dein Marketing bringt, richte Messung ein, wo sie fehlt, und baue Kanäle, Kampagnen und Abläufe so um, dass sie funktionieren. Umsetzung inklusive.</p><p><strong>Monatlicher Festpreis ab 3.200 € zzgl. MwSt., Laufzeit 3 Monate.</strong></p>',
             },
             {
-                title: 'Ich bringe ein konkretes Projekt ins Ziel.',
+                title: 'Betrieb: Ich halte es auf Kurs.',
                 description:
-                    '<p>Zum Beispiel eine Positionierung, Kampagne oder einen Website-Relaunch. Wir definieren, was am Ende stehen muss – und ich übernehme den Weg dorthin.</p><p>Strategie, Koordination und meine eigene Umsetzung kommen aus einer Hand.</p>',
+                    '<p>Jeden Monat ein klarer Stand: was läuft, was es bringt, was als Nächstes kommt. Ich steuere nach, baue weiter und stimme mich mit deinem Team und deinen Dienstleistern ab.</p><p><strong>Monatlicher Festpreis ab 1.600 € zzgl. MwSt.</strong></p>',
+            },
+            {
+                title: 'Lieber selbst machen? Feedright.',
+                description:
+                    '<p>Mein Social-Media-Werkzeug für Claude. Es plant und baut deine Posts aus deinen eigenen Fotos, in deinem Look, und prüft sie, bevor du postest.</p><p><strong>Ab 79 € einmalig.</strong> Einrichtung durch mich für 490 €.</p>',
             },
         ],
     },
@@ -163,11 +172,19 @@ export const homeDe: HomeContent = {
         faqs: [
             {
                 question: 'Wie starten wir?',
-                answer: 'Du erzählst mir, was gerade läuft, wo es hängt und was eigentlich erreicht werden soll. Danach bekommst du von mir eine ehrliche Einschätzung und einen konkreten Vorschlag – kein aufgeblähtes Konzept.',
+                answer: 'Du erzählst mir, was gerade läuft, wo es hängt und was erreicht werden soll. Danach bekommst du eine ehrliche Einschätzung und einen konkreten Vorschlag.',
             },
             {
                 question: 'Was kostet die Zusammenarbeit?',
-                answer: 'Das hängt davon ab, wie viele Themen und Beteiligte ich steuere und wie viel ich selbst umsetze. Nach unserem Gespräch bekommst du ein klares Angebot. Keine Überraschungen und kein Nachverhandeln bei jedem kleinen To-do.',
+                answer: 'Aufbau ab 3.200 € im Monat für drei Monate, Betrieb ab 1.600 € im Monat, jeweils zzgl. MwSt. Nach dem Erstgespräch bekommst du ein festes Angebot, ohne Nachverhandlungen.',
+            },
+            {
+                question: 'Was passiert nach dem Aufbau?',
+                answer: 'Du entscheidest. Ich bleibe im Betrieb dabei, oder dein Team übernimmt. Was ich baue, ist so angelegt, dass es auch ohne mich weiterläuft.',
+            },
+            {
+                question: 'Und wenn sich zeigt, dass etwas nicht funktioniert?',
+                answer: 'Dann stellen wir es ab oder um und stecken das Geld in das, was wirkt.',
             },
             {
                 question: 'Wir haben bereits ein Team oder eine Agentur. Wozu brauchen wir dich?',
@@ -175,7 +192,7 @@ export const homeDe: HomeContent = {
             },
             {
                 question: 'Musst du dafür bei uns vor Ort sein?',
-                answer: 'Nein. Ich führe komplexe Marketingprojekte auch vollständig remote. Das funktioniert, wenn Zuständigkeiten klar sind und Entscheidungen nicht tagelang herumliegen – genau darum kümmere ich mich.',
+                answer: 'Nein. In München komme ich gern vorbei, alles andere läuft remote. Das funktioniert, wenn Zuständigkeiten klar sind und Entscheidungen nicht tagelang herumliegen. Darum kümmere ich mich.',
             },
             {
                 question: 'Setzt du auch selbst um?',
@@ -184,12 +201,12 @@ export const homeDe: HomeContent = {
         ],
     },
     cta: {
-        eyebrow: 'Zu viele offene Themen und niemand hält sie zusammen?',
-        title: 'Dann lass uns dein Marketing endlich wieder ins Arbeiten bringen.',
+        eyebrow: 'Erstgespräch',
+        title: 'Erzähl mir, was du gerade alles machst.',
         description:
-            'Erzähl mir, was gerade gleichzeitig auf deinem Tisch liegt. Ich sage dir ehrlich, wo ich ansetzen würde – und ob ich dafür die Richtige bin.',
+            'Ich sage dir ehrlich, was davon etwas bringt und was du dir sparen kannst. 30 Minuten, kostenlos.',
         button: {
-            text: 'Projekt besprechen',
+            text: 'Kostenloses Erstgespräch buchen',
             link: siteConfig.calendlyUrl,
             variant: 'white',
             target: '_blank',
